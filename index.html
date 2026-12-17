@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para llegar a la meta y practica con Pandorito.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=9">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=10">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -137,9 +137,7 @@ main{padding:20px 30px 60px;min-width:0;max-width:1420px;width:100%;margin:0 aut
 
 /* Niveles */
 
-
 /* Retos */
-
 
 /* Práctica */
 
@@ -174,7 +172,6 @@ body:not(.demo) .menu{top:0;height:100vh}
 #subida .cofre-premio{transform-box:fill-box;transform-origin:center;animation:prem .8s .9s cubic-bezier(.2,1.7,.4,1) backwards}@keyframes prem{from{transform:translateY(50px) scale(.2);opacity:0}}
 #subida .cofre-luz{animation:luz .7s .6s backwards}@keyframes luz{from{opacity:0}}
 
-@media(max-width:1380px){}
 @media(max-width:1280px){.hero{gap:10px 22px;padding:20px 24px}.anillo{width:300px}.nota .num{font-size:98px}}
 @media(max-width:1020px){
 .propuesta{position:static;flex-wrap:wrap;padding:7px 16px;gap:8px 10px}.propuesta .texto2{display:none}.marco{display:block}
@@ -254,7 +251,7 @@ body.demo.una main{--arriba:46px}
 .dias{margin-top:11px;background:var(--hielo);border-radius:14px;padding:10px 13px 12px;position:relative}.dias p{font-size:15px;margin-bottom:7px;color:var(--texto)}
 .dl{display:grid;grid-template-columns:repeat(var(--d),1fr);gap:8px}.dl>*{display:grid;justify-items:center;background:#fff;border-radius:11px;padding:5px 3px;line-height:1.2;text-align:center;font-size:14px}.dl b{font:800 18px/1.15 var(--tit);color:var(--marca)}.dl b small{font-size:.65em}.dl button:hover{background:#DCE5FF}.dl .sin{background:none;box-shadow:inset 0 0 0 1.5px #D2DAEE;color:var(--suave)}.dl .sin b{color:#8790AE}.dl .hoy{box-shadow:0 0 0 2.5px var(--azul)}
 .mejora{background:#EAF0FF}.mejora ul{flex:1;display:flex;flex-direction:column;justify-content:space-around;margin-bottom:10px}.mejora li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:5px 0}.mejora .ic{background:#fff}
-.mejora strong,.plan strong,.fallas strong,.otras strong,.caso strong{display:block;font:800 15px/1.25 var(--tit);color:var(--tinta)}.mejora small,.plan small,.fallas small,.otras small,.caso small{display:block;font-size:14.500px;line-height:1.3;color:var(--texto)}
+.mejora strong,.plan strong{display:block;font:800 15px/1.25 var(--tit);color:var(--tinta)}.mejora small,.plan small{display:block;font-size:14.500px;line-height:1.3;color:var(--texto)}
 
 .hero .nota .num{font-size:25cqw}.hero .nota .num.largo{font-size:21.5cqw}.hero .nota h2{font-size:clamp(13px,5cqw,19px)}.hero .nota .delta{font-size:clamp(13px,4.4cqw,16px)}
 .arbol .sems{flex:1 1 auto;max-height:110px}
@@ -273,12 +270,6 @@ body.demo.una main{--arriba:46px}
 .nt2{font-size:14.500px;margin-top:5px}
 
 /* Retos */
-.retos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}.retos.n2{grid-template-columns:1fr 1fr}.retos.n1{grid-template-columns:1fr}
-.reto{display:flex;flex-direction:column;gap:9px;padding:18px 20px}.reto .arr{display:flex;align-items:center;gap:11px}.reto h3{font-size:17px;flex:1}.reto>.btn{align-self:flex-start}
-.reto .sello{width:42px;height:46px;background:var(--marca);color:#fff;display:grid;place-items:center;flex:none;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.reto.listo .sello{background:var(--menta-t)}.reto.porcobrar{box-shadow:inset 0 0 0 2.5px var(--oro),var(--sombra)}
-.cinco{display:flex;gap:8px}.cinco i{width:34px;height:34px;border-radius:50%;background:var(--hielo);display:grid;place-items:center;color:#fff}.cinco .si{background:var(--menta-t)}.cinco .ico{width:24px;height:24px}
-.reto .hecho{display:flex;gap:8px;align-items:center;color:var(--menta-t);font-weight:700;min-height:42px}
-.fallas{border-top:1px solid var(--linea);padding-top:10px;margin-top:auto;min-height:0}.fallas h4{margin:0 0 3px;font:800 15px var(--tit);color:var(--tinta)}.fallas li button{display:grid;grid-template-columns:1fr auto 17px;gap:10px;align-items:center;width:100%;padding:6px 8px;border-radius:10px;min-height:44px}.fallas li button:hover{background:var(--niebla)}.fallas .menos{font-size:15px;padding:3px 10px}
 
 /* Llamada */
 .lla{align-items:center;gap:8px 16px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-left:auto}.chips button{min-height:38px;padding:0 14px;border-radius:99px;background:#fff;box-shadow:var(--sombra);font-weight:500}.chips b{color:var(--marca)}.chips button:hover{background:var(--niebla)}.chips [aria-pressed=true]{background:var(--marca);color:#fff}.chips [aria-pressed=true] b{color:#fff}
@@ -286,9 +277,6 @@ body.demo.una main{--arriba:46px}
 .vere{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--oro-t);background:var(--oro-f);border-radius:12px;padding:9px 14px;width:100%}.vere.si{color:var(--menta-t);background:var(--menta-f)}
 
 /* Práctica */
-.intro{display:grid;grid-template-columns:minmax(180px,.8fr) 1.2fr 1.1fr;gap:30px;align-items:center;padding:26px 34px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF)}.intro h2{font-size:28px;font-weight:900;color:var(--marca);margin-bottom:6px}.ip .mascota{max-height:340px}
-.caso{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:11px 14px;margin:14px 0}.nt{margin-top:12px;font-size:15px}
-.otras{background:#fff;border-radius:18px;padding:16px 14px}.otras h3{padding:0 8px 6px}.otras li button{display:grid;grid-template-columns:40px 1fr auto 17px;gap:11px;align-items:center;width:100%;padding:7px 8px;border-radius:12px}.otras li button:hover{background:var(--niebla)}
 #practica[open]{display:block}.rol{display:grid;grid-template-columns:330px minmax(0,1fr);height:100%}
 .cli{background:linear-gradient(170deg,#D9E3FF,#E6E4FB);padding:20px 26px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-height:0}.cli>.redondo{position:absolute;left:18px;top:18px}.cli .mascota{width:auto;height:min(300px,46vh);max-width:100%;margin-bottom:12px}.cli h2{font-size:26px;font-weight:900;color:var(--marca)}.enl2{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--menta-t);margin:3px 0 12px;font-variant-numeric:tabular-nums}.enl2 .ico{width:18px}.sit{background:rgb(255 255 255/.7);border-radius:14px;padding:11px 15px;font-size:15px;text-wrap:balance}
 .conv{display:flex;flex-direction:column;min-height:0;max-width:860px;width:100%;margin:0 auto;padding:22px 28px}.pasos{display:flex;gap:7px;margin-bottom:14px}.pasos i{height:8px;flex:1;border-radius:5px;background:var(--hielo)}.pasos .ya{background:var(--marca)}.pasos .act{background:var(--cielo)}
@@ -305,19 +293,18 @@ body.demo.una main{--arriba:46px}
 .arts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1}.art{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;width:100%;height:100%;min-height:136px;padding:12px 8px 10px;background:#fff;border-radius:16px;box-shadow:var(--sombra);text-align:center}.art:hover{background:var(--niebla)}.art .articulo{height:56px;width:100%;flex:1;max-height:100px;background:var(--hielo);border-radius:11px;padding:7px 10px}.art strong{font:800 15px/1.2 var(--tit);color:var(--tinta)}.pre,.ya{display:flex;align-items:center;gap:5px;font:800 15px var(--tit);color:var(--oro-t)}.ya{color:var(--vivo)}.pre .mon{width:18px;height:18px}.pre.caro{color:var(--suave)}.pre.caro .mon{filter:grayscale(.8);opacity:.7}.art.pru{box-shadow:inset 0 0 0 2.5px var(--oro)}.art.on{box-shadow:inset 0 0 0 2.5px var(--menta)}
 
 @media(min-width:1021px){
-.una .f2h{gap:14px}.una .vit{min-height:0}.una .arts{min-height:0;grid-template-rows:repeat(3,minmax(0,1fr))}.una .arts li{min-height:0}.una .art{min-height:0}.una .art .articulo{min-height:0}.una .ruta{flex:1 1 0;height:auto;min-height:0;max-height:430px}.una .enca{flex:none;margin:0}.una .plan{flex:none}.una .retos{flex:0 1 auto;min-height:0}.una .intro{flex:0 1 auto}.una .tienda{flex:1;min-height:0;max-height:700px}.una .tiempo{margin:0;flex:none}.una .momento{flex:0 1 auto}}
+.una .f2h{gap:14px}.una .vit{min-height:0}.una .arts{min-height:0;grid-template-rows:repeat(3,minmax(0,1fr))}.una .arts li{min-height:0}.una .art{min-height:0}.una .art .articulo{min-height:0}.una .ruta{flex:1 1 0;height:auto;min-height:0;max-height:430px}.una .enca{flex:none;margin:0}.una .plan{flex:none}.una .tienda{flex:1;min-height:0;max-height:700px}.una .tiempo{margin:0;flex:none}.una .momento{flex:0 1 auto}}
 @container portada (max-height:262px){.hero .nivel h2{font-size:21px}.hero .nivel p{font-size:14.500px}}
-@media(min-width:1021px) and (max-width:1280px){.f2h{grid-template-columns:1.35fr 1fr}.intro{padding:20px 22px;gap:20px}.tienda{grid-template-columns:290px minmax(0,1fr)}}
-@media(min-width:1021px) and (max-height:820px){.una .ic{width:36px;height:36px}.una .mejora li{grid-template-columns:36px 1fr auto;padding:3px 0}.una .sems button{padding:5px 4px}.una .sems b{font-size:22px}.una .dias{padding:7px 11px 9px}.una .dias p{margin-bottom:4px}.una .dl>*{padding:3px}.una .art{min-height:0;padding:8px 6px}.una .reto{padding:14px 16px;gap:7px}.una .enca h2{font-size:22px}}
-@media(min-width:1021px) and (max-height:700px){.una .ic{width:32px;height:32px}.una .mejora li{grid-template-columns:32px 1fr auto;gap:10px}.una .mejora small{font-size:14px;line-height:1.2}.una .mejora ul{margin-bottom:6px}.una .menos{font-size:14.500px;padding:2px 9px}.una .sems b{font-size:20px}.una .sems span,.una .sems em{line-height:1.15}.una .dias{margin-top:9px}.una .dias p{font-size:14px}.una .cinco i{width:28px;height:28px}.una .fallas li button{min-height:38px;padding:3px 6px}.una .fallas strong,.una .fallas small{display:inline}.una .fallas small{margin-left:7px}.una .gr{margin:2px 0 4px}.una .gr b{font-size:25px}.una .art .articulo{height:40px}.una .art strong{font-size:14px}.una .gana{padding:8px 14px}.una .gana li{font-size:14px;padding:0}}
+@media(min-width:1021px) and (max-width:1280px){.f2h{grid-template-columns:1.35fr 1fr}.tienda{grid-template-columns:290px minmax(0,1fr)}}
+@media(min-width:1021px) and (max-height:820px){.una .ic{width:36px;height:36px}.una .mejora li{grid-template-columns:36px 1fr auto;padding:3px 0}.una .sems button{padding:5px 4px}.una .sems b{font-size:22px}.una .dias{padding:7px 11px 9px}.una .dias p{margin-bottom:4px}.una .dl>*{padding:3px}.una .art{min-height:0;padding:8px 6px}.una .enca h2{font-size:22px}}
+@media(min-width:1021px) and (max-height:700px){.una .ic{width:32px;height:32px}.una .mejora li{grid-template-columns:32px 1fr auto;gap:10px}.una .mejora small{font-size:14px;line-height:1.2}.una .mejora ul{margin-bottom:6px}.una .menos{font-size:14.500px;padding:2px 9px}.una .sems b{font-size:20px}.una .sems span,.una .sems em{line-height:1.15}.una .dias{margin-top:9px}.una .dias p{font-size:14px}.una .gr{margin:2px 0 4px}.una .gr b{font-size:25px}.una .art .articulo{height:40px}.una .art strong{font-size:14px}.una .gana{padding:8px 14px}.una .gana li{font-size:14px;padding:0}}
 @container (max-height:290px){.nodo .rot{padding:2px 10px 3px}.nodo b{font-size:16px!important}.nodo .rot span,.nodo .rot em{font-size:14px;display:inline;line-height:1.1}.nodo .rot em{margin-left:5px}.nodo.bajo{top:43%}}
 @media(min-width:1021px) and (max-height:700px){.una .pp .mascota{height:28vh}.una .pp{padding-top:4px}.una .prob{padding:12px 16px}.una .gana h3{font-size:15px}.una .arts{gap:9px}.una .tiempo button{padding:7px 12px}.una .tiempo button b{font-size:14.500px}.una .analisis{gap:8px}.una .analisis .gran{font-size:30px;margin-top:2px!important}.una .asi{padding:9px 14px}.una .analisis .op{min-height:42px;padding:8px 14px}.una .chat .l{padding:8px 13px}.una .plan{padding:10px 18px}.una .plan ul{gap:3px}.una .plan small{line-height:1.2}}
-@media(max-width:1020px){.f2h,.plan{grid-template-columns:minmax(0,1fr)}.hero .nivel{display:block;text-align:left}.retos{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:200px 1fr}.otras{grid-column:1/-1}.tienda{grid-template-columns:minmax(0,1fr)}.rol{grid-template-columns:240px minmax(0,1fr)}.prob{flex-direction:row;gap:20px}.ruta{margin-bottom:16px}}
+@media(max-width:1020px){.f2h,.plan{grid-template-columns:minmax(0,1fr)}.hero .nivel{display:block;text-align:left}.tienda{grid-template-columns:minmax(0,1fr)}.rol{grid-template-columns:240px minmax(0,1fr)}.prob{flex-direction:row;gap:20px}.ruta{margin-bottom:16px}}
 @media(max-width:760px){
 .marcas .largo{display:none}.arts{grid-template-columns:repeat(2,minmax(0,1fr))}.prob{flex-direction:column}.pp .mascota{height:230px}.vacia{grid-template-columns:1fr;text-align:center;justify-items:center;padding:24px;gap:14px}.vacia .mascota{width:170px}
 .sems{display:flex;overflow-x:auto;margin:0 -18px;padding:2px 18px 12px;gap:8px}.sems button{flex:0 0 96px}.sems [aria-pressed=true]:after{display:none}.dias{margin-top:0;padding:10px}.momento{grid-template-columns:minmax(0,1fr)}.dl{grid-template-columns:repeat(5,1fr);gap:5px}.dl b{font-size:16px}
-.ruta{height:auto;container-type:inline-size;padding:10px}.ruta>svg.camino,.nodo .aqui{display:none}.nodo,.nodo.alto,.nodo.bajo{position:static;width:100%;flex-direction:row;text-align:left;gap:12px;padding:3px}.nodo .cofre{width:70px}.nodo .rot{flex:1;margin:0}.plan li{gap:10px}
-.intro{grid-template-columns:minmax(0,1fr);padding:20px;text-align:left}.ip .mascota{width:170px;margin:0 auto}.intro h2{font-size:24px}.chips{margin:0}.lla h2{margin-right:auto}
+.ruta{height:auto;container-type:inline-size;padding:10px}.ruta>svg.camino,.nodo .aqui{display:none}.nodo,.nodo.alto,.nodo.bajo{position:static;width:100%;flex-direction:row;text-align:left;gap:12px;padding:3px}.nodo .cofre{width:70px}.nodo .rot{flex:1;margin:0}.plan li{gap:10px}.chips{margin:0}.lla h2{margin-right:auto}
 .rol{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.cli{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:2px 12px;text-align:left;padding:10px 14px}.cli>.redondo{position:static;order:5;margin-left:auto}.cli .mascota{height:74px;width:74px;margin:0}.cli h2{font-size:20px}.enl2{margin:0;font-size:15px}.sit{order:6;width:100%;padding:7px 12px;font-size:14.500px}.conv{padding:12px 14px}.rolfin{display:block;padding:18px;height:100%}.finp .mascota{height:190px;width:auto;margin:0 auto}.fint h2{font-size:26px}.logros{grid-template-columns:1fr}
 .cab .fecha{order:0}.cab .der{display:flex}.cab .flot{top:54px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
@@ -341,23 +328,36 @@ main .f2h .mejora .ic{width:34px;height:34px;border-radius:10px}main .f2h .mejor
 main .enca h2{font-size:20px;font-weight:800}
 main .nodo b{font-size:15.500px!important;font-weight:800}main .nodo .rot span{font-size:13px}main .nodo .rot em{font-size:13px;font-weight:700}
 main .plan h2{font-size:16px;font-weight:700}main .plan h3{font-size:14px;font-weight:700}main .plan p{font-size:14px}main .plan .gr{font-size:13px;gap:16px}main .plan .gr b{font-size:23px;font-weight:800}main .plan .gr .ico{width:20px;height:20px}
-main .plan strong,main .fallas strong,main .otras strong{font-size:14px;font-weight:700}main .plan small,main .fallas small,main .caso small{font-size:13.500px}
-main :is(.plan,.fallas,.otras) :is(.menos,.mas),main .fallas .rev,main .otras .rev{font-size:13px;font-weight:700}main :is(.plan,.fallas,.otras) :is(.menos,.mas){padding:2px 9px}
-main :is(.plan,.otras,.caso) .ic{width:34px;height:34px;border-radius:10px}main :is(.plan,.otras,.caso) .ic .ico{width:19px;height:19px}main .plan li,main .otras li button{grid-template-columns:34px 1fr auto;gap:11px}main .otras li button{grid-template-columns:34px 1fr auto 15px;min-height:46px}
-main .reto h3{font-size:15px;font-weight:700}main .reto p{font-size:14px}main .reto .puntos{font-size:13.500px}main .reto .sello{width:36px;height:40px}main .reto .sello .ico{width:19px}main .reto .cinco i{width:26px;height:26px}main .reto .cinco .ico{width:18px;height:18px}main .reto .btn{font-size:14px;min-height:38px}main .fallas h4{font-size:13.500px;font-weight:600;color:var(--suave)}
+main .plan strong{font-size:14px;font-weight:700}main .plan small{font-size:13.500px}
+main .plan :is(.menos,.mas){font-size:13px;font-weight:700}main .plan :is(.menos,.mas){padding:2px 9px}
+main .plan .ic{width:34px;height:34px;border-radius:10px}main .plan .ic .ico{width:19px;height:19px}main .plan li{grid-template-columns:34px 1fr auto;gap:11px}
 main .chips button{font-size:14px;min-height:36px;padding:0 12px}main .tiempo button b{font-size:14px;font-weight:700}main .tiempo small{font-size:13px}main .momento .tit h2,main .analisis h2{font-size:16px;font-weight:700}main .momento .tit span{font-size:13px}
 main .chat .l,main .analisis p,main .asi,main .analisis .op{font-size:14.500px}main .chat .l small{font-size:13px}main .chat .n{font-size:13.500px}main .analisis p.gran{font-size:28px;font-weight:800}main .analisis .gran small{font-size:15px}main .asi b{font-size:13.500px;font-weight:700}main .analisis .btn{font-size:14.500px}main .analisis .op{min-height:44px;font-weight:500}
 main .nt3{display:flex;align-items:center;gap:5px;margin-top:3px;color:var(--oro-t);font-weight:600}main .nt3 .mon{width:18px;height:18px}
-main .intro h2{font-size:23px;font-weight:800;margin-bottom:2px}main .intro .it p{font-size:15px}main .intro .it p.nt{font-size:13.500px}main .intro .btn{font-size:15px}main .otras h3{font-size:14px;font-weight:700}
 #practica .cli h2{font-size:21px;font-weight:800}#practica .enl2,#practica .sit{font-size:14px}#practica #conv .l{font-size:15px}#practica .chk{font-size:13.500px;font-weight:500}#practica #conv .n,#practica .pista{font-size:14px}#practica .pista{font-weight:500}#practica .comp textarea{font-size:15.500px}#practica .comp .btn,#practica .comp .enl{font-size:14.500px}
 #practica .fint h2{font-size:25px;font-weight:800}#practica .fint p,#practica .logros li{font-size:14.500px}#practica .logros li{font-weight:500}#practica .asi{font-size:14.500px}#practica .asi b{font-size:13.500px;font-weight:700}#practica .fint p.gano{font-size:15.500px}#practica .fint .btn{font-size:15px}
 @media(max-width:760px){#practica .comp textarea{font-size:16px}}
-@media(min-width:1021px){.una .intro{min-height:min(460px,62vh)}}
 /* Tienda: 15 artículos en 5 × 3 */
 @media(min-width:1021px){main .vit{container-type:inline-size}main .arts{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}main .art strong{font-size:13.500px;font-weight:700}main .pre,main .ya{font-size:13.500px}}
 @container (max-width:560px){main .arts{gap:7px}main .art{padding:6px 3px}main .art strong{font-size:12.500px}main .art .articulo{padding:5px}}
 main .vit .enca p{font-size:14px}
 @media(min-width:1021px) and (max-width:1180px){main .pest button{padding-left:11px;padding-right:11px;font-size:14.500px}main .marcas{gap:10px}}
+/* ================= 2.1: tendencias y un solo Retos ================= */
+.td{font-style:normal;display:inline-flex;align-items:center;gap:3px;line-height:1.2;white-space:nowrap}.td svg{width:8px;height:7px;flex:none}
+main .td{font-size:12.500px;font-weight:600}main .td.sube{color:var(--menta-t)}main .td.baja{color:var(--rojo)}main .td.igual{color:var(--suave)}
+main .sems .td{min-height:16px;margin-top:1px}main .sems [aria-pressed=true] .td.sube{color:#7FE3C2}main .sems [aria-pressed=true] .td.baja{color:#FFB9C4}main .sems [aria-pressed=true] .td.igual{color:#fff}
+main .dl>*{grid-template-columns:auto auto;justify-content:center;column-gap:6px;align-items:center}main .dl>*>span{grid-column:1/-1}main .dl .sin b{grid-column:1/-1}main .dl button>b:nth-last-child(2):has(+.td:empty){grid-column:1/-1}main .dl .td:empty{display:none}main .dl .td{font-size:12px}
+.reta{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF);padding:26px 30px}
+.rp{display:grid;place-items:center;min-height:0}.rp .mascota{height:min(380px,52vh);width:auto;max-width:100%}
+.rl{display:flex;flex-direction:column}main .rl .tit{margin-bottom:8px}main .rl .tit h2{font-size:19px;font-weight:800;color:var(--marca)}main .rl .tit span{font-size:13px}
+.rl li button[data-a=verFallas]{display:grid;grid-template-columns:34px 1fr auto 15px;gap:12px;align-items:center;width:100%;text-align:left;padding:6px 8px;min-height:48px;border-radius:12px}.rl li button[data-a=verFallas]:hover{background:var(--niebla)}
+main .rl .ic{width:34px;height:34px;border-radius:10px}main .rl .ic .ico{width:19px;height:19px}main .rl strong{font:700 15px/1.25 var(--tit);color:var(--tinta)}main .rl .menos{font-size:13.500px;font-weight:700;padding:3px 11px}.rl .fl{width:15px!important;transition:transform .2s}.rl [aria-expanded=true] .fl{transform:rotate(180deg)}
+.cuales{display:flex;flex-wrap:wrap;gap:6px;padding:2px 8px 8px 54px}.cuales button{display:flex;align-items:center;gap:6px;min-height:34px;padding:0 11px;border-radius:99px;background:var(--hielo);color:var(--marca);font-weight:600;font-size:13.500px;white-space:nowrap}.cuales button:hover{background:#D5E0FF}.cuales small{font-size:12.500px;font-weight:500;color:var(--texto)}.cuales .ico{width:15px;height:15px;color:var(--menta-t)}
+.rl>.btn{margin-top:14px;font-size:15px}.rl .nt{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:11px;font-size:13.500px}.rl .nada{margin:4px 0 2px;font-size:15px}
+.suena{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:24px;background:linear-gradient(170deg,#D9E3FF,#E6E4FB);position:relative}.suena>.redondo{position:absolute;left:18px;top:18px}.suena .mascota{height:min(340px,46vh);width:auto;max-width:100%}.suena h2{font-size:26px;font-weight:800;color:var(--marca);margin-top:10px}.suena p{font-size:15px;max-width:44ch;text-wrap:balance;margin-bottom:12px}.suena .btn .ico{animation:timbre 1.4s infinite}@keyframes timbre{0%,40%,100%{transform:none}10%,30%{transform:rotate(-14deg)}20%{transform:rotate(14deg)}}
+#practica .logros{grid-template-columns:1fr;gap:6px}#practica .logros li b{margin-left:auto;font:700 14px var(--tit)}
+@media(min-width:1021px) and (max-height:700px){.reta{padding:16px 26px}main .rl{padding:14px 18px}.rl li button[data-a=verFallas]{min-height:42px;padding:3px 8px}.cuales{padding-bottom:4px}.rl>.btn{margin-top:8px;min-height:42px}.rl .nt{margin-top:9px}}
+@media(max-width:760px){.reta{grid-template-columns:minmax(0,1fr);padding:16px 14px;gap:12px}.rp .mascota{height:180px}.cuales{padding-left:8px}main .dl>*{display:flex;flex-direction:column;gap:0}main .dl .td:empty{display:block;min-height:14px}}
 </style>
 </head>
 <body>
@@ -366,7 +366,7 @@ main .vit .enca p{font-size:14px}
 <aside class="menu" id="menu" aria-label="Menú de Pandora"></aside><div class="velo" id="velo" data-a="velo"></div>
 <main><header class="cab" id="cab"></header><div class="barra" id="barra"></div><div id="vista"></div></main>
 </div>
-<dialog id="practica" aria-label="Práctica del día"></dialog>
+<dialog id="practica" aria-label="Reto del día"></dialog>
 <dialog id="subida" aria-label="Subiste de nivel"></dialog>
 <div class="tip" id="tip" aria-hidden="true"></div><div class="brindis" id="brindis" role="status"></div>
 <script>
@@ -614,7 +614,7 @@ function datosEjemplo(perfil='experto') {
   function llamada(fecha, hora, lista, k) {
     const puntos = {}, detalle = {}, duracion = 180 + (20-lista[1])*15;
     indicadores.forEach((d,i) => {
-      const p = lista[i], falta = d.max-p, mal = falta > d.max*.15, m = momentos[d.id];
+      const p = lista[i], falta = d.max-p, mal = falta > d.max*.2, m = momentos[d.id];
       const motivo = {
         saludo: falta ? 'Faltó presentarte con nombre y línea.' : 'Saludo completo, con nombre y línea.',
         tiempo: falta ? `Duró ${min(duracion)}. El ideal son 3 min.` : 'Dentro del tiempo ideal.',
@@ -645,66 +645,66 @@ function datosEjemplo(perfil='experto') {
     niveles:[ { nombre:'Aprendiz', desde:0 }, { nombre:'Explorador', desde:60 }, { nombre:'Experto', desde:75 }, { nombre:'Maestro', desde:85 }, { nombre:'Leyenda', desde:95 } ],
     llamadas,
     meses_anteriores:[ { mes:'2026-11', nota:76.4 }, { mes:'2026-10', nota:73.1 }, { mes:'2026-09', nota:68.9 }, { mes:'2026-08', nota:71.5 } ],
-    progreso:{ monedas:640, racha:4, practico_hoy:false, revisiones:[], revisiones_hoy:0, retos_cobrados:[], comprados:['corbatin'], puesto:{} },
+    progreso:{ monedas:640, racha:4, practico_hoy:false, revisiones:[], revisiones_hoy:0, comprados:['corbatin'], puesto:{} },
     practica:{ escenarios:ESCENARIOS },
   };
 }
 
-/* ---------- Práctica: guiones del juego de rol ----------
-   Pandorito hace de cliente. En cada turno, «espera» son las cosas que debe decir el asesor.
-   «pistas» son expresiones regulares, sin tildes y en minúscula: basta con que una aparezca. */
+/* ---------- Reto del día: guiones de la llamada ----------
+   Pandorito hace de cliente. Cada guion es una llamada completa: un momento por indicador.
+   En cada momento, «espera» son las cosas que debe decir el asesor. «pistas» son expresiones regulares,
+   sin tildes y en minúscula: basta con que una aparezca. */
+const PISTAS = {
+  saluda:['buen[oa]s?\\b','\\bhola\\b'],
+  presenta:['le habla','te habla','habla con \\w+','mi nombre es','me llamo','\\bsoy \\w+'],
+  avisa:['revis','verific','valid','consult','mir(o|ar|e)\\b','busc'],
+  cuanto:['minut','segund','\\bun momento de'],
+  empatia:['entiendo','comprendo','lament','disculp','tiene razon','lo siento','que pena'],
+  asume:['yo (me|lo|voy)','me encargo','voy a','vamos a','mi cuenta','personalmente','le ayudo'],
+  hizo:['corregi','correg','actualic','arregl','ajust','cambi','solucion','registr'],
+  cuando:['hoy','manana','hora','\\bdias?\\b','minut','inmediat','de una vez'],
+  confirma:['confirm','resum','quedamos','recuerde','qued(o|a)\\b','duda','claro','algo mas','otra cosa'],
+  despide:['gracias','feliz','buen(a|as|os)? (dia|tarde|noche)','hasta luego','que este','que tenga','linda'],
+};
+const pide = (id,texto) => ({ id, texto, pistas:PISTAS[id] });
 const ESCENARIOS = [
-  { id:'saludo', indicador:'saludo', cliente:'Marcela', situacion:'Marcela llama por primera vez y no sabe si marcó bien.', turnos:[
-    { cliente:'¿Aló? ¿Buenas?', espera:[
-        { id:'saluda', texto:'Saludar', pistas:['buen[oa]s?\\b','\\bhola\\b'] },
-        { id:'nombre', texto:'Decir tu nombre', pistas:['le habla','te habla','habla con \\w+','mi nombre es','me llamo','\\bsoy \\w+'] },
-        { id:'linea', texto:'Decir la línea', pistas:['linea','enlace','atencion','servicio al cliente','pandora'] } ],
-      insiste:'Perdón, ¿con quién hablo? ¿Esta es la línea de planillas?', ejemplo:'Buenos días, le habla Sara, de la línea de atención de Enlace.' },
-    { cliente:'Ah, qué bueno. Soy Marcela Ríos y tengo un problema con mi planilla.', espera:[
-        { id:'trato', texto:'Llamarla por su nombre', pistas:['marcela','senora rios','dona marcela'] },
-        { id:'ofrece', texto:'Ofrecer ayuda', pistas:['ayud','colabor','con (mucho )?gusto','revis','cuent[ea]','estoy para'] } ],
-      insiste:'¿Entonces sí me puede ayudar con eso?', ejemplo:'Con mucho gusto, Marcela. Cuénteme qué pasó con su planilla y lo revisamos.' } ] },
-  { id:'tiempo', indicador:'tiempo', cliente:'Andrés', ropa:{ cabeza:'gorra' }, situacion:'Andrés tiene prisa. Necesitas unos minutos para revisar su caso.', turnos:[
-    { cliente:'Necesito saber por qué mi planilla sale con error. Estoy de afán.', espera:[
-        { id:'avisa', texto:'Avisar qué vas a hacer', pistas:['revis','verific','valid','consult','mir(o|ar|e)\\b','busc'] },
-        { id:'cuanto', texto:'Decir cuánto tarda', pistas:['minut','segund','\\bun momento de'] } ],
-      insiste:'¿Y eso se demora mucho?', ejemplo:'Voy a revisar su planilla, me toma dos minutos. Sigo en línea con usted.' },
-    { cliente:'Bueno, aquí espero… ¿Aló? ¿Sigue ahí?', espera:[
-        { id:'presente', texto:'Confirmar que sigues ahí', pistas:['sigo','aqui estoy','aqui sigo','\\bsi\\b.*(senor|andres)','claro que si'] },
-        { id:'avance', texto:'Contar en qué vas', pistas:['ya (casi|encontre|estoy|tengo|vi)','encontre','estoy (revis|termin|valid|verific)','falta','me queda'] } ],
-      insiste:'Es que no escuchaba nada. ¿Encontró algo?', ejemplo:'Sí, Andrés, aquí sigo. Ya encontré el error y en un minuto le cuento cómo lo corregimos.' } ] },
-  { id:'respuesta', indicador:'respuesta', cliente:'Gloria', ropa:{ cara:'gafas' }, situacion:'Ya corregiste el dato de Gloria. Falta explicárselo completo.', turnos:[
-    { cliente:'¿Y entonces qué pasó con mi planilla? ¿Ya quedó?', espera:[
-        { id:'que', texto:'Qué hiciste', pistas:['corregi','correg','actualic','arregl','ajust','cambi','solucion'] },
-        { id:'sigue', texto:'Qué sigue', pistas:['correo','mensaje','confirmacion','recib','le llega','no tiene que'] },
-        { id:'cuando', texto:'Cuándo queda', pistas:['hoy','manana','hora','\\bdias?\\b','minut','inmediat','de una vez'] } ],
-      insiste:'Pero no me queda claro. ¿Tengo que hacer algo más? ¿Cuándo queda lista?', ejemplo:'Ya corregimos el dato, doña Gloria. Hoy le llega un correo con la confirmación y mañana queda al día.' },
-    { cliente:'¿Y si mañana no me aparece al día?', espera:[
-        { id:'plan', texto:'Dar una salida concreta', pistas:['llam','escrib','comuni','marc(a|ar|que)\\b','contact'] },
-        { id:'dato', texto:'Dar un número de caso o un dato', pistas:['caso','radicado','ticket','numero','referencia','a mi nombre'] } ],
-      insiste:'¿Y me toca volver a explicar todo desde el principio?', ejemplo:'Si no le aparece, nos llama con el número de caso 4587 y lo retomamos sin que tenga que explicar todo otra vez.' } ] },
-  { id:'cliente', indicador:'cliente', cliente:'Don Hernán', ropa:{ cabeza:'vueltiao' }, situacion:'Don Hernán está molesto y preocupado por su pago.', turnos:[
-    { cliente:'¡Es la tercera vez que llamo! Me preocupa que se me atrase el pago.', espera:[
-        { id:'empatia', texto:'Reconocer cómo se siente', pistas:['entiendo','comprendo','lament','disculp','tiene razon','lo siento','que pena'] },
-        { id:'tema', texto:'Nombrar lo que le preocupa', pistas:['pago','atras','tercera','tres veces','varias veces'] } ],
-      insiste:'Sí, pero a nadie le importa lo del pago…', ejemplo:'Lo entiendo, don Hernán, y lamento que haya tenido que llamar tres veces. Vamos a cuidar que su pago no se atrase.' },
-    { cliente:'Es que siempre me dicen que es culpa del sistema.', espera:[
-        { id:'asume', texto:'Hacerte cargo', pistas:['yo (me|lo|voy)','me encargo','voy a','vamos a','mi cuenta','personalmente','le ayudo'] },
-        { id:'accion', texto:'Decir qué vas a hacer ya', pistas:['revis','corrig','correg','solucion','dej(o|ar)','ahora','ya mismo','hoy','en este momento'] } ],
-      insiste:'¿Y usted qué va a hacer diferente?', ejemplo:'Esta vez me encargo yo: voy a corregirlo ahora mismo y no cuelgo hasta que quede listo.' } ] },
-  { id:'cierre', indicador:'cierre', cliente:'Paula', ropa:{ cuello:'bufanda' }, situacion:'Todo quedó resuelto. Falta cerrar bien la llamada.', turnos:[
-    { cliente:'Ah, listo. Entonces creo que eso era todo.', espera:[
-        { id:'resume', texto:'Resumir lo acordado', pistas:['confirm','resum','entonces','quedamos','recuerde','qued(o|a)\\b'] },
-        { id:'duda', texto:'Preguntar si quedó claro o si necesita algo más', pistas:['duda','claro','algo mas','otra cosa','alguna pregunta'] } ],
-      insiste:'Mmm, espere, ¿al final qué fue lo que quedó?', ejemplo:'Para confirmar: su dato quedó corregido y hoy le llega el correo. ¿Le puedo ayudar con algo más?' },
-    { cliente:'No, todo claro. Muchas gracias.', espera:[
-        { id:'agradece', texto:'Agradecer la llamada', pistas:['gracias','con gusto','un placer','fue un gusto'] },
-        { id:'despide', texto:'Despedirte', pistas:['feliz','buen(a|as|os)? (dia|tarde|noche)','hasta luego','que este','que tenga','adios','linda'] } ],
-      insiste:'Bueno… ¿cuelgo entonces?', ejemplo:'Gracias por comunicarse con nosotros, Paula. Que tenga un feliz día.' } ] },
+  { id:'planilla', cliente:'Andrés', ropa:{ cabeza:'gorra' }, situacion:'Andrés tiene prisa: su planilla sale con error.', turnos:[
+    { indicador:'saludo', cliente:'¿Aló? ¿Buenas?', espera:[ pide('saluda','Saludar'), pide('presenta','Decir tu nombre') ],
+      insiste:'Perdón, ¿con quién hablo?', ejemplo:'Buenos días, le habla Sara, de la línea de atención de Enlace. ¿En qué le ayudo?' },
+    { indicador:'tiempo', cliente:'Soy Andrés. Mi planilla sale con error y estoy de afán.', espera:[ pide('avisa','Avisar qué vas a hacer'), pide('cuanto','Decir cuánto tarda') ],
+      insiste:'¿Y eso se demora mucho?', ejemplo:'Voy a revisar su planilla, Andrés. Me toma dos minutos y sigo en línea con usted.' },
+    { indicador:'cliente', cliente:'Es la segunda vez que me pasa. Me preocupa que se atrase el pago.', espera:[ pide('empatia','Reconocer cómo se siente'), pide('asume','Hacerte cargo') ],
+      insiste:'Sí, pero ¿quién me responde por eso?', ejemplo:'Lo entiendo, Andrés, y lamento que le haya pasado otra vez. Yo me encargo de que su pago no se atrase.' },
+    { indicador:'respuesta', cliente:'¿Y entonces ya quedó?', espera:[ pide('hizo','Contar qué hiciste'), pide('cuando','Decir cuándo queda') ],
+      insiste:'No me queda claro. ¿Cuándo queda lista?', ejemplo:'Ya corregimos el dato. Hoy le llega un correo y mañana su planilla aparece al día.' },
+    { indicador:'cierre', cliente:'Ah, listo. Creo que eso era todo.', espera:[ pide('confirma','Confirmar que todo quedó claro'), pide('despide','Agradecer y despedirte') ],
+      insiste:'Bueno… ¿entonces ya cuelgo?', ejemplo:'¿Le quedó alguna duda? Gracias por llamar, Andrés. Que tenga un feliz día.' } ] },
+  { id:'mora', cliente:'Doña Gloria', ropa:{ cara:'gafas' }, situacion:'Doña Gloria recibió un aviso de mora y no entiende por qué.', turnos:[
+    { indicador:'saludo', cliente:'Sí, ¿buenas tardes?', espera:[ pide('saluda','Saludar'), pide('presenta','Decir tu nombre') ],
+      insiste:'¿Con quién tengo el gusto?', ejemplo:'Buenas tardes, le habla Sara, de Enlace. ¿Con quién tengo el gusto?' },
+    { indicador:'cliente', cliente:'Habla Gloria. Me llegó un aviso de mora y yo sí pagué. ¡Qué angustia!', espera:[ pide('empatia','Reconocer cómo se siente'), pide('asume','Hacerte cargo') ],
+      insiste:'Es que no sé qué hacer con ese aviso…', ejemplo:'La entiendo, doña Gloria, y qué pena con usted. Yo me encargo de aclarar ese aviso.' },
+    { indicador:'tiempo', cliente:'¿Y qué tengo que hacer?', espera:[ pide('avisa','Avisar qué vas a hacer'), pide('cuanto','Decir cuánto tarda') ],
+      insiste:'¿Espero en la línea o la llamo después?', ejemplo:'Usted nada. Voy a validar su pago en el sistema y me tardo tres minutos.' },
+    { indicador:'respuesta', cliente:'¿Encontró algo?', espera:[ pide('hizo','Contar qué hiciste'), pide('cuando','Decir cuándo queda') ],
+      insiste:'¿Pero ya no voy a aparecer en mora?', ejemplo:'Sí. Su pago estaba con otro número y ya lo corregimos. Mañana el aviso desaparece.' },
+    { indicador:'cierre', cliente:'Ay, qué alivio. Muchas gracias.', espera:[ pide('confirma','Confirmar que todo quedó claro'), pide('despide','Agradecer y despedirte') ],
+      insiste:'¿Entonces no tengo que hacer nada más?', ejemplo:'Con gusto. Le confirmo: su pago quedó registrado. Gracias por llamar, que tenga una linda tarde.' } ] },
+  { id:'retiro', cliente:'Don Hernán', ropa:{ cabeza:'vueltiao' }, situacion:'Don Hernán está molesto: llama por tercera vez por lo mismo.', turnos:[
+    { indicador:'saludo', cliente:'¿Aló? ¡Por fin contestan!', espera:[ pide('saluda','Saludar'), pide('presenta','Decir tu nombre') ],
+      insiste:'¿Y usted quién es?', ejemplo:'Buenos días, le habla Sara, de Enlace. Cuénteme en qué le ayudo.' },
+    { indicador:'cliente', cliente:'¡Es la tercera vez que llamo! Retiré a un empleado y me lo siguen cobrando.', espera:[ pide('empatia','Reconocer cómo se siente'), pide('asume','Hacerte cargo') ],
+      insiste:'Siempre me dicen que es culpa del sistema.', ejemplo:'Tiene razón, don Hernán, y lamento que haya tenido que llamar tres veces. Esta vez me encargo yo.' },
+    { indicador:'tiempo', cliente:'Bueno, ¿y qué va a hacer?', espera:[ pide('avisa','Avisar qué vas a hacer'), pide('cuanto','Decir cuánto tarda') ],
+      insiste:'¿Otra vez me va a dejar esperando?', ejemplo:'Voy a revisar la fecha del retiro. Me toma dos minutos y no lo dejo solo en la línea.' },
+    { indicador:'respuesta', cliente:'¿Sí aparece el retiro?', espera:[ pide('hizo','Contar qué hiciste'), pide('cuando','Decir cuándo queda') ],
+      insiste:'¿Y desde cuándo me dejan de cobrar?', ejemplo:'No aparecía, pero ya lo registré. Desde hoy no se lo cobramos y en dos días le llega el ajuste.' },
+    { indicador:'cierre', cliente:'Listo. Ojalá sea la última vez.', espera:[ pide('confirma','Confirmar que todo quedó claro'), pide('despide','Agradecer y despedirte') ],
+      insiste:'¿Eso es todo?', ejemplo:'Le confirmo: el retiro quedó registrado. Gracias por su paciencia, don Hernán. Feliz día.' } ] },
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.7';
+const VERSION = '2.1.0';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -715,12 +715,9 @@ const DENTRO = window.parent !== window;
 
 /* ---------- Reglas que se pueden ajustar ---------- */
 const REGLAS = {
-  reto_llamadas: 5,        // llamadas de la semana en las que hay que lograr el indicador
-  reto_logro: .9,          // se logra con el 90 % o más de los puntos del indicador
-  reto_monedas: 80,
-  practica_base: 20, practica_extra: 30,        // máximo 50 al día
+  reto_base: 40, reto_extra: 60,                // reto del día (la llamada con Pandorito): máximo 100, una vez al día
   revision_monedas: 10, revisiones_dia: 5,      // máximo 50 al día
-  falla: .15,              // se considera falla perder más del 15 % del indicador
+  falla: .2,               // se considera falla sacar menos del 80 % del indicador
 };
 
 /* ---------- Utilidades ---------- */
@@ -782,13 +779,13 @@ function normalizar(crudo) {
     const pts=ind.map(c=>{ const p=l.puntos?.[c.id]; if(!num(p)||p<0||p>c.max) falla(`llamada ${l.id}: puntos.${c.id} debe estar entre 0 y ${c.max}`); return p; });
     return { ...l, detalle:l.detalle||{}, pts, nota:suma(pts) };
   }).filter(l=>l.fecha<=r.hoy).sort((a,b)=>a.fecha+a.hora.padStart(5,'0')<b.fecha+b.hora.padStart(5,'0')?-1:1);
-  const pr = { monedas:0, racha:0, practico_hoy:false, revisiones:[], revisiones_hoy:0, retos_cobrados:[], comprados:[], puesto:{}, ...r.progreso };
+  const pr = { monedas:0, racha:0, practico_hoy:false, revisiones:[], revisiones_hoy:0, comprados:[], puesto:{}, ...r.progreso };
   if (!num(pr.monedas)||!num(pr.racha)) falla('progreso.monedas y progreso.racha deben ser números');
   return { asesor:r.asesor, hoy:r.hoy, bono:num(r.bono)?r.bono:95, indicadores:ind, niveles:r.niveles, llamadas, meses:(r.meses_anteriores||[]).filter(m=>m.mes&&num(m.nota)), progreso:pr, escenarios:r.practica?.escenarios||[] };
 }
 
 /* ---------- Estado ---------- */
-const CLAVE = 'pandora-mi-calidad-demo-v4';
+const CLAVE = 'pandora-mi-calidad-demo-v5';
 let D = null, M = null;       // D: datos vigentes. M: el mes calculado a partir de D
 let problema = null;
 let U = { perfil:'experto', semana:null, avisosVistos:false };   // lo que es solo de la pantalla
@@ -801,7 +798,7 @@ function iniciarDemo(limpio) {
   const d=normalizar(EJEMPLO(U.perfil)); if(g) d.progreso=g.progreso;
   ponerDatosVigentes(d); guardar();
 }
-function cambiarPerfil(p) { const pr=D.progreso; U={ perfil:p, semana:null, avisosVistos:false }; const d=normalizar(EJEMPLO(p)); d.progreso={ ...pr, retos_cobrados:[] }; ponerDatosVigentes(d); guardar(); }
+function cambiarPerfil(p) { const pr=D.progreso; U={ perfil:p, semana:null, avisosVistos:false }; const d=normalizar(EJEMPLO(p)); d.progreso=pr; ponerDatosVigentes(d); guardar(); }
 /* En producción no se guarda nada en el navegador: la verdad la tiene Pandora */
 function guardar() { if (CFG.demo) try { localStorage.setItem(CLAVE, JSON.stringify({ progreso:D.progreso, U })); } catch {} }
 
@@ -852,18 +849,18 @@ function comoLlegar(p) {
   return d.slice(0,k).map(c=>({ ...c, sube:c.pierde*Math.min(1,parte(k)), de5:Math.min(5,Math.max(1,Math.ceil(parte(k)*5-1e-6))) }));
 }
 
-/* ---------- Retos: los tres indicadores más débiles, con las llamadas donde se falló ----------
-   Se escogen con las semanas cerradas del mes, para que no cambien a mitad de semana. En la primera semana, con lo que haya. */
-function retos() {
-  const s=M.semanas[M.actual], cerr=M.semanas.filter(x=>x.estado==='cerrada'&&x.pts), base=cerr.length?promPts(cerr):M.pts;
-  return debiles(base).slice(0,3).map(c=>{
-    const id=`${s.lunes}:${c.id}`, pide=Math.ceil(c.max*REGLAS.reto_logro), deSemana=s.con.flatMap(d=>d.llamadas);
-    const lleva=Math.min(REGLAS.reto_llamadas, deSemana.filter(l=>l.pts[c.i]>=pide).length);
-    const fallas=M.llamadas.filter(l=>esFalla(l,c.i)).reverse();
-    return { ...c, id, idInd:c.id, pide, lleva, total:REGLAS.reto_llamadas, premio:REGLAS.reto_monedas, fallas, cobrado:D.progreso.retos_cobrados.includes(id), listo:lleva>=REGLAS.reto_llamadas };
-  });
-}
-const porCobrar = () => M.pts ? retos().filter(r=>r.listo&&!r.cobrado) : [];
+/* ---------- Tendencia: cuánto subió o bajó frente a la semana o el día anterior con llamadas del mismo mes ----------
+   Se restan las notas como se ven en pantalla, para que la cuenta cuadre a simple vista. El primero no tiene tendencia. */
+const cambio = (n,antes) => n===null||antes===undefined ? null : Math.round((bajo(n)-bajo(antes))*10)/10;
+const tendSemana = s => { const a=M.semanas.filter(x=>x.i<s.i&&x.pts).at(-1); return { d:cambio(s.nota,a?.nota), con:a&&`la semana ${a.numero}` }; };
+const tendDia = d => { const a=M.semanas.flatMap(s=>s.con).filter(x=>x.fecha<d.fecha).at(-1); return { d:cambio(d.nota,a?.nota), con:a&&`el ${a.dia.toLowerCase()} ${a.n}` }; };
+
+/* ---------- Retos: en qué indicadores falló este mes y en cuántas llamadas, del peor al mejor ---------- */
+const fallos = () => D.indicadores.map((c,i)=>({ ...c, i, lista:M.llamadas.filter(l=>esFalla(l,i)).reverse(), pierde:M.pts?c.max-M.pts[i]:0 })).filter(c=>c.lista.length).sort((a,b)=>b.lista.length-a.lista.length||b.pierde-a.pierde);
+/* El guion de hoy: rota cada día y, si repite el mismo día, pasa al siguiente */
+let otraVez=0;
+const guionDeHoy = () => D.escenarios.length ? D.escenarios[(Math.round(aFecha(D.hoy)/864e5)+otraVez)%D.escenarios.length] : null;
+const retoPendiente = () => !!D.escenarios.length && !D.progreso.practico_hoy;
 const claveRev = (l,i) => `${l.id}:${D.indicadores[i].id}`;
 const revisada = (l,i) => D.progreso.revisiones.includes(claveRev(l,i));
 
@@ -891,7 +888,7 @@ function emitir(tipo, datos={}) {
 }
 const evento = (nombre, datos={}) => emitir('calidad:evento', { nombre, ...datos });
 
-/* Práctica: juego de rol. Pandorito es el cliente que llama y el asesor le contesta escribiendo.
+/* El reto del día: juego de rol. Pandorito es el cliente que llama y el asesor le contesta escribiendo.
 
    El «motor» decide qué responde el cliente. Hay dos con la misma forma:
      motorGuion  reglas y guion, funciona sin internet (por defecto)
@@ -926,6 +923,8 @@ const motor = x => (CFG.llm&&DENTRO ? motorLLM : motorGuion)(x);
 
 /* ---------- Estado de la llamada de práctica ---------- */
 let P=null, relojP=null;
+/* Primero suena: se ve quién llama y el asesor contesta */
+function sonar() { const e=guionDeHoy(); if(!e) return; P={ e, suena:true }; if(!$('#practica').open) $('#practica').showModal(); pintarPractica(); }
 function empezarPractica(id) {
   const e=D.escenarios.find(x=>x.id===id); if(!e) return;
   P={ e, t:0, intento:0, hist:[{ de:'cliente', texto:e.turnos[0].cliente }], logrados:[], puntos:{}, emo:'preocupado', pensando:false, pista:false, t0:Date.now(), fin:null };
@@ -934,7 +933,7 @@ function empezarPractica(id) {
   pintarPractica();
 }
 async function contestar(texto) {
-  if(!P||P.pensando||P.fin||!texto.trim()) return;
+  if(!P||P.suena||P.pensando||P.fin||!texto.trim()) return;
   const yo=P, t=P.e.turnos[P.t], antes=P.logrados, msj={ de:'asesor', texto:esc(texto.trim()) };
   P.hist.push(msj); P.pensando=true; P.pista=false; pintarPractica();
   const [r]=await Promise.all([motor({ escenario:P.e, turno:P.t, intento:P.intento, historial:P.hist, mensaje:texto.trim(), logrados:antes }), new Promise(s=>setTimeout(s,quieto?0:900))]);
@@ -952,19 +951,25 @@ async function contestar(texto) {
 }
 function terminarPractica() {
   clearInterval(relojP);
-  const todos=P.e.turnos.flatMap((t,i)=>t.espera.map(e=>({ texto:e.texto, v:P.puntos[`${i}:${e.id}`]||0, ejemplo:t.ejemplo }))), logro=Math.round(prom(todos.map(x=>x.v))*100), pr=D.progreso, repetida=pr.practico_hoy;
-  const monedas=repetida?0:REGLAS.practica_base+Math.round(REGLAS.practica_extra*logro/100);
+  const todos=P.e.turnos.flatMap((t,i)=>t.espera.map(e=>({ texto:e.texto, v:P.puntos[`${i}:${e.id}`]||0, ejemplo:t.ejemplo, ind:D.indicadores.find(c=>c.id===(t.indicador||P.e.indicador)) }))), logro=Math.round(prom(todos.map(x=>x.v))*100), pr=D.progreso, repetida=pr.practico_hoy;
+  const monedas=repetida?0:REGLAS.reto_base+Math.round(REGLAS.reto_extra*logro/100);
   if(!repetida) { pr.practico_hoy=true; pr.racha+=1; pr.monedas+=monedas; }
-  P.fin={ todos, logro, monedas, repetida }; guardar();
-  evento('practica_terminada',{ escenario:desesc(P.e.id), indicador:desesc(P.e.indicador), logro, monedas, repetida, fecha:D.hoy });
+  /* Si todos los momentos tienen indicador, el resultado se muestra por indicador */
+  const inds=todos.every(x=>x.ind) ? D.indicadores.filter(c=>todos.some(x=>x.ind===c)).map(c=>({ id:c.id, texto:c.nombre, v:prom(todos.filter(x=>x.ind===c).map(x=>x.v)) })) : null;
+  P.fin={ todos, lista:inds||todos, logro, monedas, repetida }; otraVez++; guardar();
+  evento('practica_terminada',{ escenario:desesc(P.e.id), logro, resultados:Object.fromEntries((inds||[]).map(x=>[desesc(x.id),Math.round(x.v*100)])), monedas, repetida, fecha:D.hoy });
   pintarPractica(); if(logro>=80) confeti($('#practica'),90);
 }
 function pintarPractica(foco=true) {
   const d=$('#practica'), e=P.e, ropa={ ...(e.ropa||{}), cliente:true };
+  if(P.suena) {
+    d.innerHTML=`<div class="suena"><button class="redondo" data-a="pCerrar" aria-label="Cerrar">${ico('x')}</button>${mascota('saluda','',ropa)}<h2 tabindex="-1">Pandorito te va a llamar</h2><p>${e.situacion}</p><button class="btn" data-a="practicar" data-id="${e.id}">${ico('tel')} Contestar la llamada</button></div>`;
+    $('.btn',d).focus(); return;
+  }
   if(P.fin) {
-    const f=P.fin, emo=f.logro>=90?'celebra':f.logro>=70?'feliz':f.logro>=50?'anima':'preocupado', flojos=f.todos.filter(x=>x.v<1);
+    const f=P.fin, emo=f.logro>=90?'celebra':f.logro>=70?'feliz':f.logro>=50?'anima':'preocupado', flojos=f.todos.filter(x=>x.v<1).sort((a,b)=>a.v-b.v);
     d.innerHTML=`<div class="rol rolfin"><div class="finp">${mascota(emo,f.logro>=70?'gcelebra':'')}</div><div class="fint"><h2 tabindex="-1">${f.logro>=90?'¡Excelente llamada!':f.logro>=70?'¡Muy bien!':f.logro>=50?'Vas por buen camino':'Esta nos sirvió para aprender'}</h2><p>Lograste el <b>${f.logro} %</b>. No cambia tu nota.</p>
-      <ul class="logros">${f.todos.map(x=>`<li class="${x.v===1?'si':x.v?'medio':'no'}">${ico(x.v?'check':'x')}<span>${x.texto}${x.v===.5?' <small>2.º intento</small>':''}</span></li>`).join('')}</ul>
+      <ul class="logros">${f.lista.map(x=>`<li class="${x.v===1?'si':x.v?'medio':'no'}">${ico(x.v?'check':'x')}<span>${x.texto}</span><b>${Math.round(x.v*100)} %</b></li>`).join('')}</ul>
       ${flojos.length?`<div class="asi"><b>Para la próxima</b>«${flojos[0].ejemplo}»</div>`:''}
       <p class="gano">${f.monedas?`${moneda()} <b>+${f.monedas} monedas</b>`:'Ya ganaste las monedas de hoy'}</p>
       <div class="nav"><button class="btn" data-a="pCerrar">Terminar</button><button class="btn sec" data-a="practicar" data-id="${e.id}">Repetir</button></div></div></div>`;
@@ -984,7 +989,7 @@ document.addEventListener('keydown',e=>{ if(e.target.id==='resp'&&e.key==='Enter
 /* «Mi calidad»: pantallas e interacción. Las reglas están en estado.js y la práctica en practica.js. */
 const $ = (s, e=document) => e.querySelector(s);
 const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
-const VISTAS = ['hoy','ruta','retos','practica','tienda'];
+const VISTAS = ['hoy','ruta','retos','tienda'];
 let vista='hoy', flotante=null, animar=true, nodo=null, nMsj=0;
 let ver={ id:null, i:0, vuelve:'hoy', quiz:null };      // llamada abierta
 
@@ -997,6 +1002,10 @@ const puntos = n => `${falta1(n)} ${falta1(n)==='1'?'punto':'puntos'}`;
 const fechaCorta = iso => { const f=aFecha(iso); return `${NDIA[f.getDay()].toLowerCase()} ${f.getDate()}`; };
 const tramo = s => { const a=aFecha(s.lunes), b=aFecha(s.fin); return `${a.getDate()}${a.getMonth()===b.getMonth()?'':` ${NMES[a.getMonth()].slice(0,3)}`} al ${b.getDate()} ${NMES[b.getMonth()].slice(0,3)}`; };
 const mesSiguiente = () => { const [a,m]=M.mes.split('-').map(Number); return NMES[m%12]; };
+
+/* Flecha de tendencia. Sin anterior (primera semana o primer día) queda vacía */
+const tend = ({d}) => `<em class="td ${d===null?'':d>0?'sube':d<0?'baja':'igual'}">${d===null?'':d===0?'=':`<svg viewBox="0 0 10 8" aria-hidden="true"><path d="${d>0?'M5 .5L9.500 7.500H.5Z':'M5 7.500L9.500 .5H.5Z'}" fill="currentColor"/></svg>${pc(Math.abs(d))}`}</em>`;
+const tendTxt = ({d,con}) => d===null ? '' : d===0 ? `Igual que ${con}` : `${d>0?'Subió':'Bajó'} ${pc(Math.abs(d))} frente a${con.startsWith('el ')?'l '+con.slice(3):' '+con}`;
 
 /* ---------- Círculo del mes: liso, de 0 a 100 %, lleno hasta la nota y con la meta en dorado ---------- */
 function anillo(n) {
@@ -1020,7 +1029,7 @@ function mensajes() {
 let consejo=0; // cuál consejo de «Qué mejorar ahora» está abierto
 /* ---------- Hoy: el mes manda; las semanas lo forman; los días forman la semana ---------- */
 function vHoy() {
-  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2>Este mes todavía no tienes llamadas evaluadas</h2><p>Tu nota del mes arranca con la primera. Mientras tanto, puedes practicar.</p><button class="btn" data-a="ver" data-v="practica">Practicar con Pandorito</button></div></section>`;
+  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2>Este mes todavía no tienes llamadas evaluadas</h2><p>Tu nota del mes arranca con la primera. Mientras tanto, puedes practicar.</p><button class="btn" data-a="ver" data-v="retos">Practicar con Pandorito</button></div></section>`;
   const i=nivel(), sig=D.niveles[i+1], s=M.semanas[U.semana], deb=debiles().slice(0,3), ms=mensajes();
   const dias=s.dias.filter(d=>d.habil||d.pts);
   return `<section class="hero" aria-label="Tu nota de ${M.nombre}">
@@ -1030,9 +1039,9 @@ function vHoy() {
   </section>
   <div class="fila f2h">
     <section class="tarj arbol" style="--n:${M.semanas.length};--i:${U.semana};--d:${dias.length}"><div class="tit"><h2>Así se forma tu nota del mes</h2><span>Promedio de ${M.semanas.length} semanas</span></div>
-      <div class="sems" role="group" aria-label="Semanas de ${M.nombre}">${M.semanas.map(x=>`<button data-a="semana" data-i="${x.i}" class="${x.estado}" aria-pressed="${x.i===U.semana}" ${x.pts?'':'disabled'} aria-label="Semana ${x.numero}, ${tramo(x)}: ${x.pts?`${pc(x.nota)} %`:'sin nota'}, ${{cerrada:'cerrada',curso:'en curso',futura:'por venir'}[x.estado]}"><span>Semana ${x.numero}</span><b>${x.pts?`${pc(x.nota)}<small>%</small>`:'–'}</b></button>`).join('')}</div>
-      <div class="dias"><p>Días de la semana ${s.numero}</p><div class="dl">${dias.map(d=>d.pts?`<button data-a="diaLl" data-f="${d.fecha}" class="${d.hoy?'hoy':''}" ${tipA(`${d.dia} ${d.n}`,`${pl(d.llamadas.length,'llamada evaluada','llamadas evaluadas')}. Toca para verlas`)} aria-label="${d.dia} ${d.n}: ${pc(d.nota)} %, ${pl(d.llamadas.length,'llamada','llamadas')}. Ver"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>${pc(d.nota)}<small>%</small></b></button>`:`<div class="sin"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>–</b></div>`).join('')}</div></div></section>
-    <section class="tarj mejora"><div class="tit"><h2>Qué mejorar ahora</h2><span>Por llamada</span></div>${deb.length?`<ul>${deb.map((c,k)=>`<li><button data-a="consejo" data-i="${k}" aria-expanded="${k===consejo}"><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong>${k===consejo?`<small>${c.consejo}</small>`:''}</span><span class="menos">−${falta1(c.pierde)}</span>${ico('abajo','fl')}</button></li>`).join('')}</ul>`:'<p>No estás perdiendo puntos. ¡Sigue así!</p>'}<button class="btn" data-a="ver" data-v="practica">Practicar con Pandorito ${ico('flecha')}</button></section>
+      <div class="sems" role="group" aria-label="Semanas de ${M.nombre}">${M.semanas.map(x=>{const t=tendSemana(x);return `<button data-a="semana" ${t.d===null?'':tipA(`Semana ${x.numero}`,tendTxt(t))} data-i="${x.i}" class="${x.estado}" aria-pressed="${x.i===U.semana}" ${x.pts?'':'disabled'} aria-label="Semana ${x.numero}, ${tramo(x)}: ${x.pts?`${pc(x.nota)} %`:'sin nota'}, ${{cerrada:'cerrada',curso:'en curso',futura:'por venir'}[x.estado]}${t.d===null?'':`. ${tendTxt(t)}`}"><span>Semana ${x.numero}</span><b>${x.pts?`${pc(x.nota)}<small>%</small>`:'–'}</b>${tend(t)}</button>`}).join('')}</div>
+      <div class="dias"><p>Días de la semana ${s.numero}</p><div class="dl">${dias.map(d=>{const t=tendDia(d);return d.pts?`<button data-a="diaLl" data-f="${d.fecha}" class="${d.hoy?'hoy':''}" ${tipA(`${d.dia} ${d.n}`,`${t.d===null?'':tendTxt(t)+'. '}Toca para ver ${d.llamadas.length===1?'su llamada':`sus ${d.llamadas.length} llamadas`}`)} aria-label="${d.dia} ${d.n}: ${pc(d.nota)} %, ${pl(d.llamadas.length,'llamada','llamadas')}${t.d===null?'':`. ${tendTxt(t)}`}. Ver"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>${pc(d.nota)}<small>%</small></b>${tend(t)}</button>`:`<div class="sin"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>–</b></div>`}).join('')}</div></div></section>
+    <section class="tarj mejora"><div class="tit"><h2>Qué mejorar ahora</h2><span>Por llamada</span></div>${deb.length?`<ul>${deb.map((c,k)=>`<li><button data-a="consejo" data-i="${k}" aria-expanded="${k===consejo}"><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong>${k===consejo?`<small>${c.consejo}</small>`:''}</span><span class="menos">−${falta1(c.pierde)}</span>${ico('abajo','fl')}</button></li>`).join('')}</ul>`:'<p>No estás perdiendo puntos. ¡Sigue así!</p>'}<button class="btn" data-a="ver" data-v="retos">Practicar con Pandorito ${ico('flecha')}</button></section>
   </div>`;
 }
 
@@ -1057,16 +1066,14 @@ function panelPlan(s,lv) {
   <div class="pl2">${cabe?`<h3>Cuida esto</h3><ul>${debiles().slice(0,2).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong></span><span class="menos">−${falta1(c.pierde)}</span></li>`).join('')}</ul>`:`<h3>Completa estos indicadores</h3><ul>${pasos.slice(0,3).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>En ${c.de5===5?'todas tus':`${c.de5} de cada 5`} llamadas</small></span><span class="mas">+${falta1(c.sube)}</span></li>`).join('')}</ul>${pasos.length>3?'<p class="nt2">Y cuida también los demás.</p>':''}`}</div></section>`;
 }
 
-/* ---------- Retos: qué hacer esta semana y las llamadas donde se falló ---------- */
+/* ---------- Retos: en qué falló, en cuántas llamadas, y un solo botón para practicar con Pandorito ---------- */
+let abierto=-1;      // indicador con sus llamadas a la vista
 function vRetos() {
-  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay retos</h2><p>Llegan con tu primera llamada evaluada.</p></div></section>`;
-  const s=M.semanas[M.actual], rs=retos();
-  return `<div class="enca"><h2 tabindex="-1">Retos de la semana ${s.numero}</h2></div>
-  <ul class="retos n${rs.length}">${rs.map(r=>`<li class="tarj reto ${r.listo&&!r.cobrado?'porcobrar':''} ${r.cobrado?'listo':''}"><div class="arr"><span class="sello">${ico(r.icono)}</span><h3>${r.nombre}</h3><span class="puntos" aria-label="${r.premio} monedas">${moneda()}${r.premio}</span></div>
-    <p>Saca <b>${r.pide} o más de ${r.max}</b> en ${r.total} llamadas</p>
-    <div class="cinco" role="img" aria-label="${r.lleva} de ${r.total}">${[...Array(r.total)].map((_,k)=>`<i class="${k<r.lleva?'si':''}">${k<r.lleva?ico('check'):''}</i>`).join('')}</div>
-    ${r.cobrado?`<p class="hecho">${ico('check')} Reto cumplido</p>`:r.listo?`<button class="btn ch premio" data-a="cobrar" data-id="${r.id}" aria-label="Recibir ${r.premio} monedas">Recibir</button>`:`<button class="btn ch sec" data-a="practicarInd" data-id="${r.idInd}" aria-label="Practicar ${r.nombre}">Practicar</button>`}
-    <div class="fallas"><h4>${r.fallas.length?'Revisa estas llamadas':'Sin fallas este mes'}</h4>${r.fallas.length?`<ul>${[...r.fallas].sort((a,b)=>revisada(a,r.i)-revisada(b,r.i)).slice(0,2).map(l=>`<li><button data-a="revisar" data-id="${l.id}" data-i="${r.i}"><span><strong>${mayus(fechaCorta(l.fecha).replace(/^(...)\S*/,'$1'))}</strong><small>${hora12(l.hora)}</small></span>${revisada(l,r.i)?`<span class="rev">${ico('check')}Revisada</span>`:`<span class="menos">−${falta1(r.max-l.pts[r.i])}</span>`}${ico('der','fl')}</button></li>`).join('')}</ul>`:''}</div></li>`).join('')}</ul>`;
+  const fs=fallos(), max=REGLAS.reto_base+REGLAS.reto_extra, sin=M.nota===null;
+  return `<section class="reta"><div class="rp">${mascota(sin?'dormido':'saluda','',{ ...D.progreso.puesto, cliente:true })}</div>
+  <div class="tarj rl"><div class="tit"><h2 tabindex="-1">${sin?'Todavía no tienes llamadas evaluadas':fs.length?'En qué estás fallando':'¡Sin fallas este mes!'}</h2>${sin?'':`<span>${mayus(M.nombre)} · ${pl(M.llamadas.length,'llamada','llamadas')}</span>`}</div>
+    ${fs.length?`<ul>${fs.map(c=>{const ab=abierto===c.i;return `<li><button data-a="verFallas" data-i="${c.i}" aria-expanded="${ab}"><span class="ic">${ico(c.icono)}</span><strong>${c.nombre}</strong><span class="menos">${pl(c.lista.length,'llamada','llamadas')}</span>${ico('abajo','fl')}</button>${ab?`<div class="cuales">${[...c.lista].sort((a,b)=>revisada(a,c.i)-revisada(b,c.i)).slice(0,4).map(l=>`<button data-a="revisar" data-id="${l.id}" data-i="${c.i}" aria-label="Revisar la llamada del ${fechaCorta(l.fecha)}, ${hora12(l.hora)}${revisada(l,c.i)?'. Ya revisada':''}">${revisada(l,c.i)?ico('check'):''}${mayus(fechaCorta(l.fecha).replace(/^(...)\S*/,'$1'))}<small>${hora12(l.hora)}</small></button>`).join('')}</div>`:''}</li>`}).join('')}</ul>`:`<p class="nada">${sin?'Mientras tanto, puedes practicar.':'Practica para mantenerte así.'}</p>`}
+    ${D.escenarios.length?`<button class="btn" data-a="sonar">Practicar con Pandorito ${ico('flecha')}</button><p class="nt">${D.progreso.practico_hoy?'Ya ganaste las monedas de hoy':`${moneda()} Gana hasta ${max} monedas`}</p>`:''}</div></section>`;
 }
 
 /* ---------- Una llamada, momento a momento, con autoevaluación ---------- */
@@ -1080,18 +1087,7 @@ function vLlamada() {
   <div class="tiempo" style="--n:${D.indicadores.length}" role="group" aria-label="Momentos de la llamada">${D.indicadores.map((x,k)=>{const f=x.max-l.pts[k], y=l.detalle[x.id]||{};return `<button data-a="momento" data-i="${k}" class="${esFalla(l,k)?'mal':''}" aria-pressed="${k===i}"><b>${y.titulo||x.nombre}</b><small>${f?`−${pc(f)}`:'Completo'}</small></button>`}).join('')}</div>
   <div class="momento"><section class="tarj"><div class="tit"><h2>${m.titulo||c.nombre}</h2>${m.segundo===undefined?'':`<span aria-label="Minuto ${reloj(m.segundo)}">${reloj(m.segundo)}</span>`}</div>${m.chat?.length?`<div class="chat">${m.chat.map(x=>{const q=de[x.de];return q?`<p class="l ${q[0]} ${q[0]==='a'&&mal&&!pregunta?'mal':''}"><small>${q[1]}</small>${x.texto}</p>`:`<p class="l n">${x.texto}</p>`}).join('')}</div>`:'<p>Se evalúa en toda la llamada.</p>'}</section>
   <section class="tarj analisis">${pregunta?`<div><h2>¿Qué falló aquí?</h2>${D.progreso.revisiones_hoy<REGLAS.revisiones_dia?`<p class="nt3">${moneda()} Gana ${REGLAS.revision_monedas} monedas</p>`:''}</div><div class="ops">${orden.map(x=>`<button class="op" data-a="quiz" data-id="${x.id}">${x.fallo}</button>`).join('')}</div>`
-  :`${ver.quiz?`<p class="vere ${ver.quiz==='ok'?'si':''}">${ver.quiz==='ok'?`${ico('check')} ¡Eso era!`:`Casi: ${c.fallo.charAt(0).toLowerCase()+c.fallo.slice(1)}.`}</p>`:''}<div><h2>${c.nombre}</h2><p class="gran">${pc(p)} <small>de ${c.max}</small></p></div><p>${m.explicacion||m.motivo||''}</p>${m.frase?`<div class="asi"><b>Mejor así</b>«${m.frase}»</div>`:''}<div class="nav">${mal?`<button class="btn ch" data-a="practicarInd" data-id="${c.id}">Practicar</button>`:''}</div>`}</section></div>`;
-}
-
-/* ---------- Práctica ---------- */
-function vPractica() {
-  const orden=M.pts?debiles().map(c=>c.id):[], es=[...D.escenarios].sort((a,b)=>(orden.indexOf(a.indicador)+1||99)-(orden.indexOf(b.indicador)+1||99)), pri=es[0], ind=id=>D.indicadores.find(c=>c.id===id), pier=id=>debiles().find(c=>c.id===id)?.pierde;
-  if (!pri) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay prácticas</h2><p>Vuelve más tarde.</p></div></section>`;
-  const c=ind(pri.indicador);
-  return `<section class="intro"><div class="ip">${mascota('saluda','',{ ...(pri.ropa||{}), cliente:true })}</div><div class="it"><h2 tabindex="-1">Pandorito te va a llamar</h2>${c?`<p>Practiquemos <b>${c.corto}</b></p>`:''}
-    <div class="caso"><span class="ic">${ico('tel')}</span><span>${pri.situacion.includes(pri.cliente)?'':`<strong>${pri.cliente}</strong>`}<small>${pri.situacion}</small></span></div>
-    <button class="btn" data-a="practicar" data-id="${pri.id}">Contestar la llamada ${ico('flecha')}</button><p class="nt">${D.progreso.practico_hoy?'Ya ganaste las monedas de hoy':`${moneda()} Gana hasta ${REGLAS.practica_base+REGLAS.practica_extra} monedas`}</p></div>
-  <div class="otras"><h3>Otras prácticas</h3><ul>${es.slice(1).map(e=>{const x=ind(e.indicador), q=pier(e.indicador);return `<li><button data-a="practicar" data-id="${e.id}"><span class="ic">${ico(x?.icono||'tel')}</span><span><strong>${x?.nombre||e.cliente}</strong></span>${q?`<span class="menos">−${falta1(q)}</span>`:`<span class="rev">${ico('check')}Al día</span>`}${ico('der','fl')}</button></li>`}).join('')}</ul></div></section>`;
+  :`${ver.quiz?`<p class="vere ${ver.quiz==='ok'?'si':''}">${ver.quiz==='ok'?`${ico('check')} ¡Eso era!`:`Casi: ${c.fallo.charAt(0).toLowerCase()+c.fallo.slice(1)}.`}</p>`:''}<div><h2>${c.nombre}</h2><p class="gran">${pc(p)} <small>de ${c.max}</small></p></div><p>${m.explicacion||m.motivo||''}</p>${m.frase?`<div class="asi"><b>Mejor así</b>«${m.frase}»</div>`:''}`}</section></div>`;
 }
 
 /* ---------- Tienda ---------- */
@@ -1100,7 +1096,7 @@ function vTienda() {
   const pr=D.progreso, a=prueba&&TIENDA.find(x=>x.id===prueba), puesto=a?{ ...pr.puesto, [a.lugar]:a.id }:pr.puesto;
   return `<section class="tienda"><div class="prob"><div class="pp">${mascota(M.nota===null?'saluda':emocion(M.nota),'',puesto)}</div>
     ${a?`<div class="acc2"><p>${pr.monedas>=a.precio?`¿Le compras «${a.nombre}»?`:`Te faltan ${miles(a.precio-pr.monedas)} monedas para «${a.nombre}».`}</p><div class="nav">${pr.monedas>=a.precio?`<button class="btn ch premio" data-a="comprar" data-id="${a.id}">${moneda()} Comprar por ${miles(a.precio)}</button>`:''}<button class="btn ch sec" data-a="noProbar">${pr.monedas>=a.precio?'Ahora no':'Quitar'}</button></div></div>`
-    :`<div class="gana"><h3>Cómo ganas monedas</h3><ul><li><span>Tu porcentaje de cada día</span><b>84 % = 84</b></li><li><span>Reto de la semana</span><b>${REGLAS.reto_monedas}</b></li><li><span>Práctica del día</span><b>hasta ${REGLAS.practica_base+REGLAS.practica_extra}</b></li><li><span>Revisar tus errores</span><b>hasta ${REGLAS.revision_monedas*REGLAS.revisiones_dia} al día</b></li><li><span>Cerrar el mes</span><b>hasta ${miles(PREMIO_NIVEL[4])}</b></li></ul></div>`}</div>
+    :`<div class="gana"><h3>Cómo ganas monedas</h3><ul><li><span>Tu porcentaje de cada día</span><b>84 % = 84</b></li><li><span>Reto del día</span><b>hasta ${REGLAS.reto_base+REGLAS.reto_extra}</b></li><li><span>Revisar tus errores</span><b>hasta ${REGLAS.revision_monedas*REGLAS.revisiones_dia} al día</b></li><li><span>Cerrar el mes</span><b>hasta ${miles(PREMIO_NIVEL[4])}</b></li></ul></div>`}</div>
   <div class="vit"><div class="enca"><h2 tabindex="-1">La tienda de Pandorito</h2><p>Toca algo para probárselo</p></div>
   <ul class="arts">${TIENDA.map(x=>{const suyo=pr.comprados.includes(x.id), on=pr.puesto[x.lugar]===x.id, pru=prueba===x.id;return `<li><button class="art ${suyo?'suyo':''} ${on?'on':''} ${pru?'pru':''}" data-a="${suyo?'vestir':'probar'}" data-id="${x.id}" aria-pressed="${on||pru}" aria-label="${x.nombre}. ${on?'Puesto. Toca para quitar':suyo?'Es tuyo. Toca para ponérselo':`${miles(x.precio)} monedas. Toca para probárselo`}">${articulo(x.lugar,x.id)}<strong>${x.nombre}</strong>${on?`<span class="rev">${ico('check')}Puesto</span>`:suyo?'<span class="ya">Ponérselo</span>':`<span class="pre ${pr.monedas<x.precio?'caro':''}">${moneda()}${miles(x.precio)}</span>`}</button></li>`}).join('')}</ul></div></section>`;
 }
@@ -1109,19 +1105,19 @@ function vTienda() {
 const MENU = [['audio','Analítica de Audio',1],['graf','Analítica Descriptiva'],['cubo','Transact'],['gente','Analítica Centro Contacto'],['doc','Gobierno de Datos'],['doc','Gestión Documental'],['base','CODEX'],['robot','Automatización'],['libro','Documentación'],['doc','Operaciones Dev & AIA'],['graf','Asistida'],['escudo','Seguridad'],['gente','Agentes']];
 function menu() {
   if (CFG.minima) { $('#menu').remove(); $('#velo').remove(); return; }
-  $('#menu').innerHTML = `<img class="logo" src="${window.LOGO_MI_CALIDAD||'recursos/logo-pandora.png'}" alt="Pandoritora, Enlace Operativo"><label class="buscar">${ico('lupa')}<span class="oculto">Buscar en el menú</span><input id="busca" type="search" placeholder="Buscar" autocomplete="off"></label>
+  $('#menu').innerHTML = `<img class="logo" src="${window.LOGO_MI_CALIDAD||'recursos/logo-pandora.png'}" alt="Pandora, Enlace Operativo"><label class="buscar">${ico('lupa')}<span class="oculto">Buscar en el menú</span><input id="busca" type="search" placeholder="Buscar" autocomplete="off"></label>
   <ul>${MENU.map(([i,t,a])=>`<li class="${a?'abierto':''}" data-t="${t.toLowerCase()}${a?' calidad mi calidad':''}"><button data-a="${a?'ver':'otro'}" data-v="hoy" ${a?'aria-expanded="true"':''}>${ico(i)}${t}${ico('abajo','fl')}</button>${a?`<ul class="sub"><li><button data-a="ver" data-v="hoy" aria-current="page">${ico('estrella')}Mi calidad</button></li></ul>`:''}</li>`).join('')}</ul>`;
   $('#busca').oninput = e => document.querySelectorAll('#menu>ul>li').forEach(l=>l.hidden=!sinTildes(l.dataset.t).includes(sinTildes(e.target.value.trim())));
 }
 function cabecera() {
-  const h=new Date().getHours(), cobra=porCobrar().length, ult=D.llamadas.at(-1), avisos=U.avisosVistos?0:(ult?1:0)+(cobra?1:0);
+  const h=new Date().getHours(), cobra=retoPendiente()?1:0, ult=D.llamadas.at(-1), avisos=U.avisosVistos?0:(ult?1:0)+(cobra?1:0);
   const filaMes=(clave,n,act)=>`<li class="${act?'act':''}"><span class="avatar">${carita(emocion(n))}</span><span><strong>${mayus(nombreMes(clave))} ${clave.slice(0,4)}</strong><small>${act?'En curso':ganaBono(n)?'Cumplió la meta':'No llegó a la meta'}${n===null?'':` · ${D.niveles[nivelDe(n)].nombre}`}</small></span><b>${n===null?'–':`${pc(n)} %`}</b></li>`;
   const flot = flotante==='meses' ? `<div class="flot" role="dialog" aria-label="Tus meses"><h2>Tus notas mes a mes</h2><ul class="lista">${filaMes(M.mes,M.nota,true)}${D.meses.filter(m=>m.mes<M.mes).sort((a,b)=>a.mes<b.mes?1:-1).slice(0,5).map(m=>filaMes(m.mes,m.nota)).join('')}</ul></div>`
-    : flotante==='avisos' ? `<div class="flot" role="dialog" aria-label="Avisos"><h2>Avisos</h2>${cobra?`<div class="aviso"><b>${cobra===1?'Cumpliste un reto':`Cumpliste ${cobra} retos`}</b><button class="enl" data-a="ver" data-v="retos">Recibir tus monedas ${ico('flecha')}</button></div>`:''}${ult?`<div class="aviso"><b>Se calificó tu llamada del ${fechaCorta(ult.fecha)}, ${hora12(ult.hora)}</b>Sacó ${pc(ult.nota)} %.</div>`:''}${cobra||ult?'':'<div class="aviso">No tienes avisos nuevos.</div>'}</div>` : '';
+    : flotante==='avisos' ? `<div class="flot" role="dialog" aria-label="Avisos"><h2>Avisos</h2>${cobra?`<div class="aviso"><b>Tienes un reto para hoy</b><button class="enl" data-a="ver" data-v="retos">Ir a Retos ${ico('flecha')}</button></div>`:''}${ult?`<div class="aviso"><b>Se calificó tu llamada del ${fechaCorta(ult.fecha)}, ${hora12(ult.hora)}</b>Sacó ${pc(ult.nota)} %.</div>`:''}${cobra||ult?'':'<div class="aviso">No tienes avisos nuevos.</div>'}</div>` : '';
   $('#cab').innerHTML = `${CFG.minima?'':`<button class="redondo abre-menu" data-a="menu" aria-label="Abrir menú">${ico('menu')}</button>`}<span class="avatar">${carita(emocion(M.nota))}</span><div><p>${h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches'}</p><h1>¡Hola, ${D.asesor.nombre}!</h1></div>
   <div class="der"><button class="fecha" data-a="flot" data-q="meses" aria-expanded="${flotante==='meses'}" aria-label="Ver mis meses. Mes actual: ${M.nombre}">${ico('cal')}<span>${mayus(M.nombre)}<span class="largo"> ${M.mes.slice(0,4)}</span></span>${ico('abajo','fl')}</button><button class="redondo" data-a="flot" data-q="avisos" aria-expanded="${flotante==='avisos'}" aria-label="Avisos${avisos?`, ${avisos} sin leer`:''}">${ico('camp')}${avisos?`<span class="n">${avisos}</span>`:''}</button>${flot}</div>`;
   const en=vista==='llamada'?ver.vuelve:vista;
-  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica'],['tienda','bolsa','Tienda']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por recibir</span>':''}</button>`).join('')}</nav>
+  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['tienda','bolsa','Tienda']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, pendiente hoy</span>':''}</button>`).join('')}</nav>
   <div class="marcas"><span class="mf" ${tipA('Días seguidos practicando','Practica hoy para no perder la racha')}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'}</span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir a la tienda">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
 }
 function propuesta() {
@@ -1136,9 +1132,9 @@ function espera() {
 function pintar(opc={}) {
   if (!D) return espera();
   animar = !!opc.animar; VESTIDO.actual=D.progreso.puesto;
-  const html=({hoy:vHoy,llamada:vLlamada,ruta:vRuta,retos:vRetos,practica:vPractica,tienda:vTienda})[vista]();
-  const vacio=M.nota===null&&(vista==='hoy'||vista==='retos'); document.body.classList.toggle('una',!vacio);
-  document.body.dataset.vista = M.nota===null&&(vista==='hoy'||vista==='retos') ? 'vacia' : vista;
+  const html=({hoy:vHoy,llamada:vLlamada,ruta:vRuta,retos:vRetos,tienda:vTienda})[vista]();
+  const vacio=M.nota===null&&vista==='hoy'; document.body.classList.toggle('una',!vacio);
+  document.body.dataset.vista = vacio ? 'vacia' : vista;
   propuesta(); cabecera(); $('#vista').innerHTML=html;
   if (opc.animar) entrada();
 }
@@ -1153,9 +1149,9 @@ function entrada() {
 setInterval(()=>{ const g=$('#globo'); if(!g||!D||document.hidden||g.matches(':hover')||$('dialog[open]')) return; const ms=mensajes(); nMsj=(nMsj+1)%ms.length; const s=$('span',g); s.classList.add('sale'); setTimeout(()=>{ s.textContent=''; s.innerHTML=ms[nMsj]; s.classList.remove('sale'); },quieto?0:260); },7000);
 
 function ir(v) {
-  if (v==='hoy') nMsj=0; if (v!=='tienda') prueba=null; if (v!=='ruta') nodo=null;
+  if (v==='hoy') nMsj=0; if (v!=='tienda') prueba=null; if (v!=='ruta') nodo=null; if (v!=='retos'&&v!=='llamada') abierto=-1;
   vista=v; flotante=null; cerrarMenu(); $('#brindis').classList.remove('v');
-  /* Dentro de Pandoritora no se toca el historial: el botón «atrás» debe salir de la página, no recorrer el iframe */
+  /* Dentro de Pandora no se toca el historial: el botón «atrás» debe salir de la página, no recorrer el iframe */
   if (!DENTRO && v!=='llamada') try { if(location.hash!=='#'+v) history.pushState(null,'','#'+v); } catch {}
   pintar({animar:v==='hoy'}); scrollTo(0,0); $('#vista [tabindex="-1"]')?.focus({preventScroll:true});
   evento('vista', { vista:v });
@@ -1196,9 +1192,9 @@ const A = {
     ver.quiz=ok?'ok':'no'; pr.revisiones=[...pr.revisiones,claveRev(l,ver.i)]; if(pago){ pr.revisiones_hoy++; pr.monedas+=REGLAS.revision_monedas; } guardar();
     evento('revision',{ llamada:desesc(l.id), indicador:desesc(c.id), acierto:ok, monedas:pago?REGLAS.revision_monedas:0 }); pintar(); if(pago) brindis(`+${REGLAS.revision_monedas} monedas por evaluarte`); const n=$('.vere'); n.tabIndex=-1; n.focus({preventScroll:true}); },
   nodo:b=>{ nodo=+b.dataset.i; pintar(); enfoca(`.nodo[data-i="${nodo}"]`); },
-  cobrar:b=>{ const r=retos().find(x=>desesc(x.id)===b.dataset.id); if(!r||!r.listo||r.cobrado) return; D.progreso.retos_cobrados=[...D.progreso.retos_cobrados,r.id]; D.progreso.monedas+=r.premio; guardar(); evento('reto_cobrado',{ id:b.dataset.id, indicador:desesc(r.idInd), monedas:r.premio }); pintar(); confeti(document.body,60); brindis(`+${r.premio} monedas. ¡Úsalas en la tienda!`); enfoca('#vista [tabindex="-1"]'); },
+  verFallas:b=>{ const i=+b.dataset.i; abierto=abierto===i?-1:i; pintar(); enfoca(`.rl [data-a=verFallas][data-i="${i}"]`); },
+  sonar,
   practicar:b=>empezarPractica(D.escenarios.find(e=>desesc(e.id)===b.dataset.id)?.id),
-  practicarInd:b=>{ const e=D.escenarios.find(x=>desesc(x.indicador)===b.dataset.id); if(e) empezarPractica(e.id); else ir('practica'); },
   pPista:()=>{ P.pista=true; pintarPractica(); }, pCerrar:()=>$('#practica').close(), cerrarSubida:()=>$('#subida').close(),
   probar:b=>{ prueba=b.dataset.id; pintar(); enfoca(`.art[data-id="${prueba}"]`); }, noProbar:()=>{ const x=prueba; prueba=null; pintar(); enfoca(`.art[data-id="${x}"]`); },
   comprar:b=>{ const x=TIENDA.find(t=>t.id===b.dataset.id), pr=D.progreso; if(pr.monedas<x.precio||pr.comprados.includes(x.id)) return; pr.monedas-=x.precio; pr.comprados=[...pr.comprados,x.id]; pr.puesto={ ...pr.puesto, [x.lugar]:x.id }; prueba=null; guardar(); evento('compra',{ articulo:x.id, precio:x.precio, puesto:pr.puesto }); pintar(); confeti(document.body,70); brindis(`¡A Pandorito le encantó! ${x.nombre}`); enfoca(`.art[data-id="${x.id}"]`); },
@@ -1218,7 +1214,7 @@ const tip = (el,x,y) => { const t=$('#tip'); if(!el){t.classList.remove('v');ret
 document.addEventListener('pointermove',e=>{ if(e.pointerType==='touch') return; tip(e.target.closest?.('[data-tip]'),e.clientX,e.clientY); });
 document.addEventListener('focusin',e=>{ const el=e.target.closest?.('[data-tip]'); if(el&&el.matches(':focus-visible')){const r=el.getBoundingClientRect();tip(el,r.x+r.width/2,r.y);}else tip(null); });
 
-/* ---------- API: datos que llegan de Pandoritora ---------- */
+/* ---------- API: datos que llegan de Pandora ---------- */
 let ultimo='';
 function recibirDatos(crudo) {
   const txt=JSON.stringify(crudo); if (txt===ultimo && D) return true;      // mismos datos: no se redibuja
@@ -1233,16 +1229,16 @@ function recibirDatos(crudo) {
 function recibirError(texto) { if(!D){ problema=texto||'Revisa tu conexión e intenta de nuevo.'; pintar(); } else brindis(texto||'No se pudo actualizar'); }
 window.MiCalidad = { version:VERSION, ponerDatos:recibirDatos, ponerError:recibirError, ir };
 if (!CFG.demo && DENTRO) window.addEventListener('message', e=>{
-  if (e.source!==window.parent || e.origin!==location.origin) return;       // solo la página de Pandoritora que contiene el iframe
+  if (e.source!==window.parent || e.origin!==location.origin) return;       // solo la página de Pandora que contiene el iframe
   const m=e.data; if(!m||typeof m!=='object') return;
   if (m.tipo==='calidad:datos') recibirDatos(m.datos);
   else if (m.tipo==='calidad:error') recibirError(typeof m.texto==='string'?m.texto:'');
   else if (m.tipo==='calidad:practica_respuesta') recibirPractica(m);
-  else if (m.tipo==='calidad:vista' && D && VISTAS.includes(m.vista)) ir(m.vista);
+  else if (m.tipo==='calidad:vista' && D) { const v=m.vista==='practica'?'retos':m.vista; if(VISTAS.includes(v)) ir(v); }
 });
 
 /* ---------- Arranque ---------- */
-const deHash = () => { const h=location.hash.slice(1); return VISTAS.includes(h)?h:'hoy'; };
+const deHash = () => { const h=location.hash.slice(1).replace('practica','retos'); return VISTAS.includes(h)?h:'hoy'; };
 addEventListener('popstate',()=>{ if(!D) return; vista=deHash(); flotante=null; pintar({animar:vista==='hoy'}); });
 document.body.classList.toggle('minima',CFG.minima); document.body.classList.toggle('demo',CFG.demo);
 vista=deHash(); if(CFG.demo) iniciarDemo(false); else propuesta();
