@@ -337,6 +337,22 @@ main .f2h .mejora li{display:block;padding:0}.mejora li button{display:grid;grid
 main .f2h .mejora .ic{width:34px;height:34px;border-radius:10px}main .f2h .mejora .ic .ico{width:19px;height:19px}.mejora .fl{width:15px!important;transition:transform .2s}.mejora [aria-expanded=true] .fl{transform:rotate(180deg)}
 @media(min-width:1021px){main .pest button,main .marcas span,main .sal{font-size:15px}main .marcas b{font-size:16px}}
 @container (min-width:290px){main .ar text{font-size:13px;font-weight:800}}
+/* ================= Mi ruta, Retos y Práctica, ligeras ================= */
+main .enca h2{font-size:20px;font-weight:800}
+main .nodo b{font-size:15.500px!important;font-weight:800}main .nodo .rot span{font-size:13px}main .nodo .rot em{font-size:13px;font-weight:700}
+main .plan h2{font-size:16px;font-weight:700}main .plan h3{font-size:14px;font-weight:700}main .plan p{font-size:14px}main .plan .gr{font-size:13px;gap:16px}main .plan .gr b{font-size:23px;font-weight:800}main .plan .gr .ico{width:20px;height:20px}
+main .plan strong,main .fallas strong,main .otras strong{font-size:14px;font-weight:700}main .plan small,main .fallas small,main .caso small{font-size:13.500px}
+main :is(.plan,.fallas,.otras) :is(.menos,.mas),main .fallas .rev,main .otras .rev{font-size:13px;font-weight:700}main :is(.plan,.fallas,.otras) :is(.menos,.mas){padding:2px 9px}
+main :is(.plan,.otras,.caso) .ic{width:34px;height:34px;border-radius:10px}main :is(.plan,.otras,.caso) .ic .ico{width:19px;height:19px}main .plan li,main .otras li button{grid-template-columns:34px 1fr auto;gap:11px}main .otras li button{grid-template-columns:34px 1fr auto 15px;min-height:46px}
+main .reto h3{font-size:15px;font-weight:700}main .reto p{font-size:14px}main .reto .puntos{font-size:13.500px}main .reto .sello{width:36px;height:40px}main .reto .sello .ico{width:19px}main .reto .cinco i{width:26px;height:26px}main .reto .cinco .ico{width:18px;height:18px}main .reto .btn{font-size:14px;min-height:38px}main .fallas h4{font-size:13.500px;font-weight:600;color:var(--suave)}
+main .chips button{font-size:14px;min-height:36px;padding:0 12px}main .tiempo button b{font-size:14px;font-weight:700}main .tiempo small{font-size:13px}main .momento .tit h2,main .analisis h2{font-size:16px;font-weight:700}main .momento .tit span{font-size:13px}
+main .chat .l,main .analisis p,main .asi,main .analisis .op{font-size:14.500px}main .chat .l small{font-size:13px}main .chat .n{font-size:13.500px}main .analisis p.gran{font-size:28px;font-weight:800}main .analisis .gran small{font-size:15px}main .asi b{font-size:13.500px;font-weight:700}main .analisis .btn{font-size:14.500px}main .analisis .op{min-height:44px;font-weight:500}
+main .nt3{display:flex;align-items:center;gap:5px;margin-top:3px;color:var(--oro-t);font-weight:600}main .nt3 .mon{width:18px;height:18px}
+main .intro h2{font-size:23px;font-weight:800;margin-bottom:2px}main .intro .it p{font-size:15px}main .intro .it p.nt{font-size:13.500px}main .intro .btn{font-size:15px}main .otras h3{font-size:14px;font-weight:700}
+#practica .cli h2{font-size:21px;font-weight:800}#practica .enl2,#practica .sit{font-size:14px}#practica #conv .l{font-size:15px}#practica .chk{font-size:13.500px;font-weight:500}#practica #conv .n,#practica .pista{font-size:14px}#practica .pista{font-weight:500}#practica .comp textarea{font-size:15.500px}#practica .comp .btn,#practica .comp .enl{font-size:14.500px}
+#practica .fint h2{font-size:25px;font-weight:800}#practica .fint p,#practica .logros li{font-size:14.500px}#practica .logros li{font-weight:500}#practica .asi{font-size:14.500px}#practica .asi b{font-size:13.500px;font-weight:700}#practica .fint p.gano{font-size:15.500px}#practica .fint .btn{font-size:15px}
+@media(max-width:760px){#practica .comp textarea{font-size:16px}}
+@media(min-width:1021px){.una .intro{min-height:min(460px,62vh)}}
 </style>
 </head>
 <body>
@@ -676,7 +692,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.4';
+const VERSION = '2.0.5';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -796,7 +812,6 @@ function calcularMes() {
 const nivelDe = n => D.niveles.reduce((k,x,i)=>n+1e-6>=x.desde?i:k,0);
 const nivel = () => M.nota===null ? 0 : nivelDe(M.nota);
 const hastaNivel = i => i<4 ? D.niveles[i+1].desde : 100;
-const rango = i => i<4 ? `${D.niveles[i].desde} a ${pc(D.niveles[i+1].desde-.1)} %` : `${D.niveles[i].desde} % o más`;
 /* La emoción del panda es la del nivel de la nota */
 const EMOCIONES = ['triste','preocupado','anima','feliz','celebra'];
 const emocion = n => n===null ? 'dormido' : EMOCIONES[nivelDe(n)];
@@ -932,19 +947,19 @@ function pintarPractica(foco=true) {
   const d=$('#practica'), e=P.e, ropa={ ...(e.ropa||{}), cliente:true };
   if(P.fin) {
     const f=P.fin, emo=f.logro>=90?'celebra':f.logro>=70?'feliz':f.logro>=50?'anima':'preocupado', flojos=f.todos.filter(x=>x.v<1);
-    d.innerHTML=`<div class="rol rolfin"><div class="finp">${mascota(emo,f.logro>=70?'gcelebra':'')}</div><div class="fint"><h2 tabindex="-1">${f.logro>=90?'¡Excelente llamada!':f.logro>=70?'¡Muy bien!':f.logro>=50?'Vas por buen camino':'Esta nos sirvió para aprender'}</h2><p>Lograste el <b>${f.logro} %</b> de lo que se evalúa. Esta práctica no cambia tu nota.</p>
-      <ul class="logros">${f.todos.map(x=>`<li class="${x.v===1?'si':x.v?'medio':'no'}">${ico(x.v?'check':'x')}<span>${x.texto}${x.v===.5?' <small>al segundo intento</small>':''}</span></li>`).join('')}</ul>
+    d.innerHTML=`<div class="rol rolfin"><div class="finp">${mascota(emo,f.logro>=70?'gcelebra':'')}</div><div class="fint"><h2 tabindex="-1">${f.logro>=90?'¡Excelente llamada!':f.logro>=70?'¡Muy bien!':f.logro>=50?'Vas por buen camino':'Esta nos sirvió para aprender'}</h2><p>Lograste el <b>${f.logro} %</b>. No cambia tu nota.</p>
+      <ul class="logros">${f.todos.map(x=>`<li class="${x.v===1?'si':x.v?'medio':'no'}">${ico(x.v?'check':'x')}<span>${x.texto}${x.v===.5?' <small>2.º intento</small>':''}</span></li>`).join('')}</ul>
       ${flojos.length?`<div class="asi"><b>Para la próxima</b>«${flojos[0].ejemplo}»</div>`:''}
-      <p class="gano">${f.monedas?`${moneda()} <b>+${f.monedas} monedas</b>`:'Las monedas de la práctica de hoy ya las habías ganado.'}</p>
-      <div class="nav"><button class="btn" data-a="pCerrar">Terminar</button><button class="btn sec" data-a="practicar" data-id="${e.id}">Repetir la llamada</button></div></div></div>`;
+      <p class="gano">${f.monedas?`${moneda()} <b>+${f.monedas} monedas</b>`:'Ya ganaste las monedas de hoy'}</p>
+      <div class="nav"><button class="btn" data-a="pCerrar">Terminar</button><button class="btn sec" data-a="practicar" data-id="${e.id}">Repetir</button></div></div></div>`;
     $('h2',d).focus(); return;
   }
   const t=e.turnos[P.t], borrador=$('#resp')?.value||'';
-  d.innerHTML=`<div class="rol"><aside class="cli"><button class="redondo" data-a="pCerrar" aria-label="Salir de la práctica">${ico('x')}</button>${mascota(P.emo,'',ropa)}<h2 tabindex="-1">${e.cliente}</h2><p class="enl2">${ico('tel')} En llamada <span id="prel">${reloj((Date.now()-P.t0)/1000)}</span></p><p class="sit">${e.situacion}</p></aside>
+  d.innerHTML=`<div class="rol"><aside class="cli"><button class="redondo" data-a="pCerrar" aria-label="Salir de la práctica">${ico('x')}</button>${mascota(P.emo,'',ropa)}<h2 tabindex="-1">${e.cliente}</h2><p class="enl2">${ico('tel')} <span class="oculto">En llamada</span> <span id="prel">${reloj((Date.now()-P.t0)/1000)}</span></p><p class="sit">${e.situacion}</p></aside>
   <section class="conv"><div class="pasos" aria-label="Momento ${P.t+1} de ${e.turnos.length}">${e.turnos.map((_,i)=>`<i class="${i<P.t?'ya':i===P.t?'act':''}"></i>`).join('')}</div>
-  <div class="chat" id="conv" role="log" aria-live="polite">${P.hist.map(h=>h.de==='nota'?`<p class="l n">${h.texto}</p>`:`<div class="l ${h.de==='asesor'?'a':'c'}"><small>${h.de==='asesor'?'Tú':e.cliente}</small>${h.texto}${h.lista?`<ul class="chk">${h.lista.map(x=>`<li class="${x.ok?'si':'no'}">${ico(x.ok?'check':'x')}${x.texto}</li>`).join('')}</ul>`:''}</div>`).join('')}${P.pensando?`<div class="l c escribe" aria-label="${e.cliente} está respondiendo"><i></i><i></i><i></i></div>`:''}</div>
-  ${P.pista?`<p class="pista">${ico('oido')}<span>En este momento se evalúa: ${t.espera.map(x=>x.texto.charAt(0).toLowerCase()+x.texto.slice(1)).join(', ')}.</span></p>`:''}
-  <form class="comp" id="comp"><label class="oculto" for="resp">Tu respuesta</label><textarea id="resp" rows="2" maxlength="500" placeholder="Contéstale como si estuvieras en la llamada…" ${P.pensando?'disabled':''}></textarea><div><button type="button" class="enl" data-a="pPista" ${P.pensando?'disabled':''}>${ico('oido')} Pista</button><button class="btn ch" ${P.pensando?'disabled':''}>Responder ${ico('envia')}</button></div></form></section></div>`;
+  <div class="chat" id="conv" role="log" aria-live="polite">${P.hist.map(h=>h.de==='nota'?`<p class="l n">${h.texto}</p>`:`<div class="l ${h.de==='asesor'?'a':'c'}"><small class="oculto">${h.de==='asesor'?'Tú':e.cliente}:</small>${h.texto}${h.lista?`<ul class="chk">${h.lista.map(x=>`<li class="${x.ok?'si':'no'}">${ico(x.ok?'check':'x')}${x.texto}</li>`).join('')}</ul>`:''}</div>`).join('')}${P.pensando?`<div class="l c escribe" aria-label="${e.cliente} está respondiendo"><i></i><i></i><i></i></div>`:''}</div>
+  ${P.pista?`<p class="pista">${ico('oido')}<span>Se evalúa: ${t.espera.map(x=>x.texto.charAt(0).toLowerCase()+x.texto.slice(1)).join(', ')}.</span></p>`:''}
+  <form class="comp" id="comp"><label class="oculto" for="resp">Tu respuesta</label><textarea id="resp" rows="2" maxlength="500" placeholder="Escribe tu respuesta…" ${P.pensando?'disabled':''}></textarea><div><button type="button" class="enl" data-a="pPista" ${P.pensando?'disabled':''}>${ico('oido')} Pista</button><button class="btn ch" ${P.pensando?'disabled':''}>Responder ${ico('envia')}</button></div></form></section></div>`;
   const c=$('#conv'); c.scrollTop=c.scrollHeight; if(!P.pensando) { const r=$('#resp'); if(P.pista) r.value=borrador; if(foco) r.focus(); }
 }
 document.addEventListener('submit',e=>{ if(e.target.id==='comp'){ e.preventDefault(); contestar($('#resp').value); } });
@@ -1009,33 +1024,33 @@ function vHoy() {
 function vRuta() {
   const lv=M.nota===null?-1:nivel(), s=nodo??Math.min(lv+1,4), N=D.niveles[s], cam='M100 603C180 603 220 203 300 203S420 603 500 603 620 203 700 203 820 603 900 603';
   const av=lv<0?0:(lv+(lv<4?(M.nota-D.niveles[lv].desde)/(hastaNivel(lv)-D.niveles[lv].desde):0))*25;
-  return `<div class="enca"><h2 tabindex="-1">Tu ruta de ${M.nombre}</h2><p>Tu nivel es tu nota del mes. Cada mes empieza de nuevo.</p></div>
+  return `<div class="enca"><h2 tabindex="-1">Tu ruta de ${M.nombre}</h2></div>
   <section class="ruta"><svg class="camino" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="${cam}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"/>${av?`<clipPath id="avance"><rect x="0" y="0" width="${100+8*Math.min(100,av)}" height="1000"/></clipPath><path clip-path="url(#avance)" d="${cam}" fill="none" stroke="#4564FF" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`:''}</svg>
-  ${D.niveles.map((n,i)=>`<button class="nodo ${i%2?'alto':'bajo'} ${i>lv?'cerrado':''}" data-a="nodo" data-i="${i}" aria-pressed="${i===s}">${cofre(i>lv?0:apertura(i))}${i===lv?`<span class="aqui ${i?'':'der'}">${mascota(emocion(M.nota))}</span>`:''}<span class="rot"><b>${n.nombre}</b><span>${rango(i)}</span>${i===4?'<em>Cumple la meta</em>':''}</span></button>`).join('')}</section>
+  ${D.niveles.map((n,i)=>`<button class="nodo ${i%2?'alto':'bajo'} ${i>lv?'cerrado':''}" data-a="nodo" data-i="${i}" aria-pressed="${i===s}">${cofre(i>lv?0:apertura(i))}${i===lv?`<span class="aqui ${i?'':'der'}">${mascota(emocion(M.nota))}</span>`:''}<span class="rot"><b>${n.nombre}</b><span>${i?`Desde ${pc(n.desde)} %`:'Inicio'}</span>${i===4?'<em>Meta</em>':''}</span></button>`).join('')}</section>
   ${panelPlan(s,lv)}`;
 }
 function panelPlan(s,lv) {
   const N=D.niveles[s];
   if (lv<0) return `<section class="tarj plan"><div><h2>Tu ruta empieza con tu primera llamada evaluada</h2></div></section>`;
-  if (s<=lv && s<4) return `<section class="tarj plan"><div><h2>${s===lv?`Estás en ${N.nombre}`:`${N.nombre} ya quedó atrás`}</h2><p>${s===lv?`Vas en ${pc(M.nota)} %. Para no bajar, mantén tu nota del mes en ${pc(N.desde)} % o más.`:'Toca otro nivel para ver qué te falta.'}</p></div></section>`;
+  if (s<=lv && s<4) return `<section class="tarj plan"><div><h2>${s===lv?`Estás en ${N.nombre}`:`${N.nombre} ya quedó atrás`}</h2>${s===lv?`<p>Vas en ${pc(M.nota)} %. ${s?`Mantén ${pc(N.desde)} % o más para no bajar.`:`Toca ${D.niveles[1].nombre} para ver cómo subir.`}</p>`:''}</div></section>`;
   const meta=s===4?Math.max(N.desde,D.bono):N.desde, p=plan(meta), ya=s===4&&lv===4, fin=p.quedan===0;
   if (fin) return `<section class="tarj plan"><div><h2>${M.nota>=meta?`Cerraste en ${N.nombre}`:`Este mes cerró en ${pc(M.nota)} %`}</h2><p>En ${mesSiguiente()} empiezas de nuevo.</p></div></section>`;
-  if (!p.posible) return `<section class="tarj plan"><div><h2>${N.nombre} ya no alcanza este mes</h2><p>Aunque saques 100 % en todo lo que queda, llegarías a ${pc(p.maximo)} %. ${lv+1<s?`Apunta a ${D.niveles[lv+1].nombre} y prepara ${mesSiguiente()}.`:`Cuida tu nivel y prepárate: en ${mesSiguiente()} empiezas de nuevo.`}</p></div>${lv+1<s?`<button class="btn sec" data-a="nodo" data-i="${lv+1}">Ver ${D.niveles[lv+1].nombre}</button>`:''}</section>`;
+  if (!p.posible) return `<section class="tarj plan"><div><h2>${N.nombre} ya no alcanza este mes</h2><p>Lo máximo que puedes lograr es ${pc(p.maximo)} %.${lv+1<s?'':` En ${mesSiguiente()} empiezas de nuevo.`}</p></div>${lv+1<s?`<button class="btn sec" data-a="nodo" data-i="${lv+1}">Ver ${D.niveles[lv+1].nombre}</button>`:''}</section>`;
   const pasos=comoLlegar(p), cabe=p.gana<=.05;
-  return `<section class="tarj plan"><div class="pl1"><h2>${ya?'Para cerrar cumpliendo la meta':`Para llegar a ${N.nombre}`}</h2><p class="gr"><span><b>${pc(M.nota)} %</b>vas en el mes</span>${ico('flecha')}<span class="mt"><b>${pc(meta)} %</b>necesitas en el mes</span></p><p>${cabe?`<b>Si mantienes tu promedio, lo logras.</b> Te basta con ${falta1(Math.max(0,p.necesita))} % en lo que queda.`:`Desde ahora hasta el cierre, promedia <b>${falta1(p.necesita)} %</b> por llamada: ${puntos(p.gana)} más de lo que vienes sacando.`}</p></div>
-  <div class="pl2">${cabe?`<h3>Lo que más te puede bajar</h3><ul>${debiles().slice(0,2).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>Cuídalo: pierdes ${puntos(c.pierde)} por llamada</small></span></li>`).join('')}</ul>`:`<h3>Así los consigues</h3><ul>${pasos.slice(0,3).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>Complétalo en <b>${c.de5===5?'todas tus':`${c.de5} de cada 5`}</b> llamadas</small></span><span class="mas">+${falta1(c.sube)}</span></li>`).join('')}</ul>${pasos.length>3?'<p class="nt2">Y cuida también los demás: casi no hay margen.</p>':''}`}</div></section>`;
+  return `<section class="tarj plan"><div class="pl1"><h2>${ya?'Para cerrar cumpliendo la meta':`Para llegar a ${N.nombre}`}</h2><p class="gr"><span><b>${pc(M.nota)} %</b>vas</span>${ico('flecha')}<span class="mt"><b>${pc(meta)} %</b>necesitas</span></p><p>${cabe?'Mantén tu promedio y lo logras.':`Promedia <b>${falta1(p.necesita)} %</b> por llamada hasta el cierre.`}</p></div>
+  <div class="pl2">${cabe?`<h3>Cuida esto</h3><ul>${debiles().slice(0,2).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong></span><span class="menos">−${falta1(c.pierde)}</span></li>`).join('')}</ul>`:`<h3>Completa estos indicadores</h3><ul>${pasos.slice(0,3).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>En ${c.de5===5?'todas tus':`${c.de5} de cada 5`} llamadas</small></span><span class="mas">+${falta1(c.sube)}</span></li>`).join('')}</ul>${pasos.length>3?'<p class="nt2">Y cuida también los demás.</p>':''}`}</div></section>`;
 }
 
 /* ---------- Retos: qué hacer esta semana y las llamadas donde se falló ---------- */
 function vRetos() {
-  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Tus retos salen de tus llamadas</h2><p>Apenas tengas la primera evaluada, aquí verás qué trabajar.</p></div></section>`;
+  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay retos</h2><p>Llegan con tu primera llamada evaluada.</p></div></section>`;
   const s=M.semanas[M.actual], rs=retos();
-  return `<div class="enca"><h2 tabindex="-1">Retos de la semana ${s.numero}</h2><p>Salen de lo que más se te dificulta. Escúchate, encuentra el error y hazlo mejor en la próxima.</p></div>
+  return `<div class="enca"><h2 tabindex="-1">Retos de la semana ${s.numero}</h2></div>
   <ul class="retos n${rs.length}">${rs.map(r=>`<li class="tarj reto ${r.listo&&!r.cobrado?'porcobrar':''} ${r.cobrado?'listo':''}"><div class="arr"><span class="sello">${ico(r.icono)}</span><h3>${r.nombre}</h3><span class="puntos" aria-label="${r.premio} monedas">${moneda()}${r.premio}</span></div>
-    <p>Saca <b>${r.pide} o más de ${r.max}</b> en ${r.total} llamadas de esta semana.</p>
+    <p>Saca <b>${r.pide} o más de ${r.max}</b> en ${r.total} llamadas</p>
     <div class="cinco" role="img" aria-label="${r.lleva} de ${r.total}">${[...Array(r.total)].map((_,k)=>`<i class="${k<r.lleva?'si':''}">${k<r.lleva?ico('check'):''}</i>`).join('')}</div>
-    ${r.cobrado?`<p class="hecho">${ico('check')} Reto cumplido</p>`:r.listo?`<button class="btn ch premio" data-a="cobrar" data-id="${r.id}">Recibir ${r.premio} monedas</button>`:`<button class="btn ch sec" data-a="practicarInd" data-id="${r.idInd}">Practicarlo</button>`}
-    <div class="fallas"><h4>${r.fallas.length?'Llamadas donde se te fue':'Sin fallas este mes'}</h4>${r.fallas.length?`<ul>${r.fallas.slice(0,3).map(l=>`<li><button data-a="revisar" data-id="${l.id}" data-i="${r.i}"><span><strong>${mayus(fechaCorta(l.fecha))}</strong><small>${hora12(l.hora)}</small></span>${revisada(l,r.i)?`<span class="rev">${ico('check')}Revisada</span>`:`<span class="menos">−${falta1(r.max-l.pts[r.i])}</span>`}${ico('der','fl')}</button></li>`).join('')}</ul>`:'<p>Buen trabajo en este indicador.</p>'}</div></li>`).join('')}</ul>`;
+    ${r.cobrado?`<p class="hecho">${ico('check')} Reto cumplido</p>`:r.listo?`<button class="btn ch premio" data-a="cobrar" data-id="${r.id}" aria-label="Recibir ${r.premio} monedas">Recibir</button>`:`<button class="btn ch sec" data-a="practicarInd" data-id="${r.idInd}" aria-label="Practicar ${r.nombre}">Practicar</button>`}
+    <div class="fallas"><h4>${r.fallas.length?'Revisa estas llamadas':'Sin fallas este mes'}</h4>${r.fallas.length?`<ul>${[...r.fallas].sort((a,b)=>revisada(a,r.i)-revisada(b,r.i)).slice(0,2).map(l=>`<li><button data-a="revisar" data-id="${l.id}" data-i="${r.i}"><span><strong>${mayus(fechaCorta(l.fecha).replace(/^(...)\S*/,'$1'))}</strong><small>${hora12(l.hora)}</small></span>${revisada(l,r.i)?`<span class="rev">${ico('check')}Revisada</span>`:`<span class="menos">−${falta1(r.max-l.pts[r.i])}</span>`}${ico('der','fl')}</button></li>`).join('')}</ul>`:''}</div></li>`).join('')}</ul>`;
 }
 
 /* ---------- Una llamada, momento a momento, con autoevaluación ---------- */
@@ -1046,21 +1061,21 @@ function vLlamada() {
   const otros=D.indicadores.filter((x,k)=>k!==i), ops=[c,otros[i%otros.length],otros[(i+1)%otros.length]], giro=(i+l.hora.charCodeAt(l.hora.length-1))%3, orden=[...ops.slice(giro),...ops.slice(0,giro)];
   return `<div class="enca lla"><button class="enl" data-a="ver" data-v="${ver.vuelve}">${ico('izq')} Volver</button><h2 tabindex="-1">${mayus(fechaCorta(l.fecha))}</h2>
     <div class="chips" role="group" aria-label="Llamadas del día">${delDia.map(x=>`<button data-a="llamada" data-id="${x.id}" aria-pressed="${x.id===l.id}">${hora12(x.hora)} <b>${pc(x.nota)} %</b></button>`).join('')}</div></div>
-  <div class="tiempo" style="--n:${D.indicadores.length}" role="group" aria-label="Momentos de la llamada">${D.indicadores.map((x,k)=>{const f=x.max-l.pts[k], y=l.detalle[x.id]||{};return `<button data-a="momento" data-i="${k}" class="${esFalla(l,k)?'mal':''}" aria-pressed="${k===i}"><b>${y.titulo||x.nombre}</b><small>${y.segundo===undefined?'':`${reloj(y.segundo)} · `}${f?`−${pc(f)}`:'completo'}</small></button>`}).join('')}</div>
-  <div class="momento"><section class="tarj"><div class="tit"><h2>${m.titulo||c.nombre}</h2>${m.segundo===undefined?'':`<span>Minuto ${reloj(m.segundo)}</span>`}</div>${m.chat?.length?`<div class="chat">${m.chat.map(x=>{const q=de[x.de];return q?`<p class="l ${q[0]} ${q[0]==='a'&&mal&&!pregunta?'mal':''}"><small>${q[1]}</small>${x.texto}</p>`:`<p class="l n">${x.texto}</p>`}).join('')}</div>`:'<p>Este indicador se evalúa en toda la llamada, por eso no tiene un fragmento.</p>'}</section>
-  <section class="tarj analisis">${pregunta?`<div><h2>Evalúate: ¿qué hizo perder puntos aquí?</h2><p style="margin-top:4px">Lee el fragmento y escoge. ${D.progreso.revisiones_hoy<REGLAS.revisiones_dia?`Ganas ${REGLAS.revision_monedas} monedas por revisarla.`:''}</p></div><div class="ops">${orden.map(x=>`<button class="op" data-a="quiz" data-id="${x.id}">${x.fallo}</button>`).join('')}</div>`
-  :`${ver.quiz?`<p class="vere ${ver.quiz==='ok'?'si':''}">${ver.quiz==='ok'?`${ico('check')} ¡Eso era! Ya sabes qué cambiar.`:`Casi. Aquí pasó esto: ${c.fallo.charAt(0).toLowerCase()+c.fallo.slice(1)}.`}</p>`:''}<div><h2>${c.nombre}</h2><p class="gran">${pc(p)} <small>de ${c.max} puntos</small></p></div><p>${m.explicacion||m.motivo||`Obtuviste ${pc(p)} de ${c.max} puntos.`}</p>${m.frase?`<div class="asi"><b>Así habría sumado</b>«${m.frase}»</div>`:''}<div class="nav">${mal?`<button class="btn ch" data-a="practicarInd" data-id="${c.id}">Practicarlo con Pandorito</button>`:''}</div>`}</section></div>`;
+  <div class="tiempo" style="--n:${D.indicadores.length}" role="group" aria-label="Momentos de la llamada">${D.indicadores.map((x,k)=>{const f=x.max-l.pts[k], y=l.detalle[x.id]||{};return `<button data-a="momento" data-i="${k}" class="${esFalla(l,k)?'mal':''}" aria-pressed="${k===i}"><b>${y.titulo||x.nombre}</b><small>${f?`−${pc(f)}`:'Completo'}</small></button>`}).join('')}</div>
+  <div class="momento"><section class="tarj"><div class="tit"><h2>${m.titulo||c.nombre}</h2>${m.segundo===undefined?'':`<span aria-label="Minuto ${reloj(m.segundo)}">${reloj(m.segundo)}</span>`}</div>${m.chat?.length?`<div class="chat">${m.chat.map(x=>{const q=de[x.de];return q?`<p class="l ${q[0]} ${q[0]==='a'&&mal&&!pregunta?'mal':''}"><small>${q[1]}</small>${x.texto}</p>`:`<p class="l n">${x.texto}</p>`}).join('')}</div>`:'<p>Se evalúa en toda la llamada.</p>'}</section>
+  <section class="tarj analisis">${pregunta?`<div><h2>¿Qué falló aquí?</h2>${D.progreso.revisiones_hoy<REGLAS.revisiones_dia?`<p class="nt3">${moneda()} Gana ${REGLAS.revision_monedas} monedas</p>`:''}</div><div class="ops">${orden.map(x=>`<button class="op" data-a="quiz" data-id="${x.id}">${x.fallo}</button>`).join('')}</div>`
+  :`${ver.quiz?`<p class="vere ${ver.quiz==='ok'?'si':''}">${ver.quiz==='ok'?`${ico('check')} ¡Eso era!`:`Casi: ${c.fallo.charAt(0).toLowerCase()+c.fallo.slice(1)}.`}</p>`:''}<div><h2>${c.nombre}</h2><p class="gran">${pc(p)} <small>de ${c.max}</small></p></div><p>${m.explicacion||m.motivo||''}</p>${m.frase?`<div class="asi"><b>Mejor así</b>«${m.frase}»</div>`:''}<div class="nav">${mal?`<button class="btn ch" data-a="practicarInd" data-id="${c.id}">Practicar</button>`:''}</div>`}</section></div>`;
 }
 
 /* ---------- Práctica ---------- */
 function vPractica() {
   const orden=M.pts?debiles().map(c=>c.id):[], es=[...D.escenarios].sort((a,b)=>(orden.indexOf(a.indicador)+1||99)-(orden.indexOf(b.indicador)+1||99)), pri=es[0], ind=id=>D.indicadores.find(c=>c.id===id), pier=id=>debiles().find(c=>c.id===id)?.pierde;
-  if (!pri) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay prácticas</h2><p>Vuelve más tarde: Pandorito está preparando las llamadas.</p></div></section>`;
+  if (!pri) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay prácticas</h2><p>Vuelve más tarde.</p></div></section>`;
   const c=ind(pri.indicador);
-  return `<section class="intro"><div class="ip">${mascota('saluda','',{ ...(pri.ropa||{}), cliente:true })}</div><div class="it"><h2 tabindex="-1">Pandorito te va a llamar</h2><p>Él hace de cliente y tú le contestas como en una llamada real. ${M.pts&&c?`Empecemos por <b>${c.corto}</b>, que es lo que más puntos te quita.`:''}</p>
-    <div class="caso"><span class="ic">${ico('tel')}</span><span><strong>${pri.cliente}</strong><small>${pri.situacion}</small></span></div>
-    <button class="btn" data-a="practicar" data-id="${pri.id}">Contestar la llamada ${ico('flecha')}</button><p class="nt">${D.progreso.practico_hoy?'Ya ganaste las monedas de práctica de hoy. Puedes repetir para afianzar.':`${moneda()} Gana hasta ${REGLAS.practica_base+REGLAS.practica_extra} monedas hoy.`}</p></div>
-  <div class="otras"><h3>O practica otro momento</h3><ul>${es.slice(1).map(e=>{const x=ind(e.indicador), q=pier(e.indicador);return `<li><button data-a="practicar" data-id="${e.id}"><span class="ic">${ico(x?.icono||'tel')}</span><span><strong>${x?.nombre||e.cliente}</strong><small>${e.cliente}</small></span>${q?`<span class="menos">−${falta1(q)}</span>`:`<span class="rev">${ico('check')}Al día</span>`}${ico('der','fl')}</button></li>`}).join('')}</ul></div></section>`;
+  return `<section class="intro"><div class="ip">${mascota('saluda','',{ ...(pri.ropa||{}), cliente:true })}</div><div class="it"><h2 tabindex="-1">Pandorito te va a llamar</h2>${c?`<p>Practiquemos <b>${c.corto}</b></p>`:''}
+    <div class="caso"><span class="ic">${ico('tel')}</span><span>${pri.situacion.includes(pri.cliente)?'':`<strong>${pri.cliente}</strong>`}<small>${pri.situacion}</small></span></div>
+    <button class="btn" data-a="practicar" data-id="${pri.id}">Contestar la llamada ${ico('flecha')}</button><p class="nt">${D.progreso.practico_hoy?'Ya ganaste las monedas de hoy':`${moneda()} Gana hasta ${REGLAS.practica_base+REGLAS.practica_extra} monedas`}</p></div>
+  <div class="otras"><h3>Otras prácticas</h3><ul>${es.slice(1).map(e=>{const x=ind(e.indicador), q=pier(e.indicador);return `<li><button data-a="practicar" data-id="${e.id}"><span class="ic">${ico(x?.icono||'tel')}</span><span><strong>${x?.nombre||e.cliente}</strong></span>${q?`<span class="menos">−${falta1(q)}</span>`:`<span class="rev">${ico('check')}Al día</span>`}${ico('der','fl')}</button></li>`}).join('')}</ul></div></section>`;
 }
 
 /* ---------- Tienda ---------- */
