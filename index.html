@@ -6,13 +6,13 @@
 <title>Mi calidad | Pandora</title>
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B1450">
-<meta name="description" content="Propuesta interactiva con datos de ejemplo: el asesor ve su nota, dónde perdió puntos, su nivel y sus retos.">
+<meta name="description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para ganar el bono y practica con Pando.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
-<meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve su nota, dónde perdió puntos, su nivel y sus retos.">
+<meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para ganar el bono y practica con Pando.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=2">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=3">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,16 +69,10 @@ main{padding:20px 30px 60px;min-width:0;max-width:1420px;width:100%;margin:0 aut
 .cab .der{margin-left:auto;display:flex;gap:10px;align-items:center;position:relative}
 .redondo{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--marca);box-shadow:var(--sombra);position:relative;flex:none}
 .redondo .n{position:absolute;top:-3px;right:-3px;min-width:19px;height:19px;border-radius:10px;background:var(--rojo);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
-.abre-menu,.corto{display:none}
 .fecha{display:flex;align-items:center;gap:9px;background:#fff;border-radius:99px;min-height:44px;padding:0 17px;box-shadow:var(--sombra);font-weight:600;color:var(--tinta);white-space:nowrap}
 .fecha .ico{width:19px;color:var(--azul)}
 .flot{position:absolute;z-index:20;right:0;top:54px;background:#fff;border-radius:var(--r);box-shadow:0 18px 50px -12px rgb(4 20 139/.32);padding:18px;width:348px}
 .flot h2{font-size:17px;margin-bottom:10px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center;font-size:14px;color:var(--suave)}
-.cal button{height:46px;border-radius:10px;text-align:center;font-weight:600;color:var(--tinta);line-height:1.15;background:var(--niebla)}
-.cal button small{display:block;font-size:12px;font-weight:600;color:var(--suave)}
-.cal button:hover{background:#DCE5FF}.cal .vacio{background:none}.cal .vacio,.cal .vacio small{color:#69749A}
-.cal button[aria-pressed=true],.cal button[aria-pressed=true] small{background:var(--marca);color:#fff}
 .aviso{padding:10px 0;border-top:1px solid var(--linea);font-size:15px}.aviso b{color:var(--tinta);font-weight:600;display:block}
 
 .barra{display:flex;align-items:center;gap:14px;margin-bottom:16px}
@@ -119,20 +113,11 @@ main{padding:20px 30px 60px;min-width:0;max-width:1420px;width:100%;margin:0 aut
 .prog i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--azul),var(--marca));transition:width .9s cubic-bezier(.2,.75,.25,1)}
 .hero .prog{background:#fff}.nivel .enl{margin-top:7px}
 
-.fila{display:grid;gap:18px;margin-bottom:18px}.f3{grid-template-columns:1.25fr 1fr .85fr}
-.perd{display:flex;flex-direction:column}.perd li{flex:1;display:flex}.perd button{display:grid;grid-template-columns:46px 1fr auto 18px;gap:14px;align-items:center;width:100%;padding:12px 8px;border-radius:12px}
-.perd li+li{border-top:1px solid var(--linea)}.perd button:hover{background:var(--niebla)}
-.perd .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--hielo);color:var(--marca)}
-.perd strong{display:block;font:800 16px/1.25 var(--tit);color:var(--tinta)}.perd small{display:block;font-size:15px;color:var(--suave)}
-.menos{font:800 17px var(--tit);color:var(--rojo);background:var(--rojo-f);padding:5px 12px;border-radius:99px;white-space:nowrap}.perd .fl{width:17px;color:var(--suave)}
-.mejora{background:#EAF0FF;display:flex;flex-direction:column}.mejora li{display:flex;gap:12px;padding:9px 0;color:var(--tinta)}.mejora li .ico{color:var(--menta-t);margin-top:1px}.mejora .btn{margin-top:auto}.mejora ul{margin-bottom:14px}
-.f3>.tarj{display:flex;flex-direction:column}.f3 .perd{flex:1}.reto1{display:flex;flex-direction:column;gap:10px}.reto1 p{font-size:15px}.reto1 .btn{margin-top:auto}.reto1 .tit{margin-bottom:0}
+.fila{display:grid;gap:18px;margin-bottom:18px}
+.menos{font:800 17px var(--tit);color:var(--rojo);background:var(--rojo-f);padding:5px 12px;border-radius:99px;white-space:nowrap}
 .meta{display:flex;justify-content:space-between;font-size:15px;font-weight:600;color:var(--tinta)}
 .prog.m{position:relative;overflow:visible;background:var(--hielo)}.prog.m u{position:absolute;top:-4px;bottom:-4px;width:3px;border-radius:2px;background:var(--morado)}
 .puntos{font:800 15px var(--tit);color:var(--oro-t);background:var(--oro-f);border-radius:99px;padding:3px 11px;white-space:nowrap}
-
-.vacia{display:grid;grid-template-columns:220px auto;justify-content:center;align-items:center;gap:40px;padding:36px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF);margin-bottom:18px}
-.vacia h2{font-size:26px;margin-bottom:6px}.vacia p{margin-bottom:18px;max-width:44ch}
 
 /* Detalle de la llamada */
 .enca{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:2px 0 16px}.enca h2{font-size:27px;font-weight:900;color:var(--marca)}.enca p{max-width:62ch}
@@ -151,50 +136,16 @@ main{padding:20px 30px 60px;min-width:0;max-width:1420px;width:100%;margin:0 aut
 .nav{display:flex;gap:12px;margin-top:auto;padding-top:6px;flex-wrap:wrap}
 
 /* Niveles */
-.ruta{position:relative;display:grid;grid-template-columns:repeat(5,1fr);padding:26px 20px 24px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EAEFFF 60%,#E6E4FB);margin-bottom:18px;overflow:hidden}
-.ruta>svg.camino{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.nodo{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;border-radius:18px;padding:8px 6px;align-self:start}
-.nodo .cofre{width:124px;transition:transform .2s}.nodo:hover .cofre{transform:translateY(-5px)}.nodo.cerrado .cofre{filter:saturate(.55) contrast(.42) brightness(1.5)}
-.nodo .rot{border-radius:14px;padding:6px 15px 8px;display:block;transition:background .2s}.nodo .rot>*{display:block}
-.nodo b{font:900 19px var(--tit);color:var(--marca)}.nodo .rot span{font-size:15px}.nodo[aria-pressed=true] .rot{background:#fff;box-shadow:var(--sombra)}
-.nodo.bajo{margin-top:150px}.nodo.alto{margin-top:6px}
-.nodo .aqui{position:absolute;width:104px;right:calc(50% + 34px);top:24px;pointer-events:none}.nodo .aqui.der{right:auto;left:calc(50% + 36px);top:34px}
-.abre{display:grid;grid-template-columns:1fr auto;gap:12px 30px;align-items:center}.abre .prog{grid-column:1/-1;background:var(--hielo)}.abre h2{margin-bottom:3px}
+
 
 /* Retos */
-.retos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:28px}.retos.dos{grid-template-columns:1fr 1fr}
-.reto{display:flex;flex-direction:column;gap:11px;min-height:250px}.retos.dos .reto{min-height:220px}.reto .arr{display:flex;justify-content:space-between;align-items:center}
-.reto .sello{width:52px;height:56px;background:var(--marca);color:#fff;display:grid;place-items:center;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.reto.listo .sello{background:var(--menta-t)}
-.reto h3{font-size:18px}.reto .prog{background:var(--hielo)}.reto .btn{margin-top:auto;align-self:flex-start}
-.reto .hecho{margin-top:auto;display:flex;gap:8px;align-items:center;color:var(--menta-t);font-weight:700;min-height:42px}
-.reto.porcobrar{box-shadow:inset 0 0 0 2.5px var(--oro),var(--sombra)}
-.semana{display:flex;gap:9px}.semana li{text-align:center;font-size:14px;font-weight:600}
-.semana i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--hielo);color:#6A759B;margin-bottom:3px;font-style:normal}.semana .si i{background:var(--marca);color:#fff}
-.rachaC{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px;padding:16px 22px}
-.sub2{margin-bottom:12px;display:flex;gap:4px 12px;align-items:baseline;flex-wrap:wrap}.sub2 span{font-size:15px;color:var(--suave)}
-.candado{display:flex;align-items:center;gap:22px;background:var(--hielo);border-radius:var(--r);padding:20px 26px}.candado .cofre{width:92px;flex:none}
+
 
 /* Práctica */
-.intro{display:grid;grid-template-columns:280px 1fr;gap:44px;align-items:center;max-width:980px;margin:0 auto;padding:34px 44px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF)}
-.intro h2{font-size:32px;font-weight:900;color:var(--marca);margin-bottom:8px}.intro p{max-width:50ch;margin-bottom:16px}.intro ul{margin-bottom:22px}.intro li{display:flex;gap:10px;padding:5px 0;color:var(--tinta)}.intro li .ico{color:var(--azul)}
+
 dialog{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100vh;height:100dvh;color:var(--texto)}dialog::backdrop{background:#0B1450}
 #practica{background:#fff}#practica[open]{display:grid;grid-template-rows:auto 1fr auto}
-.ptop{display:flex;align-items:center;gap:18px;max-width:900px;width:100%;margin:0 auto;padding:20px 24px}.ptop .prog{height:16px;background:var(--hielo)}
-.ptop button{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;flex:none;color:var(--suave)}.ptop button:hover{background:var(--hielo)}
-.pcu{overflow:auto;padding:8px 24px 24px}.pin{max-width:760px;margin:0 auto;display:flex;flex-direction:column;min-height:100%;justify-content:center}
-.preg{display:grid;grid-template-columns:132px 1fr;gap:24px;align-items:center;margin-bottom:22px}.preg h2{font-size:25px;font-weight:800}.preg span{font-weight:600;color:var(--morado)}
 .ops{display:grid;gap:12px}
-.op{border-radius:16px;box-shadow:inset 0 0 0 2px #D3DBF0,0 3px 0 #D3DBF0;padding:15px 18px;min-height:56px;color:var(--tinta);display:flex;gap:13px;align-items:center;font-size:17px;transition:background .12s}
-.op:hover:not(:disabled){background:var(--niebla)}.op[aria-pressed=true]{background:var(--niebla);box-shadow:inset 0 0 0 2.5px var(--azul),0 3px 0 var(--azul)}
-.op.bien{background:var(--menta-f);box-shadow:inset 0 0 0 2.5px var(--menta),0 3px 0 var(--menta)}.op.malo{background:var(--rojo-f);box-shadow:inset 0 0 0 2.5px #D98895,0 3px 0 #D98895}.op:disabled{cursor:default}
-.op .num{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--hielo);color:var(--marca);font:800 15px var(--tit);flex:none}.op.usada{opacity:.35}
-.op.deC{background:var(--hielo);box-shadow:none}.frase{font:700 23px/1.9 var(--tit);color:var(--tinta);margin-bottom:22px}
-.hueco{display:inline-block;min-width:124px;text-align:center;border-bottom:3px solid var(--cielo);color:var(--vivo);padding:0 10px;font:inherit;line-height:1.4}.fichas{display:flex;flex-wrap:wrap;gap:12px}
-.ppie{background:#fff;border-top:2px solid var(--linea)}.ppie>div{max-width:900px;margin:0 auto;padding:18px 24px;display:flex;align-items:center;gap:20px;justify-content:flex-end;min-height:92px}
-.ppie .res{margin-right:auto;max-width:62ch;color:var(--tinta)}.ppie .res b{font:900 19px var(--tit);display:block}
-.ppie.bien{background:var(--menta-f);border-color:#BFEBDD}.ppie.bien b{color:var(--menta-t)}.ppie.malo{background:#FFF8EA;border-color:#F3E2B8}.ppie.malo b{color:var(--oro-t)}.ppie .btn{flex:none;min-width:150px}
-.fin{text-align:center;align-items:center}.fin .mascota{width:230px}.fin h2{font-size:34px;font-weight:900;color:var(--marca);margin:10px 0 4px}
-.fin .suma{display:flex;gap:40px;margin:22px 0 8px;flex-wrap:wrap;justify-content:center}.fin .suma b{display:block;font:900 38px/1.1 var(--tit);color:var(--marca)}
 #subida{background:radial-gradient(circle at 50% 42%,#2C48D8,#04148B 46%,#020A55);color:#D5DEFF;overflow:hidden}#subida[open]{display:grid;place-items:center}
 .sub-in{text-align:center;padding:20px;display:flex;flex-direction:column;align-items:center}.sub-in h2{color:#fff;font-size:clamp(40px,7vw,68px);font-weight:900;margin:4px 0}.sub-in p{text-wrap:balance;font-size:18px;margin-bottom:24px;max-width:44ch}
 .escena{display:flex;align-items:flex-end;justify-content:center}.escena .cofre{width:min(290px,50vw)}.escena .mascota{width:min(230px,40vw);margin-left:-18px}
@@ -207,8 +158,7 @@ dialog{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;he
 /* Dentro de Pandora: sin menú propio */
 .minima .marco{display:block;min-height:0}
 body:not(.demo) .menu{top:0;height:100vh}
-.nivel p.faltan{margin:7px 0 0}.reto1 .medida .meta{margin-bottom:9px}.analisis p.gran{margin-top:8px}.sub-in p.sube-t{margin:14px 0 0}.reto .hecho.curso,.reto1 .hecho.curso{color:var(--marca)}
-.reto1 .hecho{margin-top:auto;display:flex;gap:8px;align-items:center;color:var(--menta-t);font-weight:700;min-height:42px;font-size:16px}.marcas .mf .ico{color:#B4612E}.marcas .me .ico{color:#A87A1F}
+.nivel p.faltan{margin:7px 0 0}.analisis p.gran{margin-top:8px}.sub-in p.sube-t{margin:14px 0 0}.marcas .mf .ico{color:#B4612E}.marcas .me .ico{color:#A87A1F}
 
 /* Movimiento */
 .m-parpado{transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:parp 4.6s infinite}
@@ -224,27 +174,20 @@ body:not(.demo) .menu{top:0;height:100vh}
 #subida .cofre-premio{transform-box:fill-box;transform-origin:center;animation:prem .8s .9s cubic-bezier(.2,1.7,.4,1) backwards}@keyframes prem{from{transform:translateY(50px) scale(.2);opacity:0}}
 #subida .cofre-luz{animation:luz .7s .6s backwards}@keyframes luz{from{opacity:0}}
 
-@media(max-width:1380px){.retos{grid-template-columns:1fr 1fr}.reto{min-height:210px}}
+@media(max-width:1380px){}
 @media(max-width:1280px){.hero{gap:10px 22px;padding:20px 24px}.anillo{width:300px}.nota .num{font-size:98px}}
 @media(max-width:1020px){
 .propuesta{position:static;flex-wrap:wrap;padding:7px 16px;gap:8px 10px}.propuesta .texto2{display:none}.marco{display:block}
 .menu{position:fixed;left:0;top:0;height:100%;width:284px;z-index:45;transform:translateX(-105%);transition:transform .25s,visibility .25s;visibility:hidden}.menu.v{transform:none;visibility:visible}
-.velo.v{display:block;position:fixed;inset:0;z-index:44;background:rgb(11 20 80/.45)}.abre-menu{display:grid}.barra{flex-wrap:wrap}
+.velo.v{display:block;position:fixed;inset:0;z-index:44;background:rgb(11 20 80/.45)}.barra{flex-wrap:wrap}
 .hero{grid-template-columns:1fr auto}.hero .nivel{grid-column:1/-1;max-width:none;display:grid;grid-template-columns:110px 1fr;text-align:left;justify-items:start;column-gap:18px;background:rgb(255 255 255/.6);border-radius:18px;padding:12px 20px}.nivel .cofre{width:110px;grid-row:1/6;margin-top:-12px}.hero .nivel .prog{background:#D3DCF8}}
 @media(max-width:760px){
 main{padding:14px 14px 50px}.propuesta{padding:8px 12px;gap:6px 8px}.propuesta .elige>span,.propuesta .texto2{display:none}.propuesta>*{order:2}.propuesta>b,.propuesta>b+span,.propuesta .sep,.propuesta .rein{order:1}.propuesta .sep{min-width:20px}.propuesta button{padding:5px 10px}
 .cab{gap:10px}.cab>.avatar{display:none}.cab h1{font-size:19px}.cab p{font-size:14px}.fecha{padding:0 13px;font-size:15px}.fecha .largo,.fecha .fl{display:none}.corto{display:inline;white-space:pre}.cab .der{gap:8px;position:static}.cab{position:relative}.flot{width:min(348px,100%)}
 .barra{gap:10px}.pest{width:100%}.pest button{flex:1;flex-direction:column;gap:2px;padding:7px 2px;font-size:14px;justify-content:center;position:relative}.pest .pt{position:absolute;top:7px;right:calc(50% - 18px)}.marcas{margin:0;width:100%;justify-content:space-between;padding:0 4px}
 .hero{display:flex;flex-direction:column;padding:18px 16px;gap:14px}.hero .quien{order:2;flex-direction:row-reverse;gap:16px;width:100%}.hero .quien .mascota{width:168px;flex:none}.globo{margin:0;flex:1}.globo:after{left:-7px;bottom:50%;margin:0 0 -9px}
-.anillo{order:1;width:min(316px,84vw)}.hero .nivel{order:3;padding:12px 14px;grid-template-columns:88px 1fr}.nivel .cofre{width:88px}.nivel h2{font-size:23px}
-.f3,.momento,.retos,.retos.dos{grid-template-columns:minmax(0,1fr)}.tarj{padding:18px}.perd button{grid-template-columns:42px 1fr auto;gap:11px;padding:11px 2px}.perd .fl{display:none}.perd .ic{width:42px;height:42px}
-.vacia{grid-template-columns:1fr;text-align:center;justify-items:center;padding:24px;gap:16px}.vacia .mascota{width:170px}
-.tiempo{display:flex;overflow-x:auto;margin:0 -14px 14px;padding:4px 14px 14px}.tiempo button{flex:0 0 136px}.enca h2{font-size:24px}
-.ruta{display:flex;flex-direction:column;padding:16px 14px;gap:6px}.ruta>svg.camino,.nodo .aqui{display:none}.nodo,.nodo.bajo,.nodo.alto{margin:0;flex-direction:row;text-align:left;align-self:stretch;gap:12px;padding:4px}.nodo .cofre{width:78px}.nodo .rot{flex:1}.abre{grid-template-columns:1fr}
-.reto,.retos.dos .reto{min-height:0}.reto .btn{margin-top:4px}.candado{padding:16px;gap:14px}.candado .cofre{width:70px}
-.intro{grid-template-columns:1fr;padding:22px;gap:12px}.intro .mascota{width:170px;margin:0 auto}.intro h2{font-size:26px}
-.ptop{padding:12px 14px}.pcu{padding:4px 16px 18px}.pin{justify-content:flex-start}.preg{grid-template-columns:82px 1fr;gap:14px;margin-bottom:16px}.preg h2{font-size:20px}.op{padding:12px 14px;font-size:16px;gap:11px}
-.ppie>div{flex-direction:column;align-items:stretch;padding:14px 16px;gap:12px;min-height:0}.frase{font-size:20px}.fin .mascota{width:170px}.fin h2{font-size:28px}.fin .suma{gap:22px;flex-wrap:nowrap}.fin .suma b{font-size:30px}}
+.anillo{order:1;width:min(316px,84vw)}.hero .nivel{order:3;padding:12px 14px;grid-template-columns:88px 1fr}.nivel .cofre{width:88px}.nivel h2{font-size:23px}.tarj{padding:18px}
+.tiempo{display:flex;overflow-x:auto;margin:0 -14px 14px;padding:4px 14px 14px}.tiempo button{flex:0 0 136px}.enca h2{font-size:24px}}
 
 /* Emociones */
 .m-lagrima{animation:lag 2.4s ease-in infinite}@keyframes lag{0%{transform:translateY(-8px);opacity:0}20%,70%{opacity:1}100%{transform:translateY(34px);opacity:0}}
@@ -253,22 +196,19 @@ main{padding:14px 14px 50px}.propuesta{padding:8px 12px;gap:6px 8px}.propuesta .
 .m-ronca{transform-box:fill-box;transform-origin:center;animation:ron 3s ease-in-out infinite}@keyframes ron{50%{transform:scale(1.35)}}
 
 /* Día, semana y mes */
-.per{display:flex;gap:3px;background:#fff;border-radius:99px;padding:4px;box-shadow:var(--sombra)}
-.per button{min-height:36px;padding:0 15px;border-radius:99px;font-weight:600;color:#4A567F}.per button:hover{background:var(--niebla)}.per button[aria-pressed=true]{background:var(--marca);color:#fff}
-.calt{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}.calt h2{margin:0}.mv{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--marca)}.mv:hover:not(:disabled){background:var(--hielo)}.mv:disabled{opacity:.3;cursor:default}
-.cal .no{display:grid;place-items:center;height:46px;color:#7C86A6}
+
 .lista button{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;width:100%;padding:8px 10px;border-radius:12px}.lista button:hover{background:var(--niebla)}.lista button[aria-pressed=true]{background:var(--hielo)}
 .lista .avatar{width:44px;height:44px}.lista strong{display:block;color:var(--tinta);font:800 15px/1.25 var(--tit)}.lista small{font-size:14px;color:var(--suave)}.lista b{font:800 17px var(--tit);color:var(--marca)}
 .propuesta .elige button{display:flex;align-items:center;gap:7px;padding:3px 12px 3px 4px}.propuesta .elige .avatar{width:34px;height:34px;background:#DCE5FF}.propuesta .elige .carita{width:100%;height:100%}
 
 /* Una sola pantalla: la portada toma el alto que sobra y todo lo de adentro se mide contra ella */
 @media(min-width:1021px){
-body[data-vista=hoy] main{--arriba:0px;height:calc(100vh - var(--arriba));min-height:590px;display:flex;flex-direction:column;padding-top:clamp(10px,2.2vh,20px);padding-bottom:clamp(10px,2.2vh,22px)}
-body.demo[data-vista=hoy] main{--arriba:46px}
-[data-vista=hoy] .cab,[data-vista=hoy] .barra{margin-bottom:clamp(8px,1.8vh,16px);flex:none}
-[data-vista=hoy] #vista{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(10px,2vh,18px)}
-[data-vista=hoy] .hero{container:portada/size;flex:1 1 0;min-height:0;max-height:560px;margin:0;padding:clamp(10px,2vh,22px) 26px;gap:10px 26px;grid-template-columns:minmax(0,1.5fr) auto minmax(0,1fr)}
-[data-vista=hoy] .fila{flex:none;margin:0}
+body.una main{--arriba:0px;height:calc(100vh - var(--arriba));min-height:590px;display:flex;flex-direction:column;padding-top:clamp(10px,2.2vh,20px);padding-bottom:clamp(10px,2.2vh,22px)}
+body.demo.una main{--arriba:46px}
+.una .cab,.una .barra{margin-bottom:clamp(8px,1.8vh,16px);flex:none}
+.una #vista{flex:1;min-height:0;display:flex;flex-direction:column;gap:clamp(10px,2vh,18px)}
+.una .hero{container:portada/size;flex:1 1 0;min-height:0;max-height:560px;margin:0;padding:clamp(10px,2vh,22px) 26px;gap:10px 26px;grid-template-columns:minmax(0,1.5fr) auto minmax(0,1fr)}
+.una .fila{flex:none;margin:0}
 .hero .anillo{width:min(400px,100cqh)}
 .hero .quien{flex-direction:row-reverse;justify-content:center;gap:16px;min-width:0}.hero .quien .mascota{width:auto;height:min(350px,97cqh);max-width:62%;flex:none}
 .hero .globo{margin:0;flex:0 1 210px;min-width:0}.hero .globo:after{left:-7px;bottom:50%;margin:0 0 -9px}
@@ -276,19 +216,112 @@ body.demo[data-vista=hoy] main{--arriba:46px}
 .hero .nivel h2{font-size:clamp(21px,8.5cqh,30px)}
 }
 .hero .anillo{container-type:inline-size}.hero .nota .num{font-size:34cqw}.hero .nota h2{font-size:clamp(13px,5.3cqw,20px)}.hero .nota .delta{font-size:clamp(13px,4.6cqw,17px)}
-@media(min-width:1021px) and (max-width:1280px){.f3{grid-template-columns:1.2fr 1.05fr .85fr;gap:14px}.tarj{padding:18px}.f3 .btn{padding:0 14px}.cab>.avatar{display:none}}
-@media(min-width:1021px) and (max-height:820px){
-[data-vista=hoy] .f3{gap:14px}[data-vista=hoy] .tarj{padding:14px 18px}[data-vista=hoy] .tit{margin-bottom:6px}[data-vista=hoy] .tit h2{font-size:18px}
-[data-vista=hoy] .perd button{padding:6px 4px;gap:12px;grid-template-columns:38px 1fr auto 16px}[data-vista=hoy] .perd .ic{width:38px;height:38px;border-radius:11px}[data-vista=hoy] .perd small,[data-vista=hoy] .mejora li{font-size:14.5px;line-height:1.3}[data-vista=hoy] .perd strong{font-size:15px}
-[data-vista=hoy] .menos{font-size:15px;padding:3px 10px}[data-vista=hoy] .mejora li{padding:4px 0;gap:9px}[data-vista=hoy] .mejora li .ico{width:19px;height:19px}[data-vista=hoy] .mejora ul{margin-bottom:8px}[data-vista=hoy] .fila .btn{min-height:40px;font-size:15px}[data-vista=hoy] .reto1{gap:6px}
-[data-vista=hoy] .nivel p{margin:1px 0 5px;font-size:15px}[data-vista=hoy] .nivel p.faltan{margin:4px 0 0}[data-vista=hoy] .nivel .enl{margin-top:0;min-height:28px}[data-vista=hoy] .hero .prog{height:11px}
-[data-vista=hoy] .pest{padding:4px}[data-vista=hoy] .pest button{min-height:36px}.cab>.avatar{width:42px;height:42px}}
+@media(min-width:1021px) and (max-width:1280px){.tarj{padding:18px}.cab>.avatar{display:none}}
+@media(min-width:1021px) and (max-height:820px){.una .tarj{padding:14px 18px}.una .tit{margin-bottom:6px}.una .tit h2{font-size:18px}
+.una .menos{font-size:15px;padding:3px 10px}.una .fila .btn{min-height:40px;font-size:15px}
+.una .nivel p{margin:1px 0 5px;font-size:15px}.una .nivel p.faltan{margin:4px 0 0}.una .nivel .enl{margin-top:0;min-height:28px}.una .hero .prog{height:11px}
+.una .pest{padding:4px}.una .pest button{min-height:36px}.cab>.avatar{width:42px;height:42px}}
 @media(min-width:1021px) and (max-height:700px){
-[data-vista=hoy] .cab h1{font-size:19px}[data-vista=hoy] .cab p{display:none}[data-vista=hoy] .per button{min-height:32px}[data-vista=hoy] .fecha,[data-vista=hoy] .cab .redondo{min-height:40px}[data-vista=hoy] .cab .redondo{width:40px;height:40px}
-[data-vista=hoy] .tarj{padding:10px 16px 12px}[data-vista=hoy] .tit{margin-bottom:2px}[data-vista=hoy] .perd button{padding:4px 2px}[data-vista=hoy] .perd .ic{width:34px;height:34px}[data-vista=hoy] .perd small{font-size:14px;line-height:1.2}[data-vista=hoy] .mejora li{padding:2px 0;font-size:14px;line-height:1.25}[data-vista=hoy] .mejora ul{margin-bottom:5px}[data-vista=hoy] .fila .btn{min-height:36px}}
-@container portada (max-height:262px){.hero .nivel{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;text-align:left;justify-items:start;align-content:center}.hero .nivel .cofre{width:min(120px,62cqh);grid-row:1/6;align-self:center;margin-top:-14px}.hero .nivel h2{font-size:22px}}
+.una .cab h1{font-size:19px}.una .cab p{display:none}.una .fecha,.una .cab .redondo{min-height:40px}.una .cab .redondo{width:40px;height:40px}
+.una .tarj{padding:10px 16px 12px}.una .tit{margin-bottom:2px}.una .fila .btn{min-height:36px}}
 @media(max-width:1180px){.propuesta .elige .tx,.propuesta .elige>span{display:none}.propuesta .elige button{padding:3px}}
-@media(max-width:760px){.cab{flex-wrap:wrap}.cab .der{display:contents}.cab .redondo[data-q=avisos]{margin-left:auto;order:1}.per{order:2;flex:1}.per button{flex:1;text-align:center;padding:0 8px}.fecha{order:3}.cab .flot{top:104px;left:0;right:auto}.propuesta .elige button[aria-pressed=true]{box-shadow:0 0 0 2px #fff}}
+@media(max-width:760px){.cab{flex-wrap:wrap}.cab .der{display:contents}.cab .redondo[data-q=avisos]{margin-left:auto;order:1}.fecha{order:3}.cab .flot{top:104px;left:0;right:auto}.propuesta .elige button[aria-pressed=true]{box-shadow:0 0 0 2px #fff}}
+
+.abre-menu{display:none}.corto{display:none}
+@media(max-width:1020px){.abre-menu{display:grid}}
+/* ================= Versión 2 ================= */
+.mon{width:22px;height:22px;flex:none;display:inline-block;vertical-align:-5px}
+.puntos{display:inline-flex;align-items:center;gap:5px}.puntos .mon{width:19px;height:19px}
+.marcas{align-items:center}.sal{display:flex;align-items:center;gap:7px;font-weight:600;background:var(--oro-f);border-radius:99px;min-height:40px;padding:0 15px 0 9px;white-space:nowrap}.sal:hover{background:#FFEFC4}.sal .mon{width:26px;height:26px}
+.menos,.mas{font:800 16px var(--tit);padding:4px 11px;border-radius:99px;white-space:nowrap;color:var(--rojo);background:var(--rojo-f)}.mas{color:var(--menta-t);background:var(--menta-f)}
+.ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--hielo);color:var(--marca);flex:none}
+.rev{display:inline-flex;align-items:center;gap:4px;color:var(--menta-t);font-weight:600;font-size:14px;white-space:nowrap}.rev .ico{width:17px;height:17px}
+.fl{width:17px!important;color:var(--suave)}
+.enca{align-items:baseline;gap:2px 18px;justify-content:flex-start;margin:0 0 12px}.enca h2{font-size:24px}.enca p{color:var(--texto);max-width:none}
+.vacia{display:grid;grid-template-columns:220px auto;justify-content:center;align-items:center;gap:40px;padding:36px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF)}.vacia h2{font-size:26px;margin-bottom:6px}.vacia p{margin-bottom:18px;max-width:44ch}
+.lista li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:8px 10px;border-radius:12px}.lista li.act{background:var(--hielo)}
+
+/* Hoy */
+.globo span{display:block;transition:opacity .25s}.globo .sale{opacity:0}
+.hero .nivel>p:first-child{margin:0}
+.escala{width:100%;margin-top:6px}.segs{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;position:relative}.segs i{height:13px;background:#fff;border-radius:4px}.segs i:first-child{border-radius:8px 4px 4px 8px}.segs i:last-of-type{border-radius:4px 8px 8px 4px}
+.segs .ya{background:var(--cielo)}.segs .act{background:var(--azul)}.segs .bono{background:#FBE3A8}.segs .bono.act{background:var(--oro)}.segs u{position:absolute;top:-5px;width:9px;height:23px;margin-left:-4px;border-radius:5px;background:var(--marca);box-shadow:0 0 0 3px #fff}
+.nums{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;font-size:14px;font-weight:600;color:var(--texto);text-align:left;margin-top:5px}
+.f2h{grid-template-columns:1.45fr 1fr}
+.arbol,.mejora{display:flex;flex-direction:column}
+.sems{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:9px}
+.sems button{position:relative;display:grid;justify-items:center;align-content:center;text-align:center;padding:8px 4px;border-radius:14px;background:var(--niebla);line-height:1.2;min-width:0;box-shadow:inset 0 0 0 1.5px var(--linea)}
+.sems span{font-weight:600;font-size:14px}.sems b{font:900 25px/1.1 var(--tit);color:var(--marca)}.sems b small{font-size:.6em}.sems em{font-style:normal;font-size:14px;color:var(--suave)}
+.sems .curso{box-shadow:inset 0 0 0 2px var(--azul)}.sems .futura{background:none;box-shadow:inset 0 0 0 1.5px var(--linea);cursor:default}.sems .futura b{color:#8790AE}.sems button:hover:not(:disabled){background:#DCE5FF}
+.sems [aria-pressed=true],.sems [aria-pressed=true]:hover{background:var(--marca)!important;box-shadow:none}.sems [aria-pressed=true] :is(span,b,em){color:#fff}.sems [aria-pressed=true]:after{content:"";position:absolute;bottom:-15px;left:50%;width:20px;height:20px;margin-left:-10px;background:var(--hielo);transform:rotate(45deg);border-radius:4px 0 0 0}
+.dias{margin-top:11px;background:var(--hielo);border-radius:14px;padding:10px 13px 12px;position:relative}.dias p{font-size:15px;margin-bottom:7px;color:var(--texto)}
+.dl{display:grid;grid-template-columns:repeat(var(--d),1fr);gap:8px}.dl>*{display:grid;justify-items:center;background:#fff;border-radius:11px;padding:5px 3px;line-height:1.2;text-align:center;font-size:14px}.dl b{font:800 18px/1.15 var(--tit);color:var(--marca)}.dl b small{font-size:.65em}.dl button:hover{background:#DCE5FF}.dl .sin{background:none;box-shadow:inset 0 0 0 1.5px #D2DAEE;color:var(--suave)}.dl .sin b{color:#8790AE}.dl .hoy{box-shadow:0 0 0 2.5px var(--azul)}
+.mejora{background:#EAF0FF}.mejora ul{flex:1;display:flex;flex-direction:column;justify-content:space-around;margin-bottom:10px}.mejora li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:5px 0}.mejora .ic{background:#fff}
+.mejora strong,.plan strong,.fallas strong,.otras strong,.caso strong{display:block;font:800 15px/1.25 var(--tit);color:var(--tinta)}.mejora small,.plan small,.fallas small,.otras small,.caso small{display:block;font-size:14.500px;line-height:1.3;color:var(--texto)}
+
+.hero .nota .num.largo{font-size:26.5cqw}
+.arbol .sems{flex:1 1 auto;max-height:110px}
+/* Mi ruta */
+.ruta{position:relative;display:block;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EAEFFF 60%,#E6E4FB);overflow:hidden;height:380px;container-type:size}
+.ruta>svg.camino{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.nodo{position:absolute;width:20%;display:flex;flex-direction:column;align-items:center;text-align:center}.nodo:nth-of-type(1){left:0}.nodo:nth-of-type(2){left:20%}.nodo:nth-of-type(3){left:40%}.nodo:nth-of-type(4){left:60%}.nodo:nth-of-type(5){left:80%}.nodo.bajo{top:44%}.nodo.alto{top:4%}
+.nodo .cofre{width:32cqh;transition:transform .2s}.nodo:hover .cofre{transform:translateY(-4px)}.nodo.cerrado .cofre{filter:saturate(.55) contrast(.42) brightness(1.5)}
+.nodo .rot{border-radius:13px;padding:4px 13px 5px;line-height:1.2;margin-top:-2px;position:relative;z-index:1}.nodo .rot>*{display:block}.nodo b{font:900 18px var(--tit);color:var(--marca)}.nodo .rot span{font-size:15px}.nodo em{font-style:normal;font-weight:700;font-size:14px;color:var(--oro-t)}.nodo[aria-pressed=true] .rot{background:#fff;box-shadow:var(--sombra)}
+.nodo .aqui{position:absolute;width:30cqh;right:calc(50% + 10cqh);top:3cqh;pointer-events:none}.nodo .aqui.der{right:auto;left:calc(50% + 11cqh);top:5cqh}
+.plan{display:grid;grid-template-columns:1.15fr 1fr;gap:10px 34px;align-items:center}.plan h2{margin-bottom:4px}.plan h3{margin-bottom:4px}.plan>div:only-child{grid-column:1/-1}.plan>.btn{justify-self:end}
+.gr{display:flex;align-items:center;gap:20px;margin:6px 0 8px;font-size:15px}.gr b{display:block;font:900 30px/1.05 var(--tit);color:var(--marca)}.gr .mt b{color:var(--menta-t)}.gr .ico{width:26px;height:26px;color:var(--suave)}
+.plan ul{display:grid;gap:7px}.plan li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center}
+
+.nt2{font-size:14.500px;margin-top:5px}
+
+/* Retos */
+.retos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}.retos.n2{grid-template-columns:1fr 1fr}.retos.n1{grid-template-columns:1fr}
+.reto{display:flex;flex-direction:column;gap:9px;padding:18px 20px}.reto .arr{display:flex;align-items:center;gap:11px}.reto h3{font-size:17px;flex:1}.reto>.btn{align-self:flex-start}
+.reto .sello{width:42px;height:46px;background:var(--marca);color:#fff;display:grid;place-items:center;flex:none;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}.reto.listo .sello{background:var(--menta-t)}.reto.porcobrar{box-shadow:inset 0 0 0 2.5px var(--oro),var(--sombra)}
+.cinco{display:flex;gap:8px}.cinco i{width:34px;height:34px;border-radius:50%;background:var(--hielo);display:grid;place-items:center;color:#fff}.cinco .si{background:var(--menta-t)}.cinco .ico{width:24px;height:24px}
+.reto .hecho{display:flex;gap:8px;align-items:center;color:var(--menta-t);font-weight:700;min-height:42px}
+.fallas{border-top:1px solid var(--linea);padding-top:10px;margin-top:auto;min-height:0}.fallas h4{margin:0 0 3px;font:800 15px var(--tit);color:var(--tinta)}.fallas li button{display:grid;grid-template-columns:1fr auto 17px;gap:10px;align-items:center;width:100%;padding:6px 8px;border-radius:10px;min-height:44px}.fallas li button:hover{background:var(--niebla)}.fallas .menos{font-size:15px;padding:3px 10px}
+
+/* Llamada */
+.lla{align-items:center;gap:8px 16px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-left:auto}.chips button{min-height:38px;padding:0 14px;border-radius:99px;background:#fff;box-shadow:var(--sombra);font-weight:500}.chips b{color:var(--marca)}.chips button:hover{background:var(--niebla)}.chips [aria-pressed=true]{background:var(--marca);color:#fff}.chips [aria-pressed=true] b{color:#fff}
+.ops{display:grid;gap:10px;width:100%}.op{border-radius:14px;box-shadow:inset 0 0 0 2px #D3DBF0,0 3px 0 #D3DBF0;padding:12px 16px;min-height:50px;color:var(--tinta);font-size:16px}.op:hover{background:var(--niebla)}
+.vere{display:flex;gap:8px;align-items:center;font-weight:700;color:var(--oro-t);background:var(--oro-f);border-radius:12px;padding:9px 14px;width:100%}.vere.si{color:var(--menta-t);background:var(--menta-f)}
+
+/* Práctica */
+.intro{display:grid;grid-template-columns:minmax(180px,.8fr) 1.2fr 1.1fr;gap:30px;align-items:center;padding:26px 34px;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF)}.intro h2{font-size:28px;font-weight:900;color:var(--marca);margin-bottom:6px}.ip .mascota{max-height:340px}
+.caso{display:flex;gap:12px;align-items:center;background:#fff;border-radius:14px;padding:11px 14px;margin:14px 0}.nt{margin-top:12px;font-size:15px}
+.otras{background:#fff;border-radius:18px;padding:16px 14px}.otras h3{padding:0 8px 6px}.otras li button{display:grid;grid-template-columns:40px 1fr auto 17px;gap:11px;align-items:center;width:100%;padding:7px 8px;border-radius:12px}.otras li button:hover{background:var(--niebla)}
+#practica[open]{display:block}.rol{display:grid;grid-template-columns:330px minmax(0,1fr);height:100%}
+.cli{background:linear-gradient(170deg,#D9E3FF,#E6E4FB);padding:20px 26px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;min-height:0}.cli>.redondo{position:absolute;left:18px;top:18px}.cli .mascota{width:auto;height:min(300px,46vh);max-width:100%;margin-bottom:12px}.cli h2{font-size:26px;font-weight:900;color:var(--marca)}.enl2{display:flex;align-items:center;gap:7px;font-weight:600;color:var(--menta-t);margin:3px 0 12px;font-variant-numeric:tabular-nums}.enl2 .ico{width:18px}.sit{background:rgb(255 255 255/.7);border-radius:14px;padding:11px 15px;font-size:15px;text-wrap:balance}
+.conv{display:flex;flex-direction:column;min-height:0;max-width:860px;width:100%;margin:0 auto;padding:22px 28px}.pasos{display:flex;gap:7px;margin-bottom:14px}.pasos i{height:8px;flex:1;border-radius:5px;background:var(--hielo)}.pasos .ya{background:var(--marca)}.pasos .act{background:var(--cielo)}
+#conv{flex:1;overflow:auto;padding:4px 4px 14px;min-height:0}#conv>:first-child{margin-top:auto}#conv .l{font-size:17px}#conv .n{text-align:center;max-width:92%;background:var(--menta-f);border:0;border-radius:12px;color:var(--tinta)}
+.chk{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;padding-top:8px;border-top:1px solid rgb(4 20 139/.13);font-size:15px;font-weight:600}.chk li{display:flex;gap:5px;align-items:center}.chk .ico{width:17px;height:17px}.chk .si{color:var(--menta-t)}.chk .no{color:var(--rojo)}
+.escribe{display:flex;gap:5px;padding:17px 18px!important}.escribe i{width:8px;height:8px;border-radius:50%;background:#8C98BF;animation:esc 1s infinite}.escribe i:nth-child(2){animation-delay:.15s}.escribe i:nth-child(3){animation-delay:.3s}@keyframes esc{40%{transform:translateY(-5px)}}
+.pista{display:flex;gap:9px;background:var(--oro-f);color:var(--oro-t);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-weight:600;font-size:15px}.comp{display:grid;gap:9px}.comp textarea{width:100%;resize:none;border:2px solid #C9D3EE;border-radius:16px;padding:12px 16px;font:500 17px/1.4 Barlow,sans-serif;color:var(--tinta);background:#fff}.comp textarea:focus{outline:0;border-color:var(--azul)}.comp textarea::placeholder{color:var(--suave)}.comp textarea:disabled{background:var(--niebla)}.comp>div{display:flex;justify-content:space-between;align-items:center}
+.rolfin{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:center;gap:50px;max-width:1060px;margin:0 auto;padding:24px;overflow:auto}.finp .mascota{max-height:56vh}.fint h2{font-size:32px;font-weight:900;color:var(--marca);margin-bottom:6px}.logros{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;margin:14px 0}.logros li{display:flex;gap:8px;align-items:center;font-weight:600}.logros .si{color:var(--menta-t)}.logros .medio{color:var(--oro-t)}.logros .no{color:var(--rojo)}.logros small{font-weight:500}.gano{margin:14px 0;font-size:18px}.gano b{font-family:var(--tit);font-weight:900;color:var(--oro-t)}
+
+/* Clóset */
+.tienda{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px}.prob{border-radius:26px;background:linear-gradient(160deg,#D9E3FF,#E6E4FB);padding:18px 20px;display:flex;flex-direction:column;align-items:center;min-height:0}.pp{flex:1;min-height:0;display:grid;place-items:center;width:100%;padding-top:14px}.pp .mascota{width:auto;max-width:100%;height:min(290px,38vh)}
+.gana{width:100%;background:rgb(255 255 255/.72);border-radius:16px;padding:12px 16px}.gana li{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:2px 0}.gana b{color:var(--oro-t);white-space:nowrap}.acc2{width:100%;text-align:center;background:#fff;border-radius:16px;padding:14px}.acc2 p{font-weight:600;color:var(--tinta);margin-bottom:8px}.acc2 .nav{justify-content:center;margin:0;padding:0}.acc2 .btn{padding:0 14px}
+.vit{display:flex;flex-direction:column;min-height:0}
+.arts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1}.art{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:4px;width:100%;height:100%;min-height:136px;padding:12px 8px 10px;background:#fff;border-radius:16px;box-shadow:var(--sombra);text-align:center}.art:hover{background:var(--niebla)}.art .articulo{height:56px;width:100%;flex:1;max-height:100px;background:var(--hielo);border-radius:11px;padding:7px 10px}.art strong{font:800 15px/1.2 var(--tit);color:var(--tinta)}.pre,.ya{display:flex;align-items:center;gap:5px;font:800 15px var(--tit);color:var(--oro-t)}.ya{color:var(--vivo)}.pre .mon{width:18px;height:18px}.pre.caro{color:var(--suave)}.pre.caro .mon{filter:grayscale(.8);opacity:.7}.art.pru{box-shadow:inset 0 0 0 2.5px var(--oro)}.art.on{box-shadow:inset 0 0 0 2.5px var(--menta)}
+
+@media(min-width:1021px){
+.una .f2h{gap:14px}.una .vit{min-height:0}.una .arts{min-height:0;grid-template-rows:repeat(3,minmax(0,1fr))}.una .arts li{min-height:0}.una .art{min-height:0}.una .art .articulo{min-height:0}.una .ruta{flex:1 1 0;height:auto;min-height:0;max-height:430px}.una .enca{flex:none;margin:0}.una .plan{flex:none}.una .retos{flex:0 1 auto;min-height:0}.una .intro{flex:0 1 auto}.una .tienda{flex:1;min-height:0;max-height:700px}.una .tiempo{margin:0;flex:none}.una .momento{flex:0 1 auto}}
+@container portada (max-height:262px){.hero .nivel h2{font-size:21px}.hero .nivel p{font-size:14.500px}.hero .escala{margin-top:2px}.hero .segs i{height:11px}.hero .segs u{height:21px}.hero .nums{margin-top:3px}}
+@media(min-width:1021px) and (max-width:1280px){.f2h{grid-template-columns:1.35fr 1fr}.intro{padding:20px 22px;gap:20px}.tienda{grid-template-columns:290px minmax(0,1fr)}}
+@media(min-width:1021px) and (max-height:820px){.una .ic{width:36px;height:36px}.una .mejora li{grid-template-columns:36px 1fr auto;padding:3px 0}.una .sems button{padding:5px 4px}.una .sems b{font-size:22px}.una .dias{padding:7px 11px 9px}.una .dias p{margin-bottom:4px}.una .dl>*{padding:3px}.una .art{min-height:0;padding:8px 6px}.una .reto{padding:14px 16px;gap:7px}.una .enca h2{font-size:22px}}
+@media(min-width:1021px) and (max-height:700px){.una .ic{width:32px;height:32px}.una .mejora li{grid-template-columns:32px 1fr auto;gap:10px}.una .mejora small{font-size:14px;line-height:1.2}.una .mejora ul{margin-bottom:6px}.una .menos{font-size:14.500px;padding:2px 9px}.una .sems b{font-size:20px}.una .sems span,.una .sems em{line-height:1.15}.una .dias{margin-top:9px}.una .dias p{font-size:14px}.una .cinco i{width:28px;height:28px}.una .fallas li button{min-height:38px;padding:3px 6px}.una .fallas strong,.una .fallas small{display:inline}.una .fallas small{margin-left:7px}.una .gr{margin:2px 0 4px}.una .gr b{font-size:25px}.una .art .articulo{height:40px}.una .art strong{font-size:14px}.una .gana{padding:8px 14px}.una .gana li{font-size:14px;padding:0}}
+@container (max-height:290px){.nodo .rot{padding:2px 10px 3px}.nodo b{font-size:16px!important}.nodo .rot span,.nodo .rot em{font-size:14px;display:inline;line-height:1.1}.nodo .rot em{margin-left:5px}.nodo.bajo{top:43%}}
+@media(min-width:1021px) and (max-height:700px){.una .pp .mascota{height:28vh}.una .pp{padding-top:4px}.una .prob{padding:12px 16px}.una .gana h3{font-size:15px}.una .arts{gap:9px}.una .tiempo button{padding:7px 12px}.una .tiempo button b{font-size:14.500px}.una .analisis{gap:8px}.una .analisis .gran{font-size:30px;margin-top:2px!important}.una .asi{padding:9px 14px}.una .analisis .op{min-height:42px;padding:8px 14px}.una .chat .l{padding:8px 13px}.una .plan{padding:10px 18px}.una .plan ul{gap:3px}.una .plan small{line-height:1.2}}
+@media(max-width:1020px){.f2h,.plan{grid-template-columns:minmax(0,1fr)}.hero .nivel{display:block;text-align:left}.retos{grid-template-columns:minmax(0,1fr)}.intro{grid-template-columns:200px 1fr}.otras{grid-column:1/-1}.tienda{grid-template-columns:minmax(0,1fr)}.rol{grid-template-columns:240px minmax(0,1fr)}.prob{flex-direction:row;gap:20px}.ruta{margin-bottom:16px}}
+@media(max-width:760px){
+.marcas .largo{display:none}.arts{grid-template-columns:repeat(2,minmax(0,1fr))}.prob{flex-direction:column}.pp .mascota{height:230px}.vacia{grid-template-columns:1fr;text-align:center;justify-items:center;padding:24px;gap:14px}.vacia .mascota{width:170px}
+.sems{display:flex;overflow-x:auto;margin:0 -18px;padding:2px 18px 12px;gap:8px}.sems button{flex:0 0 96px}.sems [aria-pressed=true]:after{display:none}.dias{margin-top:0;padding:10px}.momento{grid-template-columns:minmax(0,1fr)}.dl{grid-template-columns:repeat(5,1fr);gap:5px}.dl b{font-size:16px}
+.ruta{height:auto;container-type:inline-size;padding:10px}.ruta>svg.camino,.nodo .aqui{display:none}.nodo,.nodo.alto,.nodo.bajo{position:static;width:100%;flex-direction:row;text-align:left;gap:12px;padding:3px}.nodo .cofre{width:70px}.nodo .rot{flex:1;margin:0}.plan li{gap:10px}
+.intro{grid-template-columns:minmax(0,1fr);padding:20px;text-align:left}.ip .mascota{width:170px;margin:0 auto}.intro h2{font-size:24px}.chips{margin:0}.lla h2{margin-right:auto}
+.rol{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.cli{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:2px 12px;text-align:left;padding:10px 14px}.cli>.redondo{position:static;order:5;margin-left:auto}.cli .mascota{height:74px;width:74px;margin:0}.cli h2{font-size:20px}.enl2{margin:0;font-size:15px}.sit{order:6;width:100%;padding:7px 12px;font-size:14.500px}.conv{padding:12px 14px}.rolfin{display:block;padding:18px;height:100%}.finp .mascota{height:190px;width:auto;margin:0 auto}.fint h2{font-size:26px}.logros{grid-template-columns:1fr}
+.cab .fecha{order:0}.cab .der{display:flex}.cab .flot{top:54px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -361,8 +394,38 @@ const zeta = (x,y,s,n) => `<path class="m-zeta m-z${n}" d="M${x} ${y}h${s}l${-s}
 
 function corazon(x,y,s,c){return `<path transform="translate(${x} ${y}) scale(${s})" d="M0 9C-14-1-10-11-4-11-1-11 0-8 0-7 0-8 1-11 4-11 10-11 14-1 0 9Z" fill="${c}"/>`}
 
+/* ---------- Vestuario: cada artículo se dibuja en su lugar y se mueve con la pose ---------- */
+const ORO2='#D9A441', CREMA='#F3E7CB';
+const ROPA = {
+  cabeza:{
+    gorra:`<path d="M98 52C98 4 222 4 222 52Z" fill="#4564FF"/><path d="M160 14V50M128 20Q120 34 119 51M192 20Q200 34 201 51" stroke="#2E4BD0" stroke-width="3" fill="none"/><circle cx="160" cy="13" r="6" fill="#2E4BD0"/><path d="M86 55Q160 28 234 55 238 68 226 66 160 46 94 66 82 68 86 55Z" fill="#04148B"/>`,
+    vueltiao:`<ellipse cx="160" cy="46" rx="104" ry="17" fill="${CREMA}"/><path d="M62 46Q160 72 258 46" fill="none" stroke="#3A3A4A" stroke-width="4"/><path d="M72 53Q160 80 248 53" fill="none" stroke="#3A3A4A" stroke-width="2.500" stroke-dasharray="9 6"/><path d="M110 44C112 -4 136 -4 160 4 184 -4 208 -4 210 44Q160 58 110 44Z" fill="${CREMA}"/><path d="M110 40Q160 54 210 40M113 28Q160 41 207 28" fill="none" stroke="#3A3A4A" stroke-width="5"/><path d="M116 17Q160 29 204 17" fill="none" stroke="#3A3A4A" stroke-width="3" stroke-dasharray="8 6"/>`,
+    navidad:`<path d="M104 46C112 -2 168 -22 214 -2 240 8 246 26 244 40 232 26 220 24 214 26 218 34 218 42 216 46Z" fill="#B4475A"/><circle cx="245" cy="46" r="13" fill="#fff"/><rect x="92" y="36" width="136" height="24" rx="12" fill="#fff"/><path d="M104 54Q160 62 216 54" stroke="#DCE5FF" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+    corona:`<path d="M112 50L102 2 133 25 160 -10 187 25 218 2 208 50Q160 38 112 50Z" fill="#F2C76B" stroke="#F2C76B" stroke-width="7" stroke-linejoin="round"/><path d="M112 50Q160 38 208 50L206 38Q160 27 114 38Z" fill="${ORO2}"/><circle cx="160" cy="22" r="6" fill="#4564FF"/><circle cx="129" cy="30" r="4.500" fill="#5FCBAA"/><circle cx="191" cy="30" r="4.500" fill="#5FCBAA"/>`,
+  },
+  cara:{
+    gafas:`<g fill="none" stroke="#F2C76B" stroke-width="6.500"><circle cx="119" cy="123" r="28"/><circle cx="201" cy="123" r="28"/><path d="M147 120Q160 111 173 120" stroke-linecap="round"/><path d="M91 118L74 112M229 118L246 112" stroke-linecap="round"/></g>`,
+    gafas_cielo:`<g fill="#AAC0FF" fill-opacity=".16" stroke="#AAC0FF" stroke-width="7" stroke-linejoin="round"><rect x="90" y="97" width="58" height="50" rx="13"/><rect x="172" y="97" width="58" height="50" rx="13"/><path d="M148 116H172M90 112L74 110M230 112L246 110" stroke-linecap="round"/></g>`,
+  },
+  cuello:{
+    corbatin:`<path d="M160 216L128 199Q121 216 128 233ZM160 216L192 199Q199 216 192 233Z" fill="#B4475A" stroke="#B4475A" stroke-width="6" stroke-linejoin="round"/><rect x="151" y="206" width="18" height="20" rx="6" fill="#8F3446"/>`,
+    bufanda:`<path d="M188 212Q206 232 200 266" stroke="#4BAE92" stroke-width="25" fill="none" stroke-linecap="butt"/><path d="M188 256L213 259M190 244L214 247" stroke="#E5F9F3" stroke-width="5"/><path d="M98 200Q160 236 222 200" stroke="#5FCBAA" stroke-width="25" fill="none" stroke-linecap="round"/><path d="M124 204L118 224M160 211V233M196 204L202 224" stroke="#E5F9F3" stroke-width="5"/>`,
+    medalla:`<path d="M124 200L160 246 196 200" fill="none" stroke="#4564FF" stroke-width="11" stroke-linejoin="round"/><circle cx="160" cy="256" r="22" fill="#F2C76B"/><circle cx="160" cy="256" r="16" fill="none" stroke="${ORO2}" stroke-width="3"/><path d="M160 245l3.300 6.900 7.600 1-5.500 5.300 1.300 7.500-6.700-3.600-6.700 3.600 1.300-7.500-5.500-5.300 7.600-1Z" fill="#fff"/>`,
+  },
+  cuerpo:{
+    camiseta:{ manga:'#4564FF', dibujo:`<path d="M70 170H126Q160 226 194 170H250V292Q160 314 70 292Z" fill="#4564FF"/><path d="M124 188Q160 232 196 188" fill="none" stroke="#2E4BD0" stroke-width="7"/><path d="M160 238l20 11.500v23L160 284l-20-11.500v-23Z" fill="#fff"/><path d="M141 250l19 11 19-11M160 261v22" stroke="#4564FF" stroke-width="3.500" fill="none"/>` },
+    saco:{ manga:'#59178A', dibujo:`<path d="M70 170H250V320H70Z" fill="#59178A"/><path d="M122 186L160 270 198 186Z" fill="#fff"/><path d="M150 212L160 206 170 212 166 224 173 258 160 270 147 258 154 224Z" fill="#AAC0FF"/><path d="M122 184L160 272 146 300 108 214ZM198 184L160 272 174 300 212 214Z" fill="#461370"/><circle cx="160" cy="288" r="4" fill="#F2C76B"/>` },
+  },
+  espalda:{
+    capa:`<path d="M112 200Q44 250 40 316 74 300 98 314 130 300 160 314 190 300 222 314 246 300 280 316 276 250 208 200Z" fill="#B4475A"/><path d="M112 200Q74 250 72 304M208 200Q246 250 248 304" stroke="#8F3446" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+  },
+};
+/* Las mangas repiten el brazo en el color de la prenda, solo en el tramo del hombro */
+const mangas = (brazos, color) => brazos.replace(/stroke="#[0-9A-Fa-f]+" stroke-width="(\d+)" stroke-linecap="round"/g, (_,w)=>`stroke="${color}" stroke-width="${Math.min(+w+3,40)}" pathLength="100" stroke-dasharray="40 300" stroke-linecap="butt"`);
+
 /* ---------- Pando ---------- */
-function pando(g) {
+function pando(g, v={}) {
+  const esCliente=!!v.cliente, prenda=ROPA.cuerpo[v.cuerpo], pon=l=>ROPA[l][v[l]]||'';
   const u=++_uid, N=T.noche;
   const izqAbajo = brazo('M103 226Q74 246 82 276',N,36);
   const A = {
@@ -379,36 +442,39 @@ function pando(g) {
   const alegre = g==='feliz'||g==='celebra', baja = g==='triste', giro = {acompana:-5,piensa:4,triste:-4,dormido:8}[g]||0, mov = `${baja?'translate(0 9) ':''}${giro?`rotate(${giro} 160 190)`:''}`;
   return `<ellipse class="m-sombra" cx="160" cy="317" rx="92" ry="9" fill="${T.marca}" opacity=".13"/>
   <g class="m-cuerpo">
-    <ellipse cx="226" cy="284" rx="17" ry="15" fill="#fff"/>
-    ${A.atras}
+    ${pon('espalda')}<ellipse cx="226" cy="284" rx="17" ry="15" fill="#fff"/>
+    ${A.atras}${prenda?mangas(A.atras,prenda.manga):''}
     <clipPath id="c${u}"><path d="M160 178C212 178 234 224 234 258 234 296 202 312 160 312S86 296 86 258C86 224 108 178 160 178Z"/></clipPath>
     <g clip-path="url(#c${u})"><rect x="70" y="170" width="180" height="150" fill="#fff"/>
       <path d="M70 170H250V236Q206 214 160 232 114 214 70 236Z" fill="${N}"/>
-      <path d="M234 220Q232 300 150 314H250V220Z" fill="${T.hielo}"/></g>
+      <path d="M234 220Q232 300 150 314H250V220Z" fill="${T.hielo}"/>${prenda?prenda.dibujo:''}</g>
     ${[112,208].map(x=>`<g><ellipse cx="${x}" cy="300" rx="31" ry="20" fill="${N}"/><ellipse cx="${x}" cy="303" rx="13" ry="9" fill="#5366C4"/>${[-15,0,15].map(d=>`<circle cx="${x+d}" cy="${d?291:287}" r="4" fill="#5366C4"/>`).join('')}</g>`).join('')}
   </g>
   <g class="m-cabeza" ${mov?`transform="${mov.trim()}"`:''}>
     ${[80,240].map(x=>`<g ${baja?`transform="rotate(${x<160?-24:24} 160 150)"`:''}><circle cx="${x}" cy="58" r="31" fill="${N}"/><circle cx="${x+(x<160?3:-3)}" cy="62" r="16" fill="#5366C4"/></g>`).join('')}
     <clipPath id="h${u}"><path id="hp${u}" d="M160 36C226 36 264 76 264 126 264 180 218 206 160 206S56 180 56 126C56 76 94 36 160 36Z"/></clipPath>
     <g clip-path="url(#h${u})"><rect x="40" y="30" width="240" height="190" fill="#fff"/><path d="M56 150Q84 196 160 196T264 150V220H56Z" fill="${T.hielo}"/></g>
-    <path d="M59 118C56 2 264 2 261 118" fill="none" stroke="${T.azul}" stroke-width="12" stroke-linecap="round"/>
+    ${esCliente?'':`<path d="M59 118C56 2 264 2 261 118" fill="none" stroke="${T.azul}" stroke-width="12" stroke-linecap="round"/>`}
     <ellipse cx="114" cy="126" rx="29" ry="36" fill="${N}" transform="rotate(24 114 126)"/><ellipse cx="206" cy="126" rx="29" ry="36" fill="${N}" transform="rotate(-24 206 126)"/>
     <g opacity="${baja?.45:1}"><ellipse cx="88" cy="168" rx="${alegre?16:13}" ry="${alegre?10:8}" fill="${T.rosa}"/><ellipse cx="232" cy="168" rx="${alegre?16:13}" ry="${alegre?10:8}" fill="${T.rosa}"/></g>
     ${cejas(g,N)}${ojos(g,[120,200],122,g==='triste'?21:19,'#fff',N)}
     <path d="M148 147Q160 141 172 147 172 158 160 161 148 158 148 147Z" fill="${T.tinta}"/>
     ${boca(g,160,168,.95)}${baja?gota(214,160,1.15,'m-lagrima'):''}
-    <path d="M58 146C60 186 92 198 118 190" fill="none" stroke="${T.marca}" stroke-width="5" stroke-linecap="round"/><rect x="112" y="181" width="22" height="14" rx="7" fill="${T.menta}" transform="rotate(-12 123 188)"/>
-    ${[44,248].map(x=>`<rect x="${x}" y="98" width="28" height="54" rx="14" fill="${T.azul}"/><rect x="${x+(x<160?5:15)}" y="110" width="8" height="30" rx="4" fill="${T.cielo}"/>`).join('')}
+    ${esCliente?`<g transform="rotate(14 262 150)"><rect x="246" y="104" width="30" height="74" rx="8" fill="${T.tinta}"/><rect x="250" y="111" width="22" height="56" rx="4" fill="${T.azul}"/></g>`:`<path d="M58 146C60 186 92 198 118 190" fill="none" stroke="${T.marca}" stroke-width="5" stroke-linecap="round"/><rect x="112" y="181" width="22" height="14" rx="7" fill="${T.menta}" transform="rotate(-12 123 188)"/>
+    ${[44,248].map(x=>`<rect x="${x}" y="98" width="28" height="54" rx="14" fill="${T.azul}"/><rect x="${x+(x<160?5:15)}" y="110" width="8" height="30" rx="4" fill="${T.cielo}"/>`).join('')}`}
+    ${pon('cara')}${pon('cabeza')}
   </g>
-  ${A.frente}${g==='acompana'?corazon(142,246,1.3,'#E58F98'):''}${g==='piensa'?pensar(276,44):''}${g==='preocupado'?gota(268,62,1.5,'m-sudor'):''}${g==='celebra'?destello(22,92,15)+destello(300,84,18)+destello(292,22,10)+destello(40,30,11):''}${g==='dormido'?zeta(276,34,15,1)+zeta(294,2,22,2):''}`;
+  ${pon('cuello')}${A.frente}${prenda?mangas(A.frente,prenda.manga):''}${g==='acompana'?corazon(142,246,1.3,'#E58F98'):''}${g==='piensa'?pensar(276,44):''}${g==='preocupado'?gota(268,62,1.5,'m-sudor'):''}${g==='celebra'?destello(22,92,15)+destello(300,84,18)+destello(292,22,10)+destello(40,30,11):''}${g==='dormido'?zeta(276,34,15,1)+zeta(294,2,22,2):''}`;
 }
 
-function mascota(emocion='saluda', clase='') {
-  return `<svg class="mascota ${clase}" viewBox="0 -12 320 344" role="img" aria-label="Pando, ${NOMBRE_EMOCION[emocion]||'la mascota'}">${pando(emocion)}</svg>`;
+/* Lo que lleva puesto: la aplicación cambia VESTIDO.actual */
+const VESTIDO = { actual:{} };
+function mascota(emocion='saluda', clase='', ropa=VESTIDO.actual) {
+  return `<svg class="mascota ${clase}" viewBox="0 -12 320 344" role="img" aria-label="Pando, ${NOMBRE_EMOCION[emocion]||'la mascota'}">${pando(emocion,ropa)}</svg>`;
 }
 const NOMBRE_EMOCION = { celebra:'eufórico', feliz:'feliz', anima:'motivado', preocupado:'preocupado', triste:'triste', dormido:'dormido', piensa:'pensando' };
 /* Solo la cabeza, para avatares y botones */
-const carita = (emocion='feliz') => `<svg class="carita" viewBox="30 2 260 214" aria-hidden="true">${pando(emocion)}</svg>`;
+const carita = (emocion='feliz', ropa=VESTIDO.actual) => `<svg class="carita" viewBox="30 2 260 214" aria-hidden="true">${pando(emocion,ropa)}</svg>`;
 
 /* ---------- Cofre: el cubo del logo. apertura de 0 (cerrado) a 1 (abierto) ---------- */
 function cofre(ap=0, clase='') {
@@ -429,10 +495,19 @@ function cofre(ap=0, clase='') {
     ${ap>.6?`<g class="cofre-premio"><path d="${[...Array(10)].map((_,i)=>{const r=i%2?13:29,t=-Math.PI/2+i*Math.PI/5;return (i?'L':'M')+(cx+r*Math.cos(t)).toFixed(1)+' '+(cy-s*.8+r*Math.sin(t)).toFixed(1)}).join('')}Z" fill="${T.oro}" stroke="${T.oro}" stroke-width="7" stroke-linejoin="round"/></g>`:''}
   </svg>`;
 }
-if (typeof module!=='undefined') module.exports={mascota,carita,cofre};
+
+/* Solo el artículo, para la tienda */
+const CAJAS = { gorra:'76 -2 168 78', vueltiao:'48 -10 224 92', navidad:'84 -18 182 86', corona:'92 -22 136 82', gafas:'66 84 188 78', gafas_cielo:'66 84 188 76', corbatin:'114 190 92 52', bufanda:'78 182 164 92', medalla:'112 188 96 96', camiseta:'78 172 164 130', saco:'78 172 164 130', capa:'30 190 260 134' };
+function articulo(lugar, id) {
+  const a=ROPA[lugar]?.[id]; if(!a) return '';
+  const u='k'+(++_uid), d=a.dibujo ? `<clipPath id="${u}"><path d="M120 178Q160 190 200 178L236 196 226 228 212 222 214 298H106L108 222 94 228 84 196Z"/></clipPath><g clip-path="url(#${u})">${`<rect x="70" y="170" width="180" height="140" fill="${a.manga}"/>`}${a.dibujo}</g>` : a;
+  return `<svg class="articulo" viewBox="${CAJAS[id]}" aria-hidden="true">${d}</svg>`;
+}
+if (typeof module!=='undefined') module.exports={mascota,carita,cofre,articulo,ROPA};
 
 /* ---------- Íconos ---------- */
 const I = {
+  bolsa:'M6 8h12l1 12H5ZM9 10V7a3 3 0 0 1 6 0v3', tel:'M6 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2Z', envia:'M4 12 20 5l-5 15-3.500-6ZM11.500 14 20 5', oido:'M7 9a5 5 0 0 1 10 0c0 4-4 4-4 8a3 3 0 0 1-5.500 1.500M10 9.500a2 2 0 0 1 4 0c0 1.500-1.500 2-2 3',
   casa:'M4 11 12 4l8 7v9h-5v-6H9v6H4Z', ruta:'M6 20a2 2 0 1 0 0-.01M18 5a2 2 0 1 0 0-.01M8 19h6a3.5 3.5 0 0 0 0-7h-4a3.5 3.5 0 0 1 0-7h6',
   copa:'M8 4h8v6a4 4 0 0 1-8 0ZM8 5H4v2a4 4 0 0 0 4 4M16 5h4v2a4 4 0 0 1-4 4M12 14v4M8 20h8', rayo:'M13 3 5 14h6l-1 7 8-11h-6Z',
   cal:'M5 6h14v14H5ZM5 10h14M9 3v4M15 3v4', camp:'M6 16V11a6 6 0 0 1 12 0v5l2 2H4ZM10 21h4', menu:'M4 7h16M4 12h16M4 17h16', lupa:'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14ZM16 16l4 4',
@@ -447,20 +522,30 @@ const ico = (n, c='') => `<svg class="ico ${c}" viewBox="0 0 24 24" aria-hidden=
 
 /* DATOS DE EJEMPLO. Todo es inventado. Solo se usan en modo demostración (sin ?demo=0).
    Tienen exactamente la forma que debe mandar Pandora: ver DATOS.md y ejemplos/MiCalidad.tsx. */
-function datosEjemplo() {
-  const criterios = [
-    { id:'saludo',    nombre:'Saludo y protocolo',       corto:'el saludo',                  max:15, icono:'mano',    consejo:'Abre siempre igual: tu nombre, la línea y en qué puedes ayudar.' },
-    { id:'tiempo',    nombre:'Tiempo de manejo',         corto:'el tiempo de manejo',        max:20, icono:'reloj',   consejo:'Anuncia cada espera y di cuánto va a durar.' },
-    { id:'respuesta', nombre:'Calidad de la respuesta',  corto:'la calidad de la respuesta', max:30, icono:'check',   consejo:'Da la información completa desde el inicio: qué, cómo y cuándo.' },
-    { id:'cliente',   nombre:'Satisfacción del cliente', corto:'la atención al cliente',     max:20, icono:'carita',  consejo:'Nombra lo que le preocupa al cliente antes de dar la solución.' },
-    { id:'cierre',    nombre:'Cierre y confirmación',    corto:'el cierre',                  max:15, icono:'bandera', consejo:'Confirma la solución con el cliente antes de despedirte.' },
+
+/* Un mes de ejemplo por nivel: puntos típicos de [saludo, tiempo, respuesta, cliente, cierre] */
+const PERFILES = {
+  aprendiz:  { nombre:'Aprendiz',   base:[8,8,16,11,9] },
+  explorador:{ nombre:'Explorador', base:[10,12,20,14,12] },
+  experto:   { nombre:'Experto',    base:[11,14,26,17,14] },
+  maestro:   { nombre:'Maestro',    base:[13,17,28,19,14] },
+  leyenda:   { nombre:'Leyenda',    base:[15,19,29,19,15] },
+};
+
+function datosEjemplo(perfil='experto') {
+  const indicadores = [
+    { id:'saludo',    nombre:'Saludo y protocolo',       corto:'el saludo',                  max:15, icono:'mano',    consejo:'Abre siempre igual: tu nombre, la línea y en qué puedes ayudar.', fallo:'Faltó presentarse con nombre y línea' },
+    { id:'tiempo',    nombre:'Tiempo de manejo',         corto:'el tiempo de manejo',        max:20, icono:'reloj',   consejo:'Anuncia cada espera y di cuánto va a durar.', fallo:'Hubo una espera sin avisar' },
+    { id:'respuesta', nombre:'Calidad de la respuesta',  corto:'la calidad de la respuesta', max:30, icono:'check',   consejo:'Di qué hiciste, qué sigue y cuándo queda listo.', fallo:'La solución quedó incompleta' },
+    { id:'cliente',   nombre:'Satisfacción del cliente', corto:'la atención al cliente',     max:20, icono:'carita',  consejo:'Nombra lo que le preocupa al cliente antes de resolver.', fallo:'No se atendió la preocupación del cliente' },
+    { id:'cierre',    nombre:'Cierre y confirmación',    corto:'el cierre',                  max:15, icono:'bandera', consejo:'Confirma la solución antes de despedirte.', fallo:'Se despidió sin confirmar la solución' },
   ];
   const a = texto => ({ de:'asesor', texto }), c = texto => ({ de:'cliente', texto }), n = texto => ({ de:'nota', texto });
   const momentos = {
     saludo:{ en:0, titulo:'El saludo',
       bien:[a('Buenos días, le habla Sara, de la línea de atención. ¿Con quién tengo el gusto?'), c('Con Marcela. Es que tengo un problema con una planilla.')],
       mal:[a('Buenos días, ¿en qué le ayudo?'), c('Hola… ¿hablo con la línea de planillas?')],
-      logro:'Te presentaste con nombre y línea. Marcela supo con quién hablaba desde el primer segundo.',
+      logro:'Te presentaste con nombre y línea. La clienta supo con quién hablaba desde el primer segundo.',
       frase:'Buenos días, le habla Sara, de la línea de atención. ¿Con quién tengo el gusto?' },
     tiempo:{ en:.16, titulo:'La espera',
       bien:[a('Deme un minuto y reviso su caso. Sigo aquí con usted.'), c('Claro, muchas gracias.')],
@@ -475,7 +560,7 @@ function datosEjemplo() {
     cliente:{ en:.7, titulo:'La preocupación del cliente',
       bien:[c('Me preocupa que esto me atrase el pago.'), a('La entiendo, es justo lo que vamos a evitar. El pago sigue en su fecha.')],
       mal:[c('Me preocupa que esto me atrase el pago.'), a('Eso lo mira el sistema, señora.')],
-      logro:'Reconociste la preocupación antes de responder. La encuesta lo refleja.',
+      logro:'Reconociste la preocupación antes de responder.',
       frase:'Entiendo que le preocupe el pago. Con esta corrección sigue en su fecha.' },
     cierre:{ en:.88, titulo:'El cierre',
       bien:[a('Para confirmar: dato corregido y correo en camino. ¿Le quedó alguna duda?'), c('No, todo claro. Muchas gracias, Sara.')],
@@ -484,97 +569,154 @@ function datosEjemplo() {
       frase:'Para confirmar: dato corregido y correo en camino. ¿Le puedo ayudar con algo más?' },
   };
   const min = s => `${Math.floor(s/60)} min${s%60 ? ` ${s%60} s` : ''}`;
-  function evaluada(hora, lista) {
-    const puntos = {}, detalle = {};
-    const duracion = 180 + (20-lista[1])*15;   // en el ejemplo, cada punto de tiempo son 15 s sobre los 3 min ideales
-    criterios.forEach((k,i) => {
-      const p = lista[i], falta = k.max-p, mal = falta > k.max*.15, m = momentos[k.id];
+  function llamada(fecha, hora, lista, k) {
+    const puntos = {}, detalle = {}, duracion = 180 + (20-lista[1])*15;
+    indicadores.forEach((d,i) => {
+      const p = lista[i], falta = d.max-p, mal = falta > d.max*.15, m = momentos[d.id];
       const motivo = {
         saludo: falta ? 'Faltó presentarte con nombre y línea.' : 'Saludo completo, con nombre y línea.',
         tiempo: falta ? `Duró ${min(duracion)}. El ideal son 3 min.` : 'Dentro del tiempo ideal.',
-        respuesta: falta>=9 ? 'Faltó información clave en la solución.' : falta>=4 ? 'La solución quedó incompleta en un punto.' : 'Solo faltó precisar un detalle.',
+        respuesta: falta>=9 ? 'Faltó información clave en la solución.' : falta>=4 ? 'La solución quedó incompleta en un punto.' : falta ? 'Solo faltó precisar un detalle.' : 'Solución completa.',
         cliente: `El cliente calificó ${(p/4).toFixed(1).replace('.',',')} de 5.`,
         cierre: falta>=3 ? 'Faltó confirmar la solución antes de cerrar.' : falta ? 'Faltó ofrecer ayuda adicional.' : 'Cierre completo y confirmado.',
-      }[k.id];
-      puntos[k.id] = p;
-      detalle[k.id] = { titulo:m.titulo, segundo:Math.round(duracion*m.en), motivo, explicacion: mal ? motivo : m.logro+(falta ? ' '+motivo : ''), chat: mal ? m.mal : m.bien, ...(mal ? { frase:m.frase } : {}) };
+      }[d.id];
+      puntos[d.id] = p;
+      detalle[d.id] = { titulo:m.titulo, segundo:Math.round(duracion*m.en), motivo, explicacion: mal ? motivo : m.logro, chat: mal ? m.mal : m.bien, ...(mal ? { frase:m.frase } : {}) };
     });
-    return { hora, duracion_seg:duracion, puntos, detalle };
+    return { id:`${fecha}-${k}`, fecha, hora, duracion_seg:duracion, puntos, detalle };
   }
-  const dia = (d, hora, lista, mes=12) => ({ fecha:`2026-${mes}-${String(d).padStart(2,'0')}`, evaluada: lista ? evaluada(hora, lista) : null });
+  /* Diciembre de 2026: la semana 1 empieza el lunes 30 de noviembre. El 8 es festivo. Hoy es jueves 17. */
+  const DIAS = ['11-30','12-01','12-02','12-03','12-04','12-07','12-09','12-10','12-11','12-14','12-15','12-16','12-17'];
+  const HORAS = ['08:47','10:42','14:05','16:20'];
+  /* Variación fija (no al azar) para que las llamadas no sean todas iguales */
+  const VAR = [[0,-2,1,0,1],[1,1,-2,1,-1],[-2,2,1,-1,0],[2,-1,0,1,1],[-1,0,2,-2,0],[0,3,-1,1,-1],[1,-3,1,0,1]];
+  const base = PERFILES[perfil].base, llamadas = [];
+  DIAS.forEach((d,i) => {
+    const semana = i<5 ? 0 : i<9 ? 1 : 2, cuantas = i%3===1 ? 2 : 3, sube = perfil==='leyenda' ? 0 : [-1,0,1][semana];
+    for (let k=0;k<cuantas;k++) {
+      const v = VAR[(i*3+k)%VAR.length], ajuste = perfil==='leyenda' ? v.map(x=>x<0?Math.sign(x):0) : v;
+      llamadas.push(llamada(`2026-${d}`, HORAS[cuantas===2 ? k*2+i%2 : k+i%2], indicadores.map((c,j)=>Math.max(0,Math.min(c.max, base[j]+ajuste[j]+(j===1||j===2?sube:0)))), k+1));
+    }
+  });
   return {
-    asesor:{ nombre:'Sara' }, hoy:'2026-12-15', meta:80, criterios,
-    dias:[ // noviembre: lunes festivos 2 y 16 sin llamadas
-      dia(3,'09:10',[12,7,15,11,10],11), dia(4,'10:35',[13,8,14,11,9],11), dia(5,'15:20',[10,9,16,12,11],11), dia(6,'08:52',[13,8,17,12,10],11),
-      dia(9,'11:05',[12,9,16,11,11],11), dia(10,'14:48',[13,9,17,12,10],11), dia(11,'09:33',[13,10,16,13,11],11), dia(12,'16:02',[12,9,18,12,12],11), dia(13,'10:17',[14,9,17,13,10],11),
-      dia(17,'08:40',[13,10,17,12,11],11), dia(18,'13:25',[14,8,18,13,11],11), dia(19,'15:51',[13,11,17,13,12],11), dia(20,'09:08',[14,10,18,12,12],11),
-      dia(23,'10:44',[15,9,17,13,11],11), dia(24,'14:12',[13,10,19,13,11],11), dia(25,'11:38',[14,9,18,14,12],11), dia(26,'16:30',[14,11,18,13,11],11), dia(27,'09:57',[15,10,18,13,12],11), dia(30,'10:21',[14,10,19,13,11],11),
-      dia(1,'14:06',[14,11,18,13,12]), dia(2,'09:18',[13,10,18,12,11]), dia(3,'15:05',[10,8,16,12,12]), dia(4,'11:26',[15,9,17,13,12]), dia(5), dia(6), dia(7,'08:47',[12,9,17,13,10]), dia(8),
-      dia(9,'14:31',[15,10,19,14,12]), dia(10,'10:09',[13,14,20,15,12]), dia(11,'16:12',[15,17,28,17,14]), dia(12), dia(13), dia(14,'09:54',[15,9,18,14,12]), dia(15,'10:42',[15,8,21,13,15]) ],
-    progreso:{ puntos:860, racha:4, practico_hoy:false, dias_practica:['2026-12-09','2026-12-10','2026-12-11','2026-12-14'], momentos_vistos:[] },
-    niveles:[
-      { nombre:'Aprendiz',   desde:0,    abre:'Práctica del día y retos diarios.', detalle:'Aquí aprendes cómo se arma tu nota y dónde puedes sumar.' },
-      { nombre:'Explorador', desde:1000, abre:'Retos semanales, que dan más puntos.', detalle:'Ya conoces los criterios. Ahora los trabajas durante toda la semana.' },
-      { nombre:'Experto',    desde:2500, abre:'Prácticas con llamadas difíciles.', detalle:'Clientes molestos, casos con varios pasos y silencios largos.' },
-      { nombre:'Maestro',    desde:5000, abre:'Aportar frases a la biblioteca del equipo.', detalle:'Tus mejores respuestas les sirven de ejemplo a otros asesores.' },
-      { nombre:'Leyenda',    desde:9000, abre:'Acompañar a asesores que empiezan.', detalle:'El último nivel: enseñas lo que ya dominas.' },
-    ],
-    retos:[
-      { id:'saludo',    tipo:'dia',    icono:'mano',    titulo:'Saludo de lujo',     texto:'Logra 15 de 15 en el saludo en tres llamadas seguidas.', premio:40,  avance:3,  total:3,  estado:'listo' },
-      { id:'revisa',    tipo:'dia',    icono:'audio',   titulo:'Escucha tu llamada', texto:'Revisa tres momentos de tu llamada de hoy.',             premio:40,  avance:0,  total:3,  estado:'curso', mide:'momentos' },
-      { id:'practica',  tipo:'dia',    icono:'rayo',    titulo:'Practica hoy',       texto:'Completa los ejercicios de la práctica del día.',        premio:60,  avance:0,  total:1,  estado:'curso', mide:'practica' },
-      { id:'meta',      tipo:'dia',    icono:'bandera', titulo:'Llega a 80',         texto:'Alcanza 80 % de calidad en tu próxima llamada.',         premio:120, avance:72, total:80, estado:'nuevo', mide:'nota', unidad:'%', principal:true },
-      { id:'cierre',    tipo:'semana', icono:'check',   titulo:'Cierres completos',  texto:'Termina cinco llamadas confirmando la solución con el cliente.', premio:200, avance:1, total:5, estado:'nuevo', nivel_minimo:2 },
-      { id:'constante', tipo:'semana', icono:'fuego',   titulo:'Semana constante',   texto:'Practica los cinco días hábiles de esta semana.',        premio:250, avance:1,  total:5,  estado:'nuevo', nivel_minimo:2, mide:'practica' },
-    ],
-    practica:{ puntos_acierto:30, puntos_intento:20, puntos_completar:50, ejercicios:[
-      { tipo:'elige', tema:'Tiempo de manejo', pregunta:'Necesitas dos minutos para revisar el caso. ¿Qué le dices al cliente?',
-        opciones:['«Espéreme un momentico.»','«Voy a revisar su caso, me toma dos minutos. Sigo en línea con usted.»','«El sistema está lento hoy, qué pena.»'], correcta:1,
-        porque:'Decir qué haces y cuánto tarda evita el «¿aló, sigue ahí?» y te ahorra explicar dos veces.' },
-      { tipo:'ordena', tema:'Estructura de la llamada', pregunta:'Ordena los pasos de una llamada que suma en todo.',
-        pasos:['Saludar con nombre y línea','Escuchar y confirmar el motivo','Dar la solución completa','Verificar que quedó claro','Despedirse'], mezcla:[2,0,4,1,3],
-        porque:'Confirmar el motivo antes de resolver evita devolverse. Verificar antes de despedirse asegura el cierre.' },
-      { tipo:'error', tema:'Satisfacción del cliente', pregunta:'Toca la frase del asesor que hizo perder puntos.',
-        chat:[c('Llevo dos días con esto y me preocupa el pago.'), a('Gracias por contarme. Voy a revisarlo.'), a('Eso ya no depende de mí, depende del sistema.'), a('Ya quedó corregido. Le llega un correo hoy.')], correcta:2,
-        porque:'«No depende de mí» deja solo al cliente. Prueba con: «Entiendo la preocupación, esto es lo que sí puedo hacer ya».' },
-      { tipo:'elige', tema:'Calidad de la respuesta', pregunta:'¿Cuál de estas soluciones está completa?',
-        opciones:['«Ya le corregimos el dato.»','«Ya quedó, cualquier cosa vuelve y llama.»','«Corregimos el dato, hoy le llega un correo y mañana queda al día.»'], correcta:2,
-        porque:'Una solución completa responde tres preguntas: qué se hizo, qué sigue y cuándo queda.' },
-      { tipo:'completa', tema:'Cierre y confirmación', pregunta:'Completa la frase de cierre.',
-        trozos:['Para ',': su dato quedó corregido. ¿Le puedo ayudar con ','?'], fichas:['algo más','colgar','confirmar','otro día'], correctas:[2,0],
-        porque:'Resumir y ofrecer ayuda adicional son los dos puntos que se evalúan en el cierre.' },
-    ] },
-    /* Solo para los botones de emociones de la propuesta: una llamada de hoy con cada resultado */
-    _emociones:{ triste:evaluada('16:20',[8,6,15,9,8]), preocupado:evaluada('16:20',[13,8,19,12,11]), anima:evaluada('10:42',[15,8,21,13,15]), feliz:evaluada('16:20',[15,16,25,15,13]), celebra:evaluada('16:20',[15,19,29,18,15]) },
+    asesor:{ nombre:'Sara' }, hoy:'2026-12-17', bono:95, indicadores,
+    niveles:[ { nombre:'Aprendiz', desde:0 }, { nombre:'Explorador', desde:60 }, { nombre:'Experto', desde:75 }, { nombre:'Maestro', desde:85 }, { nombre:'Leyenda', desde:95 } ],
+    llamadas,
+    meses_anteriores:[ { mes:'2026-11', nota:76.4 }, { mes:'2026-10', nota:73.1 }, { mes:'2026-09', nota:68.9 }, { mes:'2026-08', nota:71.5 } ],
+    progreso:{ monedas:640, racha:4, practico_hoy:false, revisiones:[], revisiones_hoy:0, retos_cobrados:[], comprados:['corbatin'], puesto:{} },
+    practica:{ escenarios:ESCENARIOS },
   };
 }
 
-/* Configuración, validación de los datos y estado. Aquí no se dibuja nada. */
-const VERSION = '1.1.0';
-const MAX_DIAS = 62;             // dos meses: alcanza para comparar este mes con el anterior
+/* ---------- Práctica: guiones del juego de rol ----------
+   Pando hace de cliente. En cada turno, «espera» son las cosas que debe decir el asesor.
+   «pistas» son expresiones regulares, sin tildes y en minúscula: basta con que una aparezca. */
+const ESCENARIOS = [
+  { id:'saludo', indicador:'saludo', cliente:'Marcela', situacion:'Marcela llama por primera vez y no sabe si marcó bien.', turnos:[
+    { cliente:'¿Aló? ¿Buenas?', espera:[
+        { id:'saluda', texto:'Saludar', pistas:['buen[oa]s?\\b','\\bhola\\b'] },
+        { id:'nombre', texto:'Decir tu nombre', pistas:['le habla','te habla','habla con \\w+','mi nombre es','me llamo','\\bsoy \\w+'] },
+        { id:'linea', texto:'Decir la línea', pistas:['linea','enlace','atencion','servicio al cliente','pandora'] } ],
+      insiste:'Perdón, ¿con quién hablo? ¿Esta es la línea de planillas?', ejemplo:'Buenos días, le habla Sara, de la línea de atención de Enlace.' },
+    { cliente:'Ah, qué bueno. Soy Marcela Ríos y tengo un problema con mi planilla.', espera:[
+        { id:'trato', texto:'Llamarla por su nombre', pistas:['marcela','senora rios','dona marcela'] },
+        { id:'ofrece', texto:'Ofrecer ayuda', pistas:['ayud','colabor','con (mucho )?gusto','revis','cuent[ea]','estoy para'] } ],
+      insiste:'¿Entonces sí me puede ayudar con eso?', ejemplo:'Con mucho gusto, Marcela. Cuénteme qué pasó con su planilla y lo revisamos.' } ] },
+  { id:'tiempo', indicador:'tiempo', cliente:'Andrés', ropa:{ cabeza:'gorra' }, situacion:'Andrés tiene prisa. Necesitas unos minutos para revisar su caso.', turnos:[
+    { cliente:'Necesito saber por qué mi planilla sale con error. Estoy de afán.', espera:[
+        { id:'avisa', texto:'Avisar qué vas a hacer', pistas:['revis','verific','valid','consult','mir(o|ar|e)\\b','busc'] },
+        { id:'cuanto', texto:'Decir cuánto tarda', pistas:['minut','segund','\\bun momento de'] } ],
+      insiste:'¿Y eso se demora mucho?', ejemplo:'Voy a revisar su planilla, me toma dos minutos. Sigo en línea con usted.' },
+    { cliente:'Bueno, aquí espero… ¿Aló? ¿Sigue ahí?', espera:[
+        { id:'presente', texto:'Confirmar que sigues ahí', pistas:['sigo','aqui estoy','aqui sigo','\\bsi\\b.*(senor|andres)','claro que si'] },
+        { id:'avance', texto:'Contar en qué vas', pistas:['ya (casi|encontre|estoy|tengo|vi)','encontre','estoy (revis|termin|valid|verific)','falta','me queda'] } ],
+      insiste:'Es que no escuchaba nada. ¿Encontró algo?', ejemplo:'Sí, Andrés, aquí sigo. Ya encontré el error y en un minuto le cuento cómo lo corregimos.' } ] },
+  { id:'respuesta', indicador:'respuesta', cliente:'Gloria', ropa:{ cara:'gafas' }, situacion:'Ya corregiste el dato de Gloria. Falta explicárselo completo.', turnos:[
+    { cliente:'¿Y entonces qué pasó con mi planilla? ¿Ya quedó?', espera:[
+        { id:'que', texto:'Qué hiciste', pistas:['corregi','correg','actualic','arregl','ajust','cambi','solucion'] },
+        { id:'sigue', texto:'Qué sigue', pistas:['correo','mensaje','confirmacion','recib','le llega','no tiene que'] },
+        { id:'cuando', texto:'Cuándo queda', pistas:['hoy','manana','hora','\\bdias?\\b','minut','inmediat','de una vez'] } ],
+      insiste:'Pero no me queda claro. ¿Tengo que hacer algo más? ¿Cuándo queda lista?', ejemplo:'Ya corregimos el dato, doña Gloria. Hoy le llega un correo con la confirmación y mañana queda al día.' },
+    { cliente:'¿Y si mañana no me aparece al día?', espera:[
+        { id:'plan', texto:'Dar una salida concreta', pistas:['llam','escrib','comuni','marc(a|ar|que)\\b','contact'] },
+        { id:'dato', texto:'Dar un número de caso o un dato', pistas:['caso','radicado','ticket','numero','referencia','a mi nombre'] } ],
+      insiste:'¿Y me toca volver a explicar todo desde el principio?', ejemplo:'Si no le aparece, nos llama con el número de caso 4587 y lo retomamos sin que tenga que explicar todo otra vez.' } ] },
+  { id:'cliente', indicador:'cliente', cliente:'Don Hernán', ropa:{ cabeza:'vueltiao' }, situacion:'Don Hernán está molesto y preocupado por su pago.', turnos:[
+    { cliente:'¡Es la tercera vez que llamo! Me preocupa que se me atrase el pago.', espera:[
+        { id:'empatia', texto:'Reconocer cómo se siente', pistas:['entiendo','comprendo','lament','disculp','tiene razon','lo siento','que pena'] },
+        { id:'tema', texto:'Nombrar lo que le preocupa', pistas:['pago','atras','tercera','tres veces','varias veces'] } ],
+      insiste:'Sí, pero a nadie le importa lo del pago…', ejemplo:'Lo entiendo, don Hernán, y lamento que haya tenido que llamar tres veces. Vamos a cuidar que su pago no se atrase.' },
+    { cliente:'Es que siempre me dicen que es culpa del sistema.', espera:[
+        { id:'asume', texto:'Hacerte cargo', pistas:['yo (me|lo|voy)','me encargo','voy a','vamos a','mi cuenta','personalmente','le ayudo'] },
+        { id:'accion', texto:'Decir qué vas a hacer ya', pistas:['revis','corrig','correg','solucion','dej(o|ar)','ahora','ya mismo','hoy','en este momento'] } ],
+      insiste:'¿Y usted qué va a hacer diferente?', ejemplo:'Esta vez me encargo yo: voy a corregirlo ahora mismo y no cuelgo hasta que quede listo.' } ] },
+  { id:'cierre', indicador:'cierre', cliente:'Paula', ropa:{ cuello:'bufanda' }, situacion:'Todo quedó resuelto. Falta cerrar bien la llamada.', turnos:[
+    { cliente:'Ah, listo. Entonces creo que eso era todo.', espera:[
+        { id:'resume', texto:'Resumir lo acordado', pistas:['confirm','resum','entonces','quedamos','recuerde','qued(o|a)\\b'] },
+        { id:'duda', texto:'Preguntar si quedó claro o si necesita algo más', pistas:['duda','claro','algo mas','otra cosa','alguna pregunta'] } ],
+      insiste:'Mmm, espere, ¿al final qué fue lo que quedó?', ejemplo:'Para confirmar: su dato quedó corregido y hoy le llega el correo. ¿Le puedo ayudar con algo más?' },
+    { cliente:'No, todo claro. Muchas gracias.', espera:[
+        { id:'agradece', texto:'Agradecer la llamada', pistas:['gracias','con gusto','un placer','fue un gusto'] },
+        { id:'despide', texto:'Despedirte', pistas:['feliz','buen(a|as|os)? (dia|tarde|noche)','hasta luego','que este','que tenga','adios','linda'] } ],
+      insiste:'Bueno… ¿cuelgo entonces?', ejemplo:'Gracias por comunicarse con nosotros, Paula. Que tenga un feliz día.' } ] },
+];
+
+/* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
+const VERSION = '2.0.0';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
   minima: QS.get('interfaz') === 'minima',      // sin el menú de Pandora (para ir dentro de Pandora)
+  llm: QS.get('practica') === 'llm',            // la práctica la responde Pandora (un LLM), no el guion
 };
 const DENTRO = window.parent !== window;
 
+/* ---------- Reglas que se pueden ajustar ---------- */
+const REGLAS = {
+  reto_llamadas: 5,        // llamadas de la semana en las que hay que lograr el indicador
+  reto_logro: .9,          // se logra con el 90 % o más de los puntos del indicador
+  reto_monedas: 80,
+  practica_base: 20, practica_extra: 30,        // máximo 50 al día
+  revision_monedas: 10, revisiones_dia: 5,      // máximo 50 al día
+  falla: .15,              // se considera falla perder más del 15 % del indicador
+};
+
 /* ---------- Utilidades ---------- */
 const suma = a => a.reduce((x,y)=>x+y,0);
-const miles = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const prom = a => suma(a)/a.length;
+const miles = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+/* Un decimal y SIN redondear hacia arriba: 94,96 se muestra 94,9, para que nadie crea que ya tiene 95 */
+const bajo = n => Math.floor(n*10+1e-6)/10;
+const pc = n => String(bajo(n)).replace('.',',');
+/* Lo que falta se redondea hacia arriba, por la misma razón */
+const falta1 = n => String(Math.ceil(n*10-1e-6)/10).replace('.',',');
 const esc = s => s.replace(/[&<>"']/g, c=>({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' })[c]);
 /* Escapa TODOS los textos que llegan: así una transcripción nunca puede meter HTML en la página */
 const escTodo = v => typeof v==='string' ? esc(v) : Array.isArray(v) ? v.map(escTodo) : v && typeof v==='object' ? Object.fromEntries(Object.entries(v).map(([k,x])=>[k,escTodo(x)])) : v;
+const desesc = s => { const t=document.createElement('textarea'); t.innerHTML=s; return t.value; };
 const minutos = s => `${Math.floor(s/60)} min${s%60 ? ` ${s%60} s` : ''}`;
 const reloj = s => `${Math.floor(s/60)}:${String(Math.round(s%60)).padStart(2,'0')}`;
 const hora12 = h => { const [a,b]=h.split(':').map(Number); return `${a%12||12}:${String(b).padStart(2,'0')} ${a<12?'a. m.':'p. m.'}`; };
-const alas = h => `${(+h.split(':')[0]%12||12)===1?'a la':'a las'} ${hora12(h)}`;
 const aFecha = iso => { const [a,m,d]=iso.split('-').map(Number); return new Date(a,m-1,d); };
 const aIso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const masDias = (iso,n) => { const d=aFecha(iso); d.setDate(d.getDate()+n); return aIso(d); };
 const NDIA = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
 const NMES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+const nombreMes = clave => NMES[+clave.slice(5)-1];
+const mayus = s => s[0].toUpperCase()+s.slice(1);
 
-/* ---------- Validación: convierte lo que manda Pandora en lo que usan las pantallas ---------- */
+/* ---------- Calendario: semanas de lunes a domingo ----------
+   Cada semana pertenece al mes donde cae su jueves, es decir, donde tiene la mayoría de sus días.
+   Así un mes siempre tiene 4 o 5 semanas completas y ningún día cuenta en dos meses. */
+const lunesDe = iso => { const d=aFecha(iso); d.setDate(d.getDate()-(d.getDay()+6)%7); return aIso(d); };
+const mesDe = iso => masDias(lunesDe(iso),3).slice(0,7);
+function semanasDe(mes) {
+  const l=[]; let lun=lunesDe(mes+'-01'); if (mesDe(lun)!==mes) lun=masDias(lun,7);
+  while (mesDe(lun)===mes) { l.push(lun); lun=masDias(lun,7); }
+  return l;
+}
+
+/* ---------- Validación ---------- */
 function normalizar(crudo) {
   const falla = m => { throw new Error(m); };
   const num = v => typeof v==='number' && Number.isFinite(v);
@@ -583,94 +725,117 @@ function normalizar(crudo) {
   const r = escTodo(crudo);
   if (!r.asesor?.nombre) falla('falta asesor.nombre');
   if (!esIso(r.hoy)) falla('hoy debe ser una fecha AAAA-MM-DD');
-  if (!Array.isArray(r.criterios) || r.criterios.length<2 || r.criterios.length>7) falla('criterios debe tener entre 2 y 7 elementos');
-  r.criterios.forEach(c=>{ if(!c.id||!c.nombre||!num(c.max)||c.max<=0) falla('cada criterio necesita id, nombre y max'); });
-  const total = suma(r.criterios.map(c=>c.max));
-  if (Math.abs(total-100)>.001) falla(`los máximos de los criterios deben sumar 100 y suman ${total}`);
-  if (!Array.isArray(r.dias)) falla('falta la lista dias');
-  const crits = r.criterios.map(c=>({ corto:c.nombre.toLowerCase(), ...c, icono:I[c.icono]?c.icono:'check' }));
-  const mapa = new Map(r.dias.map(d=>{ if(!esIso(d.fecha)) falla('cada día necesita fecha AAAA-MM-DD'); return [d.fecha,d]; }));
-  if (!mapa.has(r.hoy)) mapa.set(r.hoy,{ fecha:r.hoy, evaluada:null });
-  const dias = [...mapa.values()].filter(d=>d.fecha<=r.hoy).sort((a,b)=>a.fecha<b.fecha?-1:1).slice(-MAX_DIAS).map(d=>{
-    const f=aFecha(d.fecha), ev=d.evaluada||null;
-    if (ev) {
-      if (!/^\d{1,2}:\d{2}$/.test(ev.hora||'')) falla(`${d.fecha}: hora debe ser HH:MM en 24 horas`);
-      crits.forEach(c=>{ const p=ev.puntos?.[c.id]; if(!num(p)||p<0||p>c.max) falla(`${d.fecha}: puntos.${c.id} debe estar entre 0 y ${c.max}`); });
-    }
-    return { fecha:d.fecha, n:f.getDate(), dia:NDIA[f.getDay()], mes:NMES[f.getMonth()], anio:f.getFullYear(), sem:(f.getDay()+6)%7, lunes:aIso(new Date(f.getFullYear(),f.getMonth(),f.getDate()-(f.getDay()+6)%7)), ev, pts: ev ? crits.map(c=>ev.puntos[c.id]) : null };
-  });
-  if (!Array.isArray(r.niveles) || r.niveles.length!==5) falla('niveles debe tener exactamente 5 elementos');
-  const pr = { puntos:0, racha:0, practico_hoy:false, dias_practica:[], momentos_vistos:[], ...r.progreso };
-  if (!num(pr.puntos)||!num(pr.racha)) falla('progreso.puntos y progreso.racha deben ser números');
-  const retos = (r.retos||[]).map(x=>{ if(!x.id||!num(x.premio)||!num(x.avance)||!num(x.total)||x.total<=0||!['nuevo','curso','listo','cobrado'].includes(x.estado)) falla(`reto «${x.id||'sin id'}»: revisa premio, avance, total y estado`); return { tipo:'dia', nivel_minimo:1, unidad:'', ...x, icono:I[x.icono]?x.icono:'bandera' }; });
-  const practica = { puntos_acierto:30, puntos_intento:20, puntos_completar:50, ejercicios:[], ...r.practica };
-  return { asesor:r.asesor, hoy:r.hoy, meta:num(r.meta)?r.meta:80, criterios:crits, dias, progreso:pr, niveles:r.niveles, retos, practica };
+  if (!Array.isArray(r.indicadores) || r.indicadores.length<3 || r.indicadores.length>7) falla('indicadores debe tener entre 3 y 7 elementos');
+  r.indicadores.forEach(c=>{ if(!c.id||!c.nombre||!num(c.max)||c.max<=0) falla('cada indicador necesita id, nombre y max'); });
+  const total = suma(r.indicadores.map(c=>c.max));
+  if (Math.abs(total-100)>.001) falla(`los máximos de los indicadores deben sumar 100 y suman ${total}`);
+  const ind = r.indicadores.map(c=>({ corto:c.nombre.toLowerCase(), consejo:'', fallo:`Faltó en ${c.nombre.toLowerCase()}`, ...c, icono:I[c.icono]?c.icono:'check' }));
+  if (!Array.isArray(r.niveles) || r.niveles.length!==5 || r.niveles.some((n,i)=>!n.nombre||!num(n.desde)||(i?n.desde<=r.niveles[i-1].desde:n.desde!==0))) falla('niveles debe tener 5 elementos, en orden y desde 0');
+  if (!Array.isArray(r.llamadas)) falla('falta la lista llamadas');
+  const vistos=new Set();
+  const llamadas = r.llamadas.map(l=>{
+    if (!l.id||vistos.has(l.id)) falla(`llamada sin id o con id repetido (${l.id||'?'})`); vistos.add(l.id);
+    if (!esIso(l.fecha)) falla(`llamada ${l.id}: fecha debe ser AAAA-MM-DD`);
+    if (!/^\d{1,2}:\d{2}$/.test(l.hora||'')) falla(`llamada ${l.id}: hora debe ser HH:MM en 24 horas`);
+    const pts=ind.map(c=>{ const p=l.puntos?.[c.id]; if(!num(p)||p<0||p>c.max) falla(`llamada ${l.id}: puntos.${c.id} debe estar entre 0 y ${c.max}`); return p; });
+    return { ...l, detalle:l.detalle||{}, pts, nota:suma(pts) };
+  }).filter(l=>l.fecha<=r.hoy).sort((a,b)=>a.fecha+a.hora.padStart(5,'0')<b.fecha+b.hora.padStart(5,'0')?-1:1);
+  const pr = { monedas:0, racha:0, practico_hoy:false, revisiones:[], revisiones_hoy:0, retos_cobrados:[], comprados:[], puesto:{}, ...r.progreso };
+  if (!num(pr.monedas)||!num(pr.racha)) falla('progreso.monedas y progreso.racha deben ser números');
+  return { asesor:r.asesor, hoy:r.hoy, bono:num(r.bono)?r.bono:95, indicadores:ind, niveles:r.niveles, llamadas, meses:(r.meses_anteriores||[]).filter(m=>m.mes&&num(m.nota)), progreso:pr, escenarios:r.practica?.escenarios||[] };
 }
 
 /* ---------- Estado ---------- */
-const CLAVE = 'pandora-mi-calidad-demo-v3';
-let D = null;                 // datos vigentes (los manda Pandora, o son los de ejemplo)
-let problema = null;          // texto de error para mostrar
-let U = { periodo:'dia', dia:null, nodo:null, avisosVistos:false, emocion:null };   // lo que es solo de la pantalla
+const CLAVE = 'pandora-mi-calidad-demo-v4';
+let D = null, M = null;       // D: datos vigentes. M: el mes calculado a partir de D
+let problema = null;
+let U = { perfil:'experto', semana:null, avisosVistos:false };   // lo que es solo de la pantalla
+const EJEMPLO = CFG.demo ? datosEjemplo : null;
 
-const EJEMPLO = CFG.demo ? datosEjemplo() : null;
-function aplicarEmocion() { const h=D.dias.find(d=>d.fecha===D.hoy); h.ev=escTodo(EJEMPLO._emociones[U.emocion]); h.pts=D.criterios.map(c=>h.ev.puntos[c.id]); }
+function ponerDatosVigentes(d) { D=d; M=calcularMes(); VESTIDO.actual=D.progreso.puesto; if(!M.semanas[U.semana]) U.semana=M.actual; }
 function iniciarDemo(limpio) {
-  D = normalizar(EJEMPLO); U = { periodo:'dia', dia:D.hoy, nodo:null, avisosVistos:false, emocion:null };
-  if (!limpio) try { const g=JSON.parse(localStorage.getItem(CLAVE)||'null'); if(g){ D.progreso=g.progreso; D.retos=g.retos; U={ ...U, ...g.U }; if(EJEMPLO._emociones[U.emocion]) aplicarEmocion(); else U.emocion=null; } } catch {}
-  if (!['dia','semana','mes'].includes(U.periodo)) U.periodo='dia';
-  if (!D.dias.some(d=>d.fecha===U.dia)) U.dia=D.hoy;
-  guardar();
+  let g=null; if(!limpio) try { g=JSON.parse(localStorage.getItem(CLAVE)||'null'); } catch {}
+  if (g && PERFILES[g.U?.perfil]) U={ ...U, ...g.U, semana:null }; else { U={ perfil:'experto', semana:null, avisosVistos:false }; g=null; }
+  const d=normalizar(EJEMPLO(U.perfil)); if(g) d.progreso=g.progreso;
+  ponerDatosVigentes(d); guardar();
 }
+function cambiarPerfil(p) { const pr=D.progreso; U={ perfil:p, semana:null, avisosVistos:false }; const d=normalizar(EJEMPLO(p)); d.progreso={ ...pr, retos_cobrados:[] }; ponerDatosVigentes(d); guardar(); }
 /* En producción no se guarda nada en el navegador: la verdad la tiene Pandora */
-function guardar() { if (CFG.demo) try { localStorage.setItem(CLAVE, JSON.stringify({ progreso:D.progreso, retos:D.retos, U })); } catch {} }
+function guardar() { if (CFG.demo) try { localStorage.setItem(CLAVE, JSON.stringify({ progreso:D.progreso, U })); } catch {} }
 
-const diaDe = (f=U.dia) => D.dias.find(x=>x.fecha===f);
-const nota = d => d?.pts ? Math.round(suma(d.pts)) : null;
-const nivelDe = p => D.niveles.reduce((k,n,i)=>p>=n.desde?i:k,0);
-const nivel = () => nivelDe(D.progreso.puntos);
-const avance = () => { const i=nivel(), s=D.niveles[i+1]; return s ? (D.progreso.puntos-D.niveles[i].desde)/(s.desde-D.niveles[i].desde) : 1; };
-
-/* ---------- Día, semana y mes ---------- */
-const claveDe = (d,tipo=U.periodo) => tipo==='dia' ? d.fecha : tipo==='semana' ? d.lunes : d.fecha.slice(0,7);
-/* Promedio por criterio en enteros que suman exactamente la nota (reparto por el mayor residuo) */
-function promediar(dias) {
-  const prom = D.criterios.map((_,i)=>suma(dias.map(d=>d.pts[i]))/dias.length), pts = prom.map(Math.floor);
-  let faltan = Math.round(suma(prom))-suma(pts);
-  prom.map((v,i)=>[v-pts[i],i]).sort((a,b)=>b[0]-a[0]).forEach(([,i])=>{ if(faltan>0 && pts[i]<D.criterios[i].max){ pts[i]++; faltan--; } });
-  return pts;
-}
-function grupo(tipo, clave) {
-  const dias=D.dias.filter(d=>claveDe(d,tipo)===clave), con=dias.filter(d=>d.pts);
-  return { tipo, clave, con, pts: con.length ? (tipo==='dia' ? con[0].pts : promediar(con)) : null, actual: clave===claveDe(diaDe(D.hoy),tipo) };
-}
-const grupos = tipo => [...new Set(D.dias.map(d=>claveDe(d,tipo)))].map(c=>grupo(tipo,c));
-const vigente = () => grupo(U.periodo, claveDe(diaDe()));
-const anterior = g => grupos(g.tipo).filter(x=>x.clave<g.clave && x.pts).pop() || null;
-function nombreGrupo(g, corto) {
-  if (g.tipo==='mes') { const [a,m]=g.clave.split('-'); const t=NMES[m-1]; return corto ? t : `${t[0].toUpperCase()+t.slice(1)} ${a}`; }
-  if (g.tipo==='semana') { const l=aFecha(g.clave), v=new Date(l.getFullYear(),l.getMonth(),l.getDate()+Math.max(4,...g.con.map(d=>d.sem))), ml=NMES[l.getMonth()], mv=NMES[v.getMonth()]; return `${l.getDate()}${ml===mv?'':` ${ml.slice(0,3)}`} al ${v.getDate()} ${corto?mv.slice(0,3):`de ${mv}`}`; }
-  const d=g.con[0]||diaDe(g.clave); return `${d.dia} ${d.n}`;
-}
-/* Emoción del panda. Con meta 80: 90 o más eufórico, 80 feliz, 70 motivado, 60 preocupado, menos de 60 triste */
-const emocion = n => n===null ? 'dormido' : n>=Math.max(90,D.meta+5) ? 'celebra' : n>=D.meta ? 'feliz' : n>=D.meta-10 ? 'anima' : n>=D.meta-20 ? 'preocupado' : 'triste';
-const perdidas = d => D.criterios.map((c,i)=>({ ...c, i, falta:c.max-d.pts[i] })).filter(c=>c.falta>0).sort((a,b)=>b.falta-a.falta);
-const esMal = (c,p) => c.max-p > c.max*.15;     // perdió más del 15 % del criterio
-const abierto = r => nivel()+1 >= r.nivel_minimo;
-const porCobrar = () => D.retos.filter(r=>r.estado==='listo' && abierto(r));
-const retoPrincipal = () => D.retos.find(r=>r.principal && r.estado!=='cobrado') || D.retos.find(r=>r.tipo==='dia' && r.estado!=='cobrado') || null;
-function habiles(n) { const l=[], f=aFecha(D.hoy); while(l.length<n){ if(f.getDay()%6) l.unshift(aIso(f)); f.setDate(f.getDate()-1); } return l; }
-function viernes() { const f=aFecha(D.hoy); f.setDate(f.getDate()+((5-f.getDay()+7)%7)); return f; }
-
-/* Sube el avance de los retos que se mueven desde esta página. Devuelve los que se acaban de completar. */
-function moverRetos(mide, valor) {
-  const hechos=[];
-  D.retos.filter(r=>r.mide===mide && r.estado!=='cobrado' && r.estado!=='listo').forEach(r=>{
-    r.avance = Math.min(r.total, valor===undefined ? r.avance+1 : valor);
-    if (r.estado==='curso' && r.avance>=r.total) { r.estado='listo'; hechos.push(r); }
+/* ---------- Notas: llamada → día → semana → mes ---------- */
+const promPts = lista => D.indicadores.map((_,i)=>prom(lista.map(x=>x.pts[i])));
+function calcularMes() {
+  const mes=mesDe(D.hoy), lunes=semanasDe(mes), act=lunesDe(D.hoy);
+  const semanas=lunes.map((lun,i)=>{
+    const fin=masDias(lun,6), dias=[...Array(7)].map((_,k)=>{
+      const fecha=masDias(lun,k), ll=D.llamadas.filter(l=>l.fecha===fecha), f=aFecha(fecha);
+      const pts=ll.length?promPts(ll):null;
+      return { fecha, dia:NDIA[f.getDay()], n:f.getDate(), llamadas:ll, pts, nota:pts?suma(pts):null, hoy:fecha===D.hoy, futuro:fecha>D.hoy, habil:k<5 };
+    });
+    const con=dias.filter(d=>d.pts), pts=con.length?promPts(con):null;
+    return { i, numero:i+1, lunes:lun, fin, dias, con, pts, nota:pts?suma(pts):null, estado: lun===act?'curso':lun<act?'cerrada':'futura' };
   });
-  return hechos;
+  const con=semanas.filter(s=>s.pts), pts=con.length?promPts(con):null, nota=pts?suma(pts):null;
+  return { mes, nombre:nombreMes(mes), semanas, con, pts, nota, actual:semanas.findIndex(s=>s.estado==='curso'), llamadas:semanas.flatMap(s=>s.dias.flatMap(d=>d.llamadas)) };
 }
+const nivelDe = n => D.niveles.reduce((k,x,i)=>n+1e-6>=x.desde?i:k,0);
+const nivel = () => M.nota===null ? 0 : nivelDe(M.nota);
+const hastaNivel = i => i<4 ? D.niveles[i+1].desde : 100;
+const rango = i => i<4 ? `${D.niveles[i].desde} a ${pc(D.niveles[i+1].desde-.1)} %` : `${D.niveles[i].desde} % o más`;
+/* La emoción del panda es la del nivel de la nota */
+const EMOCIONES = ['triste','preocupado','anima','feliz','celebra'];
+const emocion = n => n===null ? 'dormido' : EMOCIONES[nivelDe(n)];
+const ganaBono = n => n!==null && n+1e-6>=D.bono;
+
+/* Indicadores del más débil al más fuerte, por los puntos que se pierden en promedio por llamada */
+const debiles = (pts=M.pts) => pts ? D.indicadores.map((c,i)=>({ ...c, i, logra:pts[i], pierde:c.max-pts[i] })).filter(c=>c.pierde>.05).sort((a,b)=>b.pierde-a.pierde) : [];
+const esFalla = (l,i) => D.indicadores[i].max-l.pts[i] > D.indicadores[i].max*REGLAS.falla;
+
+/* ---------- Plan: qué promedio hace falta de mañana a fin de mes para llegar a una nota ----------
+   Las semanas cerradas ya no cambian. La semana en curso se completa con sus días hábiles restantes.
+   (No descuenta festivos.) */
+function plan(meta) {
+  const W=M.semanas.length, s=M.semanas[M.actual], cerr=suma(M.semanas.filter(x=>x.estado==='cerrada'&&x.pts).map(x=>x.nota));
+  const sinNota=M.semanas.filter(x=>x.estado==='cerrada'&&!x.pts).length, WN=W-sinNota, fut=M.semanas.filter(x=>x.estado==='futura').length;
+  const hechos=s.con.length, suman=suma(s.con.map(d=>d.nota)), hab=s.dias.filter(d=>d.habil&&(d.futuro||(d.hoy&&!d.pts))).length;
+  const peso=(hab?hab/(hechos+hab):0)+fut, fijo=cerr+(hechos?suman/(hechos+hab):0);
+  const maximo=(fijo+100*peso)/WN, y=peso?(meta*WN-fijo)/peso:Infinity;
+  return { meta, necesita:y, maximo, posible: maximo+1e-6>=meta, gana: peso?y-M.nota:0, quedan:hab+fut*5 };
+}
+/* Reparte los puntos que faltan entre los indicadores más débiles: «logra el saludo en 3 de cada 5 llamadas» */
+function comoLlegar(p) {
+  /* Usa los menos indicadores posibles sin pedir más de 3 de cada 5 llamadas; si no alcanza, usa tres, y si tampoco, todos */
+  const d=debiles(), parte=k=>p.gana/suma(d.slice(0,k).map(c=>c.pierde));
+  let k=[1,2,3].find(n=>n<=d.length&&parte(n)<=.6+1e-9) || (d.length>=3&&parte(3)<=1 ? 3 : d.length);
+  return d.slice(0,k).map(c=>({ ...c, sube:c.pierde*Math.min(1,parte(k)), de5:Math.min(5,Math.max(1,Math.ceil(parte(k)*5-1e-6))) }));
+}
+
+/* ---------- Retos: los tres indicadores más débiles, con las llamadas donde se falló ----------
+   Se escogen con las semanas cerradas del mes, para que no cambien a mitad de semana. En la primera semana, con lo que haya. */
+function retos() {
+  const s=M.semanas[M.actual], cerr=M.semanas.filter(x=>x.estado==='cerrada'&&x.pts), base=cerr.length?promPts(cerr):M.pts;
+  return debiles(base).slice(0,3).map(c=>{
+    const id=`${s.lunes}:${c.id}`, pide=Math.ceil(c.max*REGLAS.reto_logro), deSemana=s.con.flatMap(d=>d.llamadas);
+    const lleva=Math.min(REGLAS.reto_llamadas, deSemana.filter(l=>l.pts[c.i]>=pide).length);
+    const fallas=M.llamadas.filter(l=>esFalla(l,c.i)).reverse();
+    return { ...c, id, idInd:c.id, pide, lleva, total:REGLAS.reto_llamadas, premio:REGLAS.reto_monedas, fallas, cobrado:D.progreso.retos_cobrados.includes(id), listo:lleva>=REGLAS.reto_llamadas };
+  });
+}
+const porCobrar = () => M.pts ? retos().filter(r=>r.listo&&!r.cobrado) : [];
+const claveRev = (l,i) => `${l.id}:${D.indicadores[i].id}`;
+const revisada = (l,i) => D.progreso.revisiones.includes(claveRev(l,i));
+
+/* ---------- Tienda ---------- */
+const TIENDA = [
+  { id:'corbatin', lugar:'cuello', nombre:'Corbatín', precio:150 }, { id:'gafas', lugar:'cara', nombre:'Gafas doradas', precio:250 },
+  { id:'gorra', lugar:'cabeza', nombre:'Gorra Pandora', precio:300 }, { id:'bufanda', lugar:'cuello', nombre:'Bufanda', precio:350 },
+  { id:'gafas_cielo', lugar:'cara', nombre:'Gafas cielo', precio:400 }, { id:'navidad', lugar:'cabeza', nombre:'Gorro navideño', precio:450 },
+  { id:'camiseta', lugar:'cuerpo', nombre:'Camiseta Pandora', precio:500 }, { id:'vueltiao', lugar:'cabeza', nombre:'Sombrero vueltiao', precio:700 },
+  { id:'saco', lugar:'cuerpo', nombre:'Traje elegante', precio:900 }, { id:'medalla', lugar:'cuello', nombre:'Medalla', precio:1200 },
+  { id:'capa', lugar:'espalda', nombre:'Capa de héroe', precio:1800 }, { id:'corona', lugar:'cabeza', nombre:'Corona', precio:3000 },
+];
+const PREMIO_NIVEL = [0,100,250,500,1000];     // al cerrar el mes, según el nivel final
 
 /* ---------- Comunicación con Pandora ---------- */
 const ORIGEN = location.origin==='null' || location.protocol==='file:' ? '*' : location.origin;
@@ -681,113 +846,221 @@ function emitir(tipo, datos={}) {
 }
 const evento = (nombre, datos={}) => emitir('calidad:evento', { nombre, ...datos });
 
-/* «Mi calidad»: pantallas e interacción. Sin librerías. Los datos y reglas están en estado.js. */
+/* Práctica: juego de rol. Pando es el cliente que llama y el asesor le contesta escribiendo.
+
+   El «motor» decide qué responde el cliente. Hay dos con la misma forma:
+     motorGuion  reglas y guion, funciona sin internet (por defecto)
+     motorLLM    le pide la respuesta a Pandora, que la consulta a un LLM  (?practica=llm)
+
+   Entrada:  { escenario, turno, intento, historial, mensaje, logrados }
+   Salida:   { logrados:[ids], respuesta:'texto del cliente' | null, avanza:bool }                                  */
+
+const sinTildes = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function cumple(espera, mensaje) {
+  const t=sinTildes(mensaje);
+  return espera.pistas.some(p=>{ try { return new RegExp(desesc(p)).test(t); } catch { return false; } });
+}
+const motorGuion = async ({ escenario, turno, intento, mensaje, logrados }) => {
+  const t=escenario.turnos[turno], ya=new Set(logrados);
+  t.espera.forEach(e=>{ if(cumple(e,mensaje)) ya.add(e.id); });
+  const faltan=t.espera.some(e=>!ya.has(e.id)), avanza=!faltan||intento>=1;
+  return { logrados:[...ya], avanza, respuesta: avanza ? null : t.insiste };
+};
+
+let pedido=0; const pendientes=new Map();
+function recibirPractica(m) { const f=pendientes.get(m.pedido); if(f){ pendientes.delete(m.pedido); f(m); } }
+/* Si Pandora no contesta en 20 segundos o contesta mal, sigue el guion: la práctica nunca se queda colgada */
+const motorLLM = x => new Promise(res=>{
+  const n=++pedido, alGuion=()=>{ pendientes.delete(n); motorGuion(x).then(res); }, reloj=setTimeout(alGuion,20000);
+  pendientes.set(n,m=>{ clearTimeout(reloj); const ids=x.escenario.turnos[x.turno].espera.map(e=>e.id);
+    if(!Array.isArray(m.logrados)||typeof m.avanza!=='boolean') return alGuion();
+    res({ logrados:[...new Set([...x.logrados,...m.logrados.filter(i=>ids.includes(i))])], avanza:m.avanza||x.intento>=2, respuesta:typeof m.respuesta==='string'&&m.respuesta.trim()?esc(m.respuesta.slice(0,600)):null }); });
+  emitir('calidad:practica',{ pedido:n, escenario:desesc(x.escenario.id), turno:x.turno, intento:x.intento, espera:x.escenario.turnos[x.turno].espera.map(e=>({ id:desesc(e.id), texto:desesc(e.texto) })), historial:x.historial.map(h=>({ de:h.de, texto:desesc(h.texto) })), mensaje:x.mensaje });
+});
+const motor = x => (CFG.llm&&DENTRO ? motorLLM : motorGuion)(x);
+
+/* ---------- Estado de la llamada de práctica ---------- */
+let P=null, relojP=null;
+function empezarPractica(id) {
+  const e=D.escenarios.find(x=>x.id===id); if(!e) return;
+  P={ e, t:0, intento:0, hist:[{ de:'cliente', texto:e.turnos[0].cliente }], logrados:[], puntos:{}, emo:'preocupado', pensando:false, pista:false, t0:Date.now(), fin:null };
+  if(!$('#practica').open) $('#practica').showModal(); clearInterval(relojP);
+  relojP=setInterval(()=>{ const r=$('#prel'); if(r&&P&&!P.fin) r.textContent=reloj((Date.now()-P.t0)/1000); },1000);
+  pintarPractica();
+}
+async function contestar(texto) {
+  if(!P||P.pensando||P.fin||!texto.trim()) return;
+  const yo=P, t=P.e.turnos[P.t], antes=P.logrados, msj={ de:'asesor', texto:esc(texto.trim()) };
+  P.hist.push(msj); P.pensando=true; P.pista=false; pintarPractica();
+  const [r]=await Promise.all([motor({ escenario:P.e, turno:P.t, intento:P.intento, historial:P.hist, mensaje:texto.trim(), logrados:antes }), new Promise(s=>setTimeout(s,quieto?0:900))]);
+  if(P!==yo) return;                                  // cerró o empezó otra mientras tanto
+  r.logrados.filter(i=>!antes.includes(i)).forEach(i=>{ P.puntos[`${P.t}:${i}`]=P.intento?.5:1; });
+  msj.lista=t.espera.map(e=>({ texto:e.texto, ok:r.logrados.includes(e.id) }));
+  P.logrados=r.logrados; P.pensando=false;
+  const todo=t.espera.every(e=>r.logrados.includes(e.id)); P.emo=todo?'feliz':r.avanza?'triste':'preocupado';
+  if(!r.avanza) { P.intento++; P.hist.push({ de:'cliente', texto:r.respuesta||t.insiste }); return pintarPractica(true); }
+  if(!todo) P.hist.push({ de:'nota', texto:`Una forma completa: «${t.ejemplo}»` });
+  if(r.respuesta) P.hist.push({ de:'cliente', texto:r.respuesta });
+  P.t++; P.intento=0; P.logrados=[];
+  if(P.t>=P.e.turnos.length) return terminarPractica();
+  P.hist.push({ de:'cliente', texto:P.e.turnos[P.t].cliente }); pintarPractica(true);
+}
+function terminarPractica() {
+  clearInterval(relojP);
+  const todos=P.e.turnos.flatMap((t,i)=>t.espera.map(e=>({ texto:e.texto, v:P.puntos[`${i}:${e.id}`]||0, ejemplo:t.ejemplo }))), logro=Math.round(prom(todos.map(x=>x.v))*100), pr=D.progreso, repetida=pr.practico_hoy;
+  const monedas=repetida?0:REGLAS.practica_base+Math.round(REGLAS.practica_extra*logro/100);
+  if(!repetida) { pr.practico_hoy=true; pr.racha+=1; pr.monedas+=monedas; }
+  P.fin={ todos, logro, monedas, repetida }; guardar();
+  evento('practica_terminada',{ escenario:desesc(P.e.id), indicador:desesc(P.e.indicador), logro, monedas, repetida, fecha:D.hoy });
+  pintarPractica(); if(logro>=80) confeti($('#practica'),90);
+}
+function pintarPractica(foco=true) {
+  const d=$('#practica'), e=P.e, ropa={ ...(e.ropa||{}), cliente:true };
+  if(P.fin) {
+    const f=P.fin, emo=f.logro>=90?'celebra':f.logro>=70?'feliz':f.logro>=50?'anima':'preocupado', flojos=f.todos.filter(x=>x.v<1);
+    d.innerHTML=`<div class="rol rolfin"><div class="finp">${mascota(emo,f.logro>=70?'gcelebra':'')}</div><div class="fint"><h2 tabindex="-1">${f.logro>=90?'¡Excelente llamada!':f.logro>=70?'¡Muy bien!':f.logro>=50?'Vas por buen camino':'Esta nos sirvió para aprender'}</h2><p>Lograste el <b>${f.logro} %</b> de lo que se evalúa. Esta práctica no cambia tu nota.</p>
+      <ul class="logros">${f.todos.map(x=>`<li class="${x.v===1?'si':x.v?'medio':'no'}">${ico(x.v?'check':'x')}<span>${x.texto}${x.v===.5?' <small>al segundo intento</small>':''}</span></li>`).join('')}</ul>
+      ${flojos.length?`<div class="asi"><b>Para la próxima</b>«${flojos[0].ejemplo}»</div>`:''}
+      <p class="gano">${f.monedas?`${moneda()} <b>+${f.monedas} monedas</b>`:'Las monedas de la práctica de hoy ya las habías ganado.'}</p>
+      <div class="nav"><button class="btn" data-a="pCerrar">Terminar</button><button class="btn sec" data-a="practicar" data-id="${e.id}">Repetir la llamada</button></div></div></div>`;
+    $('h2',d).focus(); return;
+  }
+  const t=e.turnos[P.t], borrador=$('#resp')?.value||'';
+  d.innerHTML=`<div class="rol"><aside class="cli"><button class="redondo" data-a="pCerrar" aria-label="Salir de la práctica">${ico('x')}</button>${mascota(P.emo,'',ropa)}<h2 tabindex="-1">${e.cliente}</h2><p class="enl2">${ico('tel')} En llamada <span id="prel">${reloj((Date.now()-P.t0)/1000)}</span></p><p class="sit">${e.situacion}</p></aside>
+  <section class="conv"><div class="pasos" aria-label="Momento ${P.t+1} de ${e.turnos.length}">${e.turnos.map((_,i)=>`<i class="${i<P.t?'ya':i===P.t?'act':''}"></i>`).join('')}</div>
+  <div class="chat" id="conv" role="log" aria-live="polite">${P.hist.map(h=>h.de==='nota'?`<p class="l n">${h.texto}</p>`:`<div class="l ${h.de==='asesor'?'a':'c'}"><small>${h.de==='asesor'?'Tú':e.cliente}</small>${h.texto}${h.lista?`<ul class="chk">${h.lista.map(x=>`<li class="${x.ok?'si':'no'}">${ico(x.ok?'check':'x')}${x.texto}</li>`).join('')}</ul>`:''}</div>`).join('')}${P.pensando?`<div class="l c escribe" aria-label="${e.cliente} está respondiendo"><i></i><i></i><i></i></div>`:''}</div>
+  ${P.pista?`<p class="pista">${ico('oido')}<span>En este momento se evalúa: ${t.espera.map(x=>x.texto.charAt(0).toLowerCase()+x.texto.slice(1)).join(', ')}.</span></p>`:''}
+  <form class="comp" id="comp"><label class="oculto" for="resp">Tu respuesta</label><textarea id="resp" rows="2" maxlength="500" placeholder="Contéstale como si estuvieras en la llamada…" ${P.pensando?'disabled':''}></textarea><div><button type="button" class="enl" data-a="pPista" ${P.pensando?'disabled':''}>${ico('oido')} Pista</button><button class="btn ch" ${P.pensando?'disabled':''}>Responder ${ico('envia')}</button></div></form></section></div>`;
+  const c=$('#conv'); c.scrollTop=c.scrollHeight; if(!P.pensando) { const r=$('#resp'); if(P.pista) r.value=borrador; if(foco) r.focus(); }
+}
+document.addEventListener('submit',e=>{ if(e.target.id==='comp'){ e.preventDefault(); contestar($('#resp').value); } });
+document.addEventListener('keydown',e=>{ if(e.target.id==='resp'&&e.key==='Enter'&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); contestar(e.target.value); } });
+
+/* «Mi calidad»: pantallas e interacción. Las reglas están en estado.js y la práctica en practica.js. */
 const $ = (s, e=document) => e.querySelector(s);
 const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
-let vista = 'hoy', momento = 0, flotante = null, animar = true;
+const VISTAS = ['hoy','ruta','retos','practica','tienda'];
+let vista='hoy', flotante=null, animar=true, nodo=null, nMsj=0;
+let ver={ id:null, i:0, vuelve:'hoy', quiz:null };      // llamada abierta
 
+const moneda = (c='') => `<svg class="mon ${c}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12.800" r="10.200" fill="#CF9A3A"/><circle cx="12" cy="11.500" r="10.200" fill="#F2C76B"/><circle cx="12" cy="11.500" r="7.400" fill="none" stroke="#D9A441" stroke-width="1.500"/><path d="M12 6.800l4.100 2.350v4.700L12 16.200l-4.100-2.350v-4.700Z" fill="#B87F22"/><path d="M8.200 9.300 12 11.500l3.800-2.200M12 11.500v4.400" stroke="#F7DC9B" stroke-width="1.100" fill="none"/></svg>`;
 const apertura = i => [.12,.35,.55,.8,1][i];
-const esHoy = d => d.fecha===D.hoy;
-const nombreDia = d => esHoy(d) ? 'Hoy' : `${d.dia} ${d.n}`;
-const motivo = (d,c,i) => d.ev.detalle?.[c.id]?.motivo || `Obtuviste ${d.pts[i]} de ${c.max} puntos.`;
-const racha = () => D.progreso.racha;
-const enDias = n => n===1 ? 'día' : 'días';
 const barraP = pct => `<div class="prog"><i style="width:${Math.max(0,Math.min(100,pct))}%"></i></div>`;
 const tipA = (t,d) => `data-tip="${t}" data-tip2="${d}"`;
+const pl = (n,uno,varios) => `${n} ${n===1?uno:varios}`;
+const puntos = n => `${falta1(n)} ${falta1(n)==='1'?'punto':'puntos'}`;
+const fechaCorta = iso => { const f=aFecha(iso); return `${NDIA[f.getDay()].toLowerCase()} ${f.getDate()}`; };
+const tramo = s => { const a=aFecha(s.lunes), b=aFecha(s.fin); return `${a.getDate()}${a.getMonth()===b.getMonth()?'':` ${NMES[a.getMonth()].slice(0,3)}`} al ${b.getDate()} ${NMES[b.getMonth()].slice(0,3)}`; };
+const mesSiguiente = () => { const [a,m]=M.mes.split('-').map(Number); return NMES[m%12]; };
 
-function anillo(d) {
-  const R=136, C=160, hueco=D.criterios.length>5?13:15, util=360-hueco*D.criterios.length;
+/* ---------- Anillo del mes: un tramo por indicador ---------- */
+function anillo(pts) {
+  const R=136, C=160, hueco=D.indicadores.length>5?13:15, util=360-hueco*D.indicadores.length;
   let ang=-90+hueco/2;
   const punto = a => [C+R*Math.cos(a*Math.PI/180), C+R*Math.sin(a*Math.PI/180)].map(v=>v.toFixed(2)).join(' ');
-  return `<svg class="ar" viewBox="0 0 320 320"><defs><linearGradient id="gAnillo" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="260" y2="310"><stop offset="0" stop-color="#6C88FF"/><stop offset="1" stop-color="#04148B"/></linearGradient></defs>
-  ${D.criterios.map((c,i)=>{
-    const g=util*c.max/100, a=ang, b=ang+g; ang=b+hueco; const pct=d.pts[i]/c.max*100;
-    const p=`d="M${punto(a)}A${R} ${R} 0 ${g>180?1:0} 1 ${punto(b)}" fill="none" stroke-width="23" stroke-linecap="round" pathLength="100"`;
-    return `<g tabindex="0" role="button" data-a="detalle" data-i="${i}" ${tipA(c.nombre,`${d.pts[i]} de ${c.max} puntos`)} aria-label="${c.nombre}: ${d.pts[i]} de ${c.max} puntos. Ver en la llamada"><path class="falta" ${p}/>${pct?`<path class="lleno" ${p} stroke-dasharray="${animar&&!quieto?0:pct} 300" data-pct="${pct}"/>`:''}</g>`;
-  }).join('')}</svg>`;
+  return `<svg class="ar" viewBox="0 0 320 320" aria-hidden="true"><defs><linearGradient id="gAnillo" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="260" y2="310"><stop offset="0" stop-color="#6C88FF"/><stop offset="1" stop-color="#04148B"/></linearGradient></defs>
+  ${D.indicadores.map((c,i)=>{ const g=util*c.max/100, a=ang, b=ang+g; ang=b+hueco; const pct=pts[i]/c.max*100, p=`d="M${punto(a)}A${R} ${R} 0 ${g>180?1:0} 1 ${punto(b)}" fill="none" stroke-width="23" stroke-linecap="round" pathLength="100"`;
+    return `<g ${tipA(c.nombre,`${pc(pts[i])} de ${c.max} puntos en promedio`)}><path class="falta" ${p}/>${pct?`<path class="lleno" ${p} stroke-dasharray="${animar&&!quieto?0:pct} 300" data-pct="${pct}"/>`:''}</g>`; }).join('')}</svg>`;
 }
-const SU = { dia:'tu llamada', semana:'tu semana', mes:'tu mes' };
-function frase(g) {
-  const n=nota(g), per=perdidas(g)[0], que=per?.corto, r=retoPrincipal(), faltan=D.meta-n;
-  switch (emocion(n)) {
-    case 'celebra': return { dia:'¡Llamada redonda! Así suena una llamada bien atendida.', semana:'¡Qué semana! Todo salió muy bien.', mes:'¡Un mes para celebrar! Sigue así.' }[g.tipo];
-    case 'feliz': return g.tipo==='dia'&&g.actual&&r?.mide==='nota'&&r.estado==='listo' ? '¡Pasaste la meta! Ya puedes cobrar tu reto.' : '¡Pasaste la meta! Así se hace.';
-    case 'anima': return `¡Estás a ${faltan} ${faltan===1?'punto':'puntos'} de la meta! Casi todo se juega en ${que}.`;
-    case 'preocupado': return `Nos falta un poquito. Empecemos por ${que}.`;
-    default: return `${{ dia:'Esta llamada estuvo difícil.', semana:'Fue una semana difícil.', mes:'Fue un mes difícil.' }[g.tipo]} Miremos juntos ${que}.`;
-  }
-}
-function comparar(g) {
-  const a=anterior(g); if (!a) return '<span class="delta">Sin datos para comparar</span>';
-  const dif=nota(g)-nota(a), con={ dia:()=>`el ${a.con[0].dia.toLowerCase()}`, semana:()=>'la anterior', mes:()=>`en ${nombreGrupo(a,true)}` }[g.tipo]();
-  return dif ? `<span class="delta ${dif>0?'sube':''}">${ico(dif>0?'sube':'baja')}${Math.abs(dif)} ${dif>0?'más':'menos'} que ${con}</span>` : `<span class="delta">Igual que ${con}</span>`;
+/* Escala de los cinco niveles con el punto donde va la nota */
+function escala(n) {
+  const i=nivelDe(n), pos=(i+(n-D.niveles[i].desde)/(hastaNivel(i)-D.niveles[i].desde))/5*100;
+  return `<div class="escala" role="img" aria-label="${pc(n)} %: nivel ${D.niveles[i].nombre}. El bono se gana desde ${pc(D.bono)} %"><div class="segs">${D.niveles.map((x,k)=>`<i class="${k<i?'ya':k===i?'act':''} ${k===4?'bono':''}"></i>`).join('')}<u style="left:${Math.min(99,pos)}%"></u></div><div class="nums">${D.niveles.map(x=>`<span>${pc(x.desde)}</span>`).join('')}</div></div>`;
 }
 
-/* ---------- Pantallas ---------- */
+/* ---------- Mensajes del panda: el del nivel y, enseguida, lo que hay que mejorar ---------- */
+function mensajes() {
+  if (M.nota===null) return ['Todavía no tienes llamadas evaluadas este mes. ¡Vamos a practicar!'];
+  const i=nivel(), sig=D.niveles[i+1], f=sig&&puntos(sig.desde-M.nota), b=puntos(Math.max(.1,D.bono-M.nota));
+  const uno=[`Estamos empezando y vamos juntos. Te faltan ${f} para ser ${sig?.nombre}.`, `Nos falta un empujón: ${f} más y eres ${sig?.nombre}.`, `¡Vas bien! Te faltan ${f} para ser ${sig?.nombre}.`, `¡Estás cerquita del bono! Te faltan ${b}.`, `¡Vas ganando el bono! Mantén el ${pc(D.bono)} % hasta cerrar el mes.`][i];
+  return [uno, ...debiles().slice(0,3).map(c=>`Mejora ${c.corto}. ${c.consejo}`)];
+}
+
+/* ---------- Hoy: el mes manda; las semanas lo forman; los días forman la semana ---------- */
 function vHoy() {
-  const g=vigente(), n=nota(g);
-  if (n===null) {
-    const ult=[...D.dias].reverse().find(x=>x.pts), hoy=g.tipo==='dia'&&g.actual;
-    const t=g.actual ? { dia:'Hoy todavía no tienes llamadas evaluadas', semana:'Esta semana todavía no tienes llamadas evaluadas', mes:'Este mes todavía no tienes llamadas evaluadas' }[g.tipo] : g.tipo==='dia' ? `El ${diaDe().dia.toLowerCase()} ${diaDe().n} no tuviste llamadas evaluadas` : 'No tuviste llamadas evaluadas en esas fechas';
-    return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2>${t}</h2><p>No afecta tu nota ni tu nivel. Puedes ver otra fecha o aprovechar para practicar.</p><div class="nav">${g.actual?(ult?`<button class="btn" data-a="dia" data-f="${ult.fecha}">Ver ${hoy?'mi última llamada':'lo más reciente'}</button>`:''):`<button class="btn" data-a="dia" data-f="${D.hoy}">Volver a hoy</button>`}<button class="btn sec" data-a="ver" data-v="practica">Practicar</button></div></div></section>`;
-  }
-  const uno=g.tipo==='dia', per=perdidas(g), lv=nivel(), sig=D.niveles[lv+1], cons=per.filter(c=>c.consejo).slice(0,3), k=g.con.length;
-  const porque = c => { if (uno) return motivo(g.con[0],c,c.i); const v=g.con.filter(d=>d.pts[c.i]<c.max).length; return `Pasó en ${v} de ${k} ${k===1?'llamada':'llamadas'}.`; };
-  return `<section class="hero" aria-label="Resumen de ${SU[g.tipo]}">
-    <div class="quien"><p class="globo">${frase(g)}</p>${mascota(emocion(n),n>=D.meta?'gcelebra':'')}</div>
-    <div class="anillo">${anillo(g)}<div class="nota"><h2>Calidad de ${SU[g.tipo]}</h2><div class="num"><span id="num" data-n="${n}">${n}</span><small>%</small></div>${comparar(g)}</div></div>
-    <div class="nivel">${cofre(apertura(lv))}<h2>${D.niveles[lv].nombre}</h2><p>Nivel ${lv+1} de 5</p>${barraP(avance()*100)}<p class="faltan">${sig?`Te faltan <b>${miles(sig.desde-D.progreso.puntos)} puntos</b> para ${sig.nombre}`:'Llegaste al último nivel'}</p><button class="enl" data-a="ver" data-v="niveles">Ver mi ruta ${ico('flecha')}</button></div>
+  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2>Este mes todavía no tienes llamadas evaluadas</h2><p>Tu nota del mes arranca con la primera. Mientras tanto, puedes practicar.</p><button class="btn" data-a="ver" data-v="practica">Practicar con Pando</button></div></section>`;
+  const i=nivel(), sig=D.niveles[i+1], s=M.semanas[U.semana], deb=debiles().slice(0,3), ms=mensajes();
+  const dias=s.dias.filter(d=>d.habil||d.pts);
+  return `<section class="hero" aria-label="Tu nota de ${M.nombre}">
+    <div class="quien"><p class="globo" id="globo"><span>${ms[nMsj%ms.length]}</span></p>${mascota(emocion(M.nota),i>=3?'gcelebra':'')}</div>
+    <div class="anillo">${anillo(M.pts)}<div class="nota"><h2>Tu nota de ${M.nombre}</h2><div class="num ${pc(M.nota).length>3?'largo':''}"><span id="num" data-n="${bajo(M.nota)}">${pc(M.nota)}</span><small>%</small></div><span class="delta ${ganaBono(M.nota)?'sube':''}">${ganaBono(M.nota)?`${ico('check')}Con bono`:`Bono desde ${pc(D.bono)} %`}</span></div></div>
+    <div class="nivel"><p>Vas en el nivel</p><h2>${D.niveles[i].nombre}</h2>${escala(M.nota)}<p class="faltan">${sig?`Te faltan <b>${puntos(sig.desde-M.nota)}</b> para ${sig.nombre}`:'<b>Este es el nivel del bono.</b> Cuídalo hasta el cierre'}</p><button class="enl" data-a="ver" data-v="ruta">${sig?'Cómo subir':'Ver mi ruta'} ${ico('flecha')}</button></div>
   </section>
-  <div class="fila f3">
-    <section class="tarj"><div class="tit"><h2>¿Dónde se fueron los puntos?</h2><span>${uno?`${100-n} en total`:'Promedio por llamada'}</span></div>${per.length?`<ul class="perd">${per.slice(0,3).map(c=>`<li><button data-a="detalle" data-i="${c.i}"><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>${porque(c)}</small></span><span class="menos">−${c.falta}</span>${ico('der','fl')}</button></li>`).join('')}</ul>`:'<p>No perdiste ninguno. ¡Nota completa!</p>'}</section>
-    <section class="tarj mejora"><div class="tit"><h2>Cómo mejorar</h2></div><ul>${cons.map(c=>`<li>${ico('check')}<span>${c.consejo}</span></li>`).join('')||`<li>${ico('check')}<span>Repite lo que hiciste ${uno?'en esta llamada':'en estas llamadas'}.</span></li>`}</ul><button class="btn" data-a="ver" data-v="practica">Practicar cinco minutos ${ico('flecha')}</button></section>
-    ${vRetoPrincipal()}
+  <div class="fila f2h">
+    <section class="tarj arbol" style="--n:${M.semanas.length};--i:${U.semana};--d:${dias.length}"><div class="tit"><h2>Así se forma tu nota del mes</h2><span>Promedio de ${M.semanas.length} semanas</span></div>
+      <div class="sems" role="group" aria-label="Semanas de ${M.nombre}">${M.semanas.map(x=>`<button data-a="semana" data-i="${x.i}" class="${x.estado}" aria-pressed="${x.i===U.semana}" ${x.pts?'':'disabled'} aria-label="Semana ${x.numero}, ${tramo(x)}: ${x.pts?`${pc(x.nota)} %`:'sin nota'}, ${{cerrada:'cerrada',curso:'en curso',futura:'por venir'}[x.estado]}"><span>Semana ${x.numero}</span><b>${x.pts?`${pc(x.nota)}<small>%</small>`:'–'}</b><em>${{cerrada:'Cerrada',curso:'En curso',futura:tramo(x)}[x.estado]}</em></button>`).join('')}</div>
+      <div class="dias"><p>La semana ${s.numero} es el promedio de sus días${s.estado==='curso'?' y todavía puede subir':''}:</p><div class="dl">${dias.map(d=>d.pts?`<button data-a="diaLl" data-f="${d.fecha}" class="${d.hoy?'hoy':''}" ${tipA(`${d.dia} ${d.n}`,`${pl(d.llamadas.length,'llamada evaluada','llamadas evaluadas')}. Toca para verlas`)} aria-label="${d.dia} ${d.n}: ${pc(d.nota)} %, ${pl(d.llamadas.length,'llamada','llamadas')}. Ver"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>${pc(d.nota)}<small>%</small></b></button>`:`<div class="sin"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>–</b></div>`).join('')}</div></div></section>
+    <section class="tarj mejora"><div class="tit"><h2>Qué mejorar ahora</h2><span>Por llamada</span></div>${deb.length?`<ul>${deb.map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>${c.consejo}</small></span><span class="menos">−${falta1(c.pierde)}</span></li>`).join('')}</ul>`:'<p>No estás perdiendo puntos. ¡Sigue así!</p>'}<button class="btn" data-a="ver" data-v="practica">Practicar con Pando ${ico('flecha')}</button></section>
   </div>`;
 }
-function vRetoPrincipal() {
-  const r=retoPrincipal(), nh=nota(diaDe(D.hoy));
-  if (!r) return `<section class="tarj reto1"><div class="tit"><h2>Próximo reto</h2></div><p>Completaste todos los retos de hoy. Mañana hay nuevos.</p></section>`;
-  const cuerpo = r.mide==='nota' ? `<div class="meta"><span>${nh===null?'Hoy: sin nota':`Hoy: ${nh} %`}</span><span>Meta: ${r.total} %</span></div><div class="prog m"><i style="width:${nh||0}%"></i><u style="left:${r.total}%"></u></div>` : `<div class="meta"><span>${r.avance} de ${r.total}</span></div>${barraP(r.avance/r.total*100)}`;
-  return `<section class="tarj reto1"><div class="tit"><h2>Próximo reto</h2><span class="puntos" aria-label="${r.premio} puntos">+${r.premio} pts</span></div><p>${r.texto}</p><div class="medida">${cuerpo}</div>${botonReto(r)}</section>`;
+
+/* ---------- Mi ruta: solo porcentajes. Cuánto falta y cómo se consigue ---------- */
+function vRuta() {
+  const lv=M.nota===null?-1:nivel(), s=nodo??Math.min(lv+1,4), N=D.niveles[s], cam='M100 603C180 603 220 203 300 203S420 603 500 603 620 203 700 203 820 603 900 603';
+  const av=lv<0?0:(lv+(lv<4?(M.nota-D.niveles[lv].desde)/(hastaNivel(lv)-D.niveles[lv].desde):0))*25;
+  return `<div class="enca"><h2 tabindex="-1">Tu ruta de ${M.nombre}</h2><p>Tu nivel es tu nota del mes. Cada mes empieza de nuevo.</p></div>
+  <section class="ruta"><svg class="camino" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="${cam}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"/>${av?`<clipPath id="avance"><rect x="0" y="0" width="${100+8*Math.min(100,av)}" height="1000"/></clipPath><path clip-path="url(#avance)" d="${cam}" fill="none" stroke="#4564FF" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`:''}</svg>
+  ${D.niveles.map((n,i)=>`<button class="nodo ${i%2?'alto':'bajo'} ${i>lv?'cerrado':''}" data-a="nodo" data-i="${i}" aria-pressed="${i===s}">${cofre(i>lv?0:apertura(i))}${i===lv?`<span class="aqui ${i?'':'der'}">${mascota(emocion(M.nota))}</span>`:''}<span class="rot"><b>${n.nombre}</b><span>${rango(i)}</span>${i===4?'<em>Gana el bono</em>':''}</span></button>`).join('')}</section>
+  ${panelPlan(s,lv)}`;
 }
-function vLlamada() {
-  const d=diaDe(); if(!d.pts) return vHoy();
-  const c=D.criterios[momento], m=d.ev.detalle?.[c.id]||{}, p=d.pts[momento], mal=esMal(c,p), T=d.ev.duracion_seg, fin=D.criterios.length-1;
-  const de={ asesor:['a','Tú'], cliente:['c','Cliente'] };
-  return `<div class="enca"><div><button class="enl" data-a="ver" data-v="hoy">${ico('izq')} Volver</button><h2 tabindex="-1">Tu llamada, momento a momento</h2><p>${nombreDia(d)} ${alas(d.ev.hora)} ${T?`Duró ${minutos(T)} y sacó`:'Sacó'} ${nota(d)} de 100.</p></div></div>
-  <div class="tiempo" style="--n:${D.criterios.length}" role="group" aria-label="Momentos de la llamada">${D.criterios.map((x,i)=>{const f=x.max-d.pts[i], y=d.ev.detalle?.[x.id]||{};return `<button data-a="momento" data-i="${i}" class="${esMal(x,d.pts[i])?'mal':''}" aria-pressed="${i===momento}"><b>${y.titulo||x.nombre}</b><small>${y.segundo===undefined?'':`${reloj(y.segundo)} · `}${f?`perdiste ${f}`:'completo'}</small></button>`}).join('')}</div>
-  <div class="momento"><section class="tarj"><div class="tit"><h2>${m.titulo||c.nombre}</h2>${m.segundo===undefined?'':`<span>Minuto ${reloj(m.segundo)}</span>`}</div>${m.chat?.length?`<div class="chat">${m.chat.map(l=>{const q=de[l.de];return q?`<p class="l ${q[0]} ${q[0]==='a'&&mal?'mal':''}"><small>${q[1]}</small>${l.texto}</p>`:`<p class="l n">${l.texto}</p>`}).join('')}</div>`:'<p>Este criterio se evalúa en toda la llamada, por eso no tiene un fragmento.</p>'}</section>
-  <section class="tarj analisis"><div><h2>${c.nombre}</h2><p class="gran">${p} <small>de ${c.max} puntos</small></p></div><p>${m.explicacion||motivo(d,c,momento)}</p>${m.frase?`<div class="asi"><b>Así habría sumado</b>«${m.frase}»</div>`:''}
-  <div class="nav"><button class="btn sec ch" data-a="momento" data-i="${momento-1}" ${momento?'':'disabled'}>Anterior</button>${momento<fin?`<button class="btn ch" data-a="momento" data-i="${momento+1}">Siguiente momento</button>`:`<button class="btn ch" data-a="ver" data-v="practica">Practicar lo que vi</button>`}</div></section></div>`;
+function panelPlan(s,lv) {
+  const N=D.niveles[s];
+  if (lv<0) return `<section class="tarj plan"><div><h2>Tu ruta empieza con tu primera llamada evaluada</h2></div></section>`;
+  if (s<=lv && s<4) return `<section class="tarj plan"><div><h2>${s===lv?`Estás en ${N.nombre}`:`${N.nombre} ya quedó atrás`}</h2><p>${s===lv?`Vas en ${pc(M.nota)} %. Para no bajar, mantén tu nota del mes en ${pc(N.desde)} % o más.`:'Toca otro nivel para ver qué te falta.'}</p></div></section>`;
+  const meta=s===4?Math.max(N.desde,D.bono):N.desde, p=plan(meta), ya=s===4&&lv===4, fin=p.quedan===0;
+  if (fin) return `<section class="tarj plan"><div><h2>${M.nota>=meta?`Cerraste en ${N.nombre}`:`Este mes cerró en ${pc(M.nota)} %`}</h2><p>En ${mesSiguiente()} empiezas de nuevo.</p></div></section>`;
+  if (!p.posible) return `<section class="tarj plan"><div><h2>${N.nombre} ya no alcanza este mes</h2><p>Aunque saques 100 % en todo lo que queda, llegarías a ${pc(p.maximo)} %. ${lv+1<s?`Apunta a ${D.niveles[lv+1].nombre} y prepara ${mesSiguiente()}.`:`Cuida tu nivel y prepárate: en ${mesSiguiente()} empiezas de nuevo.`}</p></div>${lv+1<s?`<button class="btn sec" data-a="nodo" data-i="${lv+1}">Ver ${D.niveles[lv+1].nombre}</button>`:''}</section>`;
+  const pasos=comoLlegar(p), cabe=p.gana<=.05;
+  return `<section class="tarj plan"><div class="pl1"><h2>${ya?'Para cerrar con el bono':`Para llegar a ${N.nombre}`}</h2><p class="gr"><span><b>${pc(M.nota)} %</b>vas en el mes</span>${ico('flecha')}<span class="mt"><b>${pc(meta)} %</b>necesitas en el mes</span></p><p>${cabe?`<b>Si mantienes tu promedio, lo logras.</b> Te basta con ${falta1(Math.max(0,p.necesita))} % en lo que queda.`:`Desde ahora hasta el cierre, promedia <b>${falta1(p.necesita)} %</b> por llamada: ${puntos(p.gana)} más de lo que vienes sacando.`}</p></div>
+  <div class="pl2">${cabe?`<h3>Lo que más te puede bajar</h3><ul>${debiles().slice(0,2).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>Cuídalo: pierdes ${puntos(c.pierde)} por llamada</small></span></li>`).join('')}</ul>`:`<h3>Así los consigues</h3><ul>${pasos.slice(0,3).map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>Complétalo en <b>${c.de5===5?'todas tus':`${c.de5} de cada 5`}</b> llamadas</small></span><span class="mas">+${falta1(c.sube)}</span></li>`).join('')}</ul>${pasos.length>3?'<p class="nt2">Y cuida también los demás: casi no hay margen.</p>':''}`}</div></section>`;
 }
-function vNiveles() {
-  const lv=nivel(), s=U.nodo??Math.min(lv+1,4), N=D.niveles[s], P0=D.progreso.puntos, hay=porCobrar().length;
-  const camino='M100 235C180 235 220 100 300 100S420 235 500 235 620 100 700 100 820 235 900 235';
-  return `<div class="enca"><div><h2 tabindex="-1">Tu ruta</h2><p>Ganas puntos practicando y cumpliendo retos. Tu nota de calidad va aparte: los puntos no la cambian.</p></div></div>
-  <section class="ruta"><svg class="camino" viewBox="0 0 1000 420" preserveAspectRatio="none" aria-hidden="true"><path d="${camino}" fill="none" stroke="#fff" stroke-width="16" stroke-linecap="round" vector-effect="non-scaling-stroke"/><path d="${camino}" fill="none" stroke="#4564FF" stroke-width="6" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="100" stroke-dasharray="${Math.min(100,(lv+(lv<4?avance():0))*25)} 200"/></svg>
-  ${D.niveles.map((n,i)=>`<button class="nodo ${i%2?'alto':'bajo'} ${i>lv?'cerrado':''}" data-a="nodo" data-i="${i}" aria-pressed="${i===s}">${cofre(i>lv?0:apertura(i))}${i===lv?`<span class="aqui ${i?'':'der'}">${mascota('saluda')}</span>`:''}<span class="rot"><b>${n.nombre}</b><span>${i===lv?'Estás aquí':i<lv?'Completado':`${miles(n.desde)} puntos`}</span></span></button>`).join('')}</section>
-  <section class="tarj abre"><div><h2>${N.nombre}: ${N.abre}</h2><p>${N.detalle||''}</p></div>${s>lv?`<button class="btn" data-a="ver" data-v="${hay?'retos':'practica'}">${hay?'Cobrar mis retos':'Sumar puntos'}</button>${barraP(P0/N.desde*100)}<p>Llevas ${miles(P0)} de ${miles(N.desde)} puntos. Te faltan ${miles(N.desde-P0)}.</p>`:`<span class="delta sube">${ico('check')} Desbloqueado</span>`}</section>`;
-}
-function botonReto(r) {
-  if (r.estado==='cobrado') return `<p class="hecho">${ico('check')} Premio cobrado</p>`;
-  if (r.estado==='listo') return `<button class="btn ch premio" data-a="cobrar" data-id="${r.id}">Cobrar ${r.premio} puntos</button>`;
-  if (r.estado==='nuevo') return `<button class="btn ch" data-a="aceptar" data-id="${r.id}">Aceptar reto</button>`;
-  const ir={ momentos:['llamada','Ver la llamada'], practica:['practica','Ir a la práctica'] }[r.mide];
-  return ir && !(r.mide==='momentos'&&!diaDe(D.hoy).pts) && !(r.mide==='practica'&&D.progreso.practico_hoy) ? `<button class="btn ch sec" data-a="ver" data-v="${ir[0]}">${ir[1]}</button>` : `<p class="hecho curso">${ico('bandera')} Reto en curso</p>`;
-}
-const tarjReto = r => `<li class="tarj reto ${r.estado==='listo'?'porcobrar':''} ${r.estado==='cobrado'?'listo':''}"><div class="arr"><span class="sello">${ico(r.icono)}</span><span class="puntos">+${r.premio} puntos</span></div><h3>${r.titulo}</h3><p>${r.texto}</p><div class="meta"><span>${r.avance} de ${r.total}${r.unidad?` ${r.unidad}`:''}</span></div>${barraP(r.avance/r.total*100)}${botonReto(r)}</li>`;
+
+/* ---------- Retos: qué hacer esta semana y las llamadas donde se falló ---------- */
 function vRetos() {
-  const pr=D.progreso, dia=D.retos.filter(r=>r.tipo==='dia'), sem=D.retos.filter(r=>r.tipo==='semana'), min=sem.length?Math.min(...sem.map(r=>r.nivel_minimo)):1, v=viernes(), N=D.niveles[min-1];
-  return `<div class="enca"><div><h2 tabindex="-1">Tus retos</h2><p>Pequeñas metas que mueven tu nota. Cúmplelas y cobra los puntos.</p></div></div>
-  <section class="tarj rachaC"><div><h2>${racha()?`${racha()} ${enDias(racha())} ${racha()===1?'seguido':'seguidos'} practicando`:'Empieza hoy tu racha'}</h2><p>${pr.practico_hoy?'Hoy ya sumaste. Vuelve mañana para seguirla.':`Practica hoy para llegar a ${racha()+1}. Los fines de semana no la rompen.`}</p></div><ul class="semana">${habiles(5).map(f=>{const si=pr.dias_practica.includes(f)||(f===D.hoy&&pr.practico_hoy), x=aFecha(f);return `<li class="${si?'si':''}"><i>${ico(si?'fuego':'rayo')}</i>${NDIA[x.getDay()][0]} ${x.getDate()}<span class="oculto">${si?', practicaste':f===D.hoy?', pendiente':', sin práctica'}</span></li>`}).join('')}</ul></section>
-  ${dia.length?`<div class="sub2"><h2>De hoy</h2><span>Se renuevan mañana</span></div><ul class="retos">${dia.map(tarjReto).join('')}</ul>`:''}
-  ${sem.length?`<div class="sub2"><h2>De la semana</h2><span>Hasta el viernes ${v.getDate()}</span></div>${nivel()+1>=min?`<ul class="retos dos">${sem.filter(abierto).map(tarjReto).join('')}</ul>`:`<div class="candado">${cofre(0)}<div><h3>Se abren en el nivel ${N.nombre}</h3><p>Dan más puntos y duran toda la semana. Te faltan ${miles(N.desde-pr.puntos)} puntos.</p></div></div>`}`:''}`;
+  if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Tus retos salen de tus llamadas</h2><p>Apenas tengas la primera evaluada, aquí verás qué trabajar.</p></div></section>`;
+  const s=M.semanas[M.actual], rs=retos();
+  return `<div class="enca"><h2 tabindex="-1">Retos de la semana ${s.numero}</h2><p>Salen de lo que más se te dificulta. Escúchate, encuentra el error y hazlo mejor en la próxima.</p></div>
+  <ul class="retos n${rs.length}">${rs.map(r=>`<li class="tarj reto ${r.listo&&!r.cobrado?'porcobrar':''} ${r.cobrado?'listo':''}"><div class="arr"><span class="sello">${ico(r.icono)}</span><h3>${r.nombre}</h3><span class="puntos" aria-label="${r.premio} monedas">${moneda()}${r.premio}</span></div>
+    <p>Saca <b>${r.pide} o más de ${r.max}</b> en ${r.total} llamadas de esta semana.</p>
+    <div class="cinco" role="img" aria-label="${r.lleva} de ${r.total}">${[...Array(r.total)].map((_,k)=>`<i class="${k<r.lleva?'si':''}">${k<r.lleva?ico('check'):''}</i>`).join('')}</div>
+    ${r.cobrado?`<p class="hecho">${ico('check')} Reto cumplido</p>`:r.listo?`<button class="btn ch premio" data-a="cobrar" data-id="${r.id}">Recibir ${r.premio} monedas</button>`:`<button class="btn ch sec" data-a="practicarInd" data-id="${r.idInd}">Practicarlo</button>`}
+    <div class="fallas"><h4>${r.fallas.length?'Llamadas donde se te fue':'Sin fallas este mes'}</h4>${r.fallas.length?`<ul>${r.fallas.slice(0,3).map(l=>`<li><button data-a="revisar" data-id="${l.id}" data-i="${r.i}"><span><strong>${mayus(fechaCorta(l.fecha))}</strong><small>${hora12(l.hora)}</small></span>${revisada(l,r.i)?`<span class="rev">${ico('check')}Revisada</span>`:`<span class="menos">−${falta1(r.max-l.pts[r.i])}</span>`}${ico('der','fl')}</button></li>`).join('')}</ul>`:'<p>Buen trabajo en este indicador.</p>'}</div></li>`).join('')}</ul>`;
 }
+
+/* ---------- Una llamada, momento a momento, con autoevaluación ---------- */
+function vLlamada() {
+  const l=D.llamadas.find(x=>x.id===ver.id); if(!l) { vista='hoy'; return vHoy(); }
+  const i=ver.i, c=D.indicadores[i], m=l.detalle[c.id]||{}, p=l.pts[i], mal=esFalla(l,i), delDia=D.llamadas.filter(x=>x.fecha===l.fecha), pregunta=mal&&!revisada(l,i)&&ver.quiz===null;
+  const de={ asesor:['a','Tú'], cliente:['c','Cliente'] };
+  const otros=D.indicadores.filter((x,k)=>k!==i), ops=[c,otros[i%otros.length],otros[(i+1)%otros.length]], giro=(i+l.hora.charCodeAt(l.hora.length-1))%3, orden=[...ops.slice(giro),...ops.slice(0,giro)];
+  return `<div class="enca lla"><button class="enl" data-a="ver" data-v="${ver.vuelve}">${ico('izq')} Volver</button><h2 tabindex="-1">${mayus(fechaCorta(l.fecha))}</h2>
+    <div class="chips" role="group" aria-label="Llamadas del día">${delDia.map(x=>`<button data-a="llamada" data-id="${x.id}" aria-pressed="${x.id===l.id}">${hora12(x.hora)} <b>${pc(x.nota)} %</b></button>`).join('')}</div></div>
+  <div class="tiempo" style="--n:${D.indicadores.length}" role="group" aria-label="Momentos de la llamada">${D.indicadores.map((x,k)=>{const f=x.max-l.pts[k], y=l.detalle[x.id]||{};return `<button data-a="momento" data-i="${k}" class="${esFalla(l,k)?'mal':''}" aria-pressed="${k===i}"><b>${y.titulo||x.nombre}</b><small>${y.segundo===undefined?'':`${reloj(y.segundo)} · `}${f?`−${pc(f)}`:'completo'}</small></button>`}).join('')}</div>
+  <div class="momento"><section class="tarj"><div class="tit"><h2>${m.titulo||c.nombre}</h2>${m.segundo===undefined?'':`<span>Minuto ${reloj(m.segundo)}</span>`}</div>${m.chat?.length?`<div class="chat">${m.chat.map(x=>{const q=de[x.de];return q?`<p class="l ${q[0]} ${q[0]==='a'&&mal&&!pregunta?'mal':''}"><small>${q[1]}</small>${x.texto}</p>`:`<p class="l n">${x.texto}</p>`}).join('')}</div>`:'<p>Este indicador se evalúa en toda la llamada, por eso no tiene un fragmento.</p>'}</section>
+  <section class="tarj analisis">${pregunta?`<div><h2>Evalúate: ¿qué hizo perder puntos aquí?</h2><p style="margin-top:4px">Lee el fragmento y escoge. ${D.progreso.revisiones_hoy<REGLAS.revisiones_dia?`Ganas ${REGLAS.revision_monedas} monedas por revisarla.`:''}</p></div><div class="ops">${orden.map(x=>`<button class="op" data-a="quiz" data-id="${x.id}">${x.fallo}</button>`).join('')}</div>`
+  :`${ver.quiz?`<p class="vere ${ver.quiz==='ok'?'si':''}">${ver.quiz==='ok'?`${ico('check')} ¡Eso era! Ya sabes qué cambiar.`:`Casi. Aquí pasó esto: ${c.fallo.charAt(0).toLowerCase()+c.fallo.slice(1)}.`}</p>`:''}<div><h2>${c.nombre}</h2><p class="gran">${pc(p)} <small>de ${c.max} puntos</small></p></div><p>${m.explicacion||m.motivo||`Obtuviste ${pc(p)} de ${c.max} puntos.`}</p>${m.frase?`<div class="asi"><b>Así habría sumado</b>«${m.frase}»</div>`:''}<div class="nav">${mal?`<button class="btn ch" data-a="practicarInd" data-id="${c.id}">Practicarlo con Pando</button>`:''}</div>`}</section></div>`;
+}
+
+/* ---------- Práctica ---------- */
 function vPractica() {
-  const n=D.practica.ejercicios.length, ya=D.progreso.practico_hoy, tope=n*D.practica.puntos_acierto+D.practica.puntos_completar;
-  if (!n) return `<section class="intro"><div>${mascota('piensa')}</div><div><h2 tabindex="-1">Hoy no hay práctica</h2><p>Vuelve mañana: tendrás ejercicios nuevos.</p></div></section>`;
-  return `<section class="intro"><div>${mascota(ya?'celebra':'saluda')}</div><div><h2 tabindex="-1">${ya?'¡Práctica de hoy completa!':n===5?'Cinco ejercicios, cinco minutos':`${n} ejercicios cortos`}</h2><p>${ya?'Puedes repetirla cuando quieras para afianzar. Los puntos de hoy ya están sumados.':'Salen de lo que más se pierde en tus llamadas. Si te equivocas, te explico y seguimos.'}</p>
-  <ul><li>${ico('estrella')} Hasta ${tope} puntos para tu nivel</li><li>${ico('fuego')} ${racha()?`Mantiene viva tu racha de ${racha()} ${enDias(racha())}`:'Empieza tu racha'}</li><li>${ico('check')} No cambia tu nota de calidad</li></ul><button class="btn" data-a="empezar">${ya?'Repetir la práctica':'Empezar'} ${ico('flecha')}</button></div></section>`;
+  const orden=M.pts?debiles().map(c=>c.id):[], es=[...D.escenarios].sort((a,b)=>(orden.indexOf(a.indicador)+1||99)-(orden.indexOf(b.indicador)+1||99)), pri=es[0], ind=id=>D.indicadores.find(c=>c.id===id), pier=id=>debiles().find(c=>c.id===id)?.pierde;
+  if (!pri) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2 tabindex="-1">Todavía no hay prácticas</h2><p>Vuelve más tarde: Pando está preparando las llamadas.</p></div></section>`;
+  const c=ind(pri.indicador);
+  return `<section class="intro"><div class="ip">${mascota('saluda','',{ ...(pri.ropa||{}), cliente:true })}</div><div class="it"><h2 tabindex="-1">Pando te va a llamar</h2><p>Él hace de cliente y tú le contestas como en una llamada real. ${M.pts&&c?`Empecemos por <b>${c.corto}</b>, que es lo que más puntos te quita.`:''}</p>
+    <div class="caso"><span class="ic">${ico('tel')}</span><span><strong>${pri.cliente}</strong><small>${pri.situacion}</small></span></div>
+    <button class="btn" data-a="practicar" data-id="${pri.id}">Contestar la llamada ${ico('flecha')}</button><p class="nt">${D.progreso.practico_hoy?'Ya ganaste las monedas de práctica de hoy. Puedes repetir para afianzar.':`${moneda()} Gana hasta ${REGLAS.practica_base+REGLAS.practica_extra} monedas hoy.`}</p></div>
+  <div class="otras"><h3>O practica otro momento</h3><ul>${es.slice(1).map(e=>{const x=ind(e.indicador), q=pier(e.indicador);return `<li><button data-a="practicar" data-id="${e.id}"><span class="ic">${ico(x?.icono||'tel')}</span><span><strong>${x?.nombre||e.cliente}</strong><small>${e.cliente}</small></span>${q?`<span class="menos">−${falta1(q)}</span>`:`<span class="rev">${ico('check')}Al día</span>`}${ico('der','fl')}</button></li>`}).join('')}</ul></div></section>`;
+}
+
+/* ---------- Tienda ---------- */
+let prueba=null;      // artículo que se está probando sin comprar
+function vTienda() {
+  const pr=D.progreso, a=prueba&&TIENDA.find(x=>x.id===prueba), puesto=a?{ ...pr.puesto, [a.lugar]:a.id }:pr.puesto;
+  return `<section class="tienda"><div class="prob"><div class="pp">${mascota(M.nota===null?'saluda':emocion(M.nota),'',puesto)}</div>
+    ${a?`<div class="acc2"><p>${pr.monedas>=a.precio?`¿Le compras «${a.nombre}»?`:`Te faltan ${miles(a.precio-pr.monedas)} monedas para «${a.nombre}».`}</p><div class="nav">${pr.monedas>=a.precio?`<button class="btn ch premio" data-a="comprar" data-id="${a.id}">${moneda()} Comprar por ${miles(a.precio)}</button>`:''}<button class="btn ch sec" data-a="noProbar">${pr.monedas>=a.precio?'Ahora no':'Quitar'}</button></div></div>`
+    :`<div class="gana"><h3>Cómo ganas monedas</h3><ul><li><span>Tu porcentaje de cada día</span><b>84 % = 84</b></li><li><span>Reto de la semana</span><b>${REGLAS.reto_monedas}</b></li><li><span>Práctica del día</span><b>hasta ${REGLAS.practica_base+REGLAS.practica_extra}</b></li><li><span>Revisar tus errores</span><b>hasta ${REGLAS.revision_monedas*REGLAS.revisiones_dia} al día</b></li><li><span>Cerrar el mes</span><b>hasta ${miles(PREMIO_NIVEL[4])}</b></li></ul></div>`}</div>
+  <div class="vit"><div class="enca"><h2 tabindex="-1">El clóset de Pando</h2><p>Toca algo para probárselo. Lo que compres es tuyo para siempre.</p></div>
+  <ul class="arts">${TIENDA.map(x=>{const suyo=pr.comprados.includes(x.id), on=pr.puesto[x.lugar]===x.id, pru=prueba===x.id;return `<li><button class="art ${suyo?'suyo':''} ${on?'on':''} ${pru?'pru':''}" data-a="${suyo?'vestir':'probar'}" data-id="${x.id}" aria-pressed="${on||pru}" aria-label="${x.nombre}. ${on?'Puesto. Toca para quitar':suyo?'Es tuyo. Toca para ponérselo':`${miles(x.precio)} monedas. Toca para probárselo`}">${articulo(x.lugar,x.id)}<strong>${x.nombre}</strong>${on?`<span class="rev">${ico('check')}Puesto</span>`:suyo?'<span class="ya">Ponérselo</span>':`<span class="pre ${pr.monedas<x.precio?'caro':''}">${moneda()}${miles(x.precio)}</span>`}</button></li>`}).join('')}</ul></div></section>`;
 }
 
 /* ---------- Marco ---------- */
@@ -796,112 +1069,73 @@ function menu() {
   if (CFG.minima) { $('#menu').remove(); $('#velo').remove(); return; }
   $('#menu').innerHTML = `<img class="logo" src="${window.LOGO_MI_CALIDAD||'recursos/logo-pandora.png'}" alt="Pandora, Enlace Operativo"><label class="buscar">${ico('lupa')}<span class="oculto">Buscar en el menú</span><input id="busca" type="search" placeholder="Buscar" autocomplete="off"></label>
   <ul>${MENU.map(([i,t,a])=>`<li class="${a?'abierto':''}" data-t="${t.toLowerCase()}${a?' calidad mi calidad':''}"><button data-a="${a?'ver':'otro'}" data-v="hoy" ${a?'aria-expanded="true"':''}>${ico(i)}${t}${ico('abajo','fl')}</button>${a?`<ul class="sub"><li><button data-a="ver" data-v="hoy" aria-current="page">${ico('estrella')}Mi calidad</button></li></ul>`:''}</li>`).join('')}</ul>`;
-  const llano = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
-  $('#busca').oninput = e => document.querySelectorAll('#menu>ul>li').forEach(l=>l.hidden=!llano(l.dataset.t).includes(llano(e.target.value.trim())));
-}
-let calMes=null;      // mes que muestra el calendario, AAAA-MM
-function calendario() {
-  if (U.periodo!=='dia') {
-    const l=grupos(U.periodo).filter(g=>g.pts||g.actual).reverse().slice(0,6), act=claveDe(diaDe());
-    return `<div class="flot" role="dialog" aria-label="Elegir ${U.periodo}"><h2>${U.periodo==='semana'?'Elige una semana':'Elige un mes'}</h2><ul class="lista">${l.map(g=>{const n=nota(g),u=g.con.at(-1)||D.dias.filter(d=>claveDe(d)===g.clave).at(-1);return `<li><button data-a="dia" data-f="${g.actual?D.hoy:u.fecha}" aria-pressed="${g.clave===act}"><span class="avatar">${carita(emocion(n))}</span><span><strong>${nombreGrupo(g)}</strong><small>${g.con.length} ${g.con.length===1?'llamada':'llamadas'}</small></span><b>${n===null?'–':n+' %'}</b></button></li>`}).join('')}</ul></div>`;
-  }
-  const [a,m]=calMes.split('-').map(Number), hay=x=>D.dias.some(d=>d.fecha.startsWith(x)), mover=k=>aIso(new Date(a,m-1+k,1)).slice(0,7), total=new Date(a,m,0).getDate(), t=NMES[m-1];
-  const flecha=(k,i,txt)=>`<button class="mv" data-a="calmes" data-k="${mover(k)}" aria-label="${txt}" ${hay(mover(k))?'':'disabled'}>${ico(i)}</button>`;
-  const celdas=[...Array(total)].map((_,i)=>{ const f=aIso(new Date(a,m-1,i+1)), x=diaDe(f), n=nota(x); return x ? `<button class="${n===null?'vacio':''}" data-a="dia" data-f="${f}" aria-pressed="${f===U.dia}" aria-label="${x.dia} ${x.n}${n===null?', sin llamadas':`, ${n} %`}">${x.n}<small>${n===null?'–':n+' %'}</small></button>` : `<span class="no">${i+1}</span>`; }).join('');
-  return `<div class="flot" role="dialog" aria-label="Elegir día"><div class="calt">${flecha(-1,'izq','Mes anterior')}<h2>${t[0].toUpperCase()+t.slice(1)} ${a}</h2>${flecha(1,'der','Mes siguiente')}</div><div class="cal">${['L','M','M','J','V','S','D'].map(x=>`<span>${x}</span>`).join('')}${'<span></span>'.repeat((new Date(a,m-1,1).getDay()+6)%7)}${celdas}</div></div>`;
+  $('#busca').oninput = e => document.querySelectorAll('#menu>ul>li').forEach(l=>l.hidden=!sinTildes(l.dataset.t).includes(sinTildes(e.target.value.trim())));
 }
 function cabecera() {
-  const h=new Date().getHours(), d=diaDe(), hoy=diaDe(D.hoy), cobra=porCobrar().length, avisos=U.avisosVistos?0:(hoy.pts?1:0)+(cobra?1:0);
-  const flot = flotante==='fecha' ? calendario() : flotante==='avisos' ? `<div class="flot" role="dialog" aria-label="Avisos"><h2>Avisos</h2>${cobra?`<div class="aviso"><b>${cobra===1?'Tienes un reto por cobrar':`Tienes ${cobra} retos por cobrar`}</b><button class="enl" data-a="ver" data-v="retos">Ir a mis retos ${ico('flecha')}</button></div>`:''}${hoy.pts?`<div class="aviso"><b>Se calificó tu llamada de ${alas(hoy.ev.hora).slice(2)}</b>Sacó ${nota(hoy)} de 100.</div>`:''}${cobra||hoy.pts?'':'<div class="aviso">No tienes avisos nuevos.</div>'}</div>` : '';
-  $('#cab').innerHTML = `${CFG.minima?'':`<button class="redondo abre-menu" data-a="menu" aria-label="Abrir menú">${ico('menu')}</button>`}<span class="avatar">${carita(emocion(nota(vigente())))}</span><div><p>${h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches'}</p><h1>¡Hola, ${D.asesor.nombre}!</h1></div>
-  <div class="der">${vista==='hoy'||vista==='llamada'?`${vista==='hoy'?`<div class="per" role="group" aria-label="Ver resultados por">${[['dia','Día'],['semana','Semana'],['mes','Mes']].map(([p,x])=>`<button data-a="periodo" data-p="${p}" aria-pressed="${U.periodo===p}">${x}</button>`).join('')}</div>`:''}<button class="fecha" data-a="flot" data-q="fecha" aria-expanded="${flotante==='fecha'}" aria-label="Cambiar fecha: ${U.periodo==='dia'?`${nombreDia(d)} de ${d.mes}`:nombreGrupo(vigente())}">${ico('cal')}<span>${U.periodo==='dia'?`${esHoy(d)?`Hoy, ${d.n}`:`<span class="largo">${d.dia}, </span>${d.n}`}<span class="corto"> ${d.mes.slice(0,3)}</span><span class="largo"> de ${d.mes}</span>`:`<span class="largo">${nombreGrupo(vigente())}</span><span class="corto">${nombreGrupo(vigente(),true)}</span>`}</span>${ico('abajo','fl')}</button>`:''}<button class="redondo" data-a="flot" data-q="avisos" aria-expanded="${flotante==='avisos'}" aria-label="Avisos${avisos?`, ${avisos} sin leer`:''}">${ico('camp')}${avisos?`<span class="n">${avisos}</span>`:''}</button>${flot}</div>`;
-  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa',U.periodo==='semana'?'Mi semana':U.periodo==='mes'?'Mi mes':esHoy(d)?'Hoy':'Mi día'],['niveles','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${vista===v||(v==='hoy'&&vista==='llamada')?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por cobrar</span>':''}</button>`).join('')}</nav>
-  <div class="marcas"><span class="mf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${racha()}</b> ${enDias(racha())} de racha</span><span class="me"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.estrella}" fill="#FBE3A8"/></svg><b>${miles(D.progreso.puntos)}</b> puntos</span></div>`;
+  const h=new Date().getHours(), cobra=porCobrar().length, ult=D.llamadas.at(-1), avisos=U.avisosVistos?0:(ult?1:0)+(cobra?1:0);
+  const filaMes=(clave,n,act)=>`<li class="${act?'act':''}"><span class="avatar">${carita(emocion(n))}</span><span><strong>${mayus(nombreMes(clave))} ${clave.slice(0,4)}</strong><small>${act?'En curso':ganaBono(n)?'Ganó el bono':'Sin bono'}${n===null?'':` · ${D.niveles[nivelDe(n)].nombre}`}</small></span><b>${n===null?'–':`${pc(n)} %`}</b></li>`;
+  const flot = flotante==='meses' ? `<div class="flot" role="dialog" aria-label="Tus meses"><h2>Tus notas mes a mes</h2><ul class="lista">${filaMes(M.mes,M.nota,true)}${D.meses.filter(m=>m.mes<M.mes).sort((a,b)=>a.mes<b.mes?1:-1).slice(0,5).map(m=>filaMes(m.mes,m.nota)).join('')}</ul></div>`
+    : flotante==='avisos' ? `<div class="flot" role="dialog" aria-label="Avisos"><h2>Avisos</h2>${cobra?`<div class="aviso"><b>${cobra===1?'Cumpliste un reto':`Cumpliste ${cobra} retos`}</b><button class="enl" data-a="ver" data-v="retos">Recibir tus monedas ${ico('flecha')}</button></div>`:''}${ult?`<div class="aviso"><b>Se calificó tu llamada del ${fechaCorta(ult.fecha)}, ${hora12(ult.hora)}</b>Sacó ${pc(ult.nota)} %.</div>`:''}${cobra||ult?'':'<div class="aviso">No tienes avisos nuevos.</div>'}</div>` : '';
+  $('#cab').innerHTML = `${CFG.minima?'':`<button class="redondo abre-menu" data-a="menu" aria-label="Abrir menú">${ico('menu')}</button>`}<span class="avatar">${carita(emocion(M.nota))}</span><div><p>${h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches'}</p><h1>¡Hola, ${D.asesor.nombre}!</h1></div>
+  <div class="der"><button class="fecha" data-a="flot" data-q="meses" aria-expanded="${flotante==='meses'}" aria-label="Ver mis meses. Mes actual: ${M.nombre}">${ico('cal')}<span>${mayus(M.nombre)}<span class="largo"> ${M.mes.slice(0,4)}</span></span>${ico('abajo','fl')}</button><button class="redondo" data-a="flot" data-q="avisos" aria-expanded="${flotante==='avisos'}" aria-label="Avisos${avisos?`, ${avisos} sin leer`:''}">${ico('camp')}${avisos?`<span class="n">${avisos}</span>`:''}</button>${flot}</div>`;
+  const en=vista==='llamada'?ver.vuelve:vista;
+  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica'],['tienda','bolsa','Clóset']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por recibir</span>':''}</button>`).join('')}</nav>
+  <div class="marcas"><span class="mf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'} <span class="largo">practicando</span></span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir al clóset">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
 }
 function propuesta() {
   if (!CFG.demo) { $('#prop')?.remove(); return; }
-  $('#prop').innerHTML = `<b>Propuesta <span class="texto2">para Enlace Operativo</span></b><span>Datos de ejemplo</span><span class="sep"></span><div class="elige" role="group" aria-label="Emociones del panda"><span>Prueba sus emociones:</span>${[['triste','Triste'],['preocupado','Preocupado'],['anima','Motivado'],['feliz','Feliz'],['celebra','Eufórico']].map(([k,x])=>`<button data-a="emocion" data-k="${k}" aria-pressed="${(U.emocion||'anima')===k}" aria-label="${x}"><span class="avatar">${carita(k)}</span><span class="tx">${x}</span></button>`).join('')}</div><button class="acc rein" data-a="reiniciar">Reiniciar</button>`;
+  $('#prop').innerHTML = `<b>Propuesta <span class="texto2">para Enlace Operativo</span></b><span>Datos de ejemplo</span><span class="sep"></span><div class="elige" role="group" aria-label="Ver un mes de ejemplo por nivel"><span>Prueba cada nivel:</span>${Object.entries(PERFILES).map(([k,x],i)=>`<button data-a="perfil" data-k="${k}" aria-pressed="${U.perfil===k}" aria-label="${x.nombre}"><span class="avatar">${carita(EMOCIONES[i],{})}</span><span class="tx">${x.nombre}</span></button>`).join('')}</div><button class="acc rein" data-a="reiniciar">Reiniciar</button>`;
 }
 function espera() {
-  $('#cab').innerHTML=''; $('#barra').innerHTML='';
-  $('#vista').innerHTML = problema ? `<section class="vacia" role="alert"><div>${mascota('acompana')}</div><div><h2>No pudimos cargar tu calidad</h2><p>${esc(problema)}</p><button class="btn" data-a="reintentar">Intentar de nuevo</button></div></section>`
+  $('#cab').innerHTML=''; $('#barra').innerHTML=''; document.body.dataset.vista='espera';
+  $('#vista').innerHTML = problema ? `<section class="vacia" role="alert"><div>${mascota('preocupado')}</div><div><h2>No pudimos cargar tu calidad</h2><p>${esc(problema)}</p><button class="btn" data-a="reintentar">Intentar de nuevo</button></div></section>`
     : `<section class="vacia" role="status"><div>${mascota('piensa')}</div><div><h2>Cargando tu calidad…</h2><p>Estamos trayendo tus llamadas evaluadas.</p></div></section>`;
 }
 function pintar(opc={}) {
   if (!D) return espera();
-  animar = !!opc.animar; document.body.dataset.vista=vista==='hoy'&&nota(vigente())===null?'vacia':vista;
-  propuesta(); cabecera();
-  $('#vista').innerHTML = ({hoy:vHoy,llamada:vLlamada,niveles:vNiveles,retos:vRetos,practica:vPractica})[vista]();
+  animar = !!opc.animar; VESTIDO.actual=D.progreso.puesto;
+  const html=({hoy:vHoy,llamada:vLlamada,ruta:vRuta,retos:vRetos,practica:vPractica,tienda:vTienda})[vista]();
+  const vacio=M.nota===null&&(vista==='hoy'||vista==='retos'); document.body.classList.toggle('una',!vacio);
+  document.body.dataset.vista = M.nota===null&&(vista==='hoy'||vista==='retos') ? 'vacia' : vista;
+  propuesta(); cabecera(); $('#vista').innerHTML=html;
   if (opc.animar) entrada();
 }
 function entrada() {
   const num=$('#num'); if(!num||quieto) return;
   requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.ar .lleno').forEach(p=>p.setAttribute('stroke-dasharray',`${p.dataset.pct} 300`))));
   const fin=+num.dataset.n, t0=performance.now();
-  (function paso(){ const k=Math.min(1,(performance.now()-t0)/1100); if(!num.isConnected) return; num.textContent=Math.round(fin*(1-Math.pow(1-k,3))); if(k<1) requestAnimationFrame(paso); })();
-  setTimeout(()=>{ if(num.isConnected) num.textContent=fin; },1300);
+  (function paso(){ const k=Math.min(1,(performance.now()-t0)/1100); if(!num.isConnected) return; num.textContent=k<1?Math.round(fin*(1-Math.pow(1-k,3))):pc(fin); if(k<1) requestAnimationFrame(paso); })();
+  setTimeout(()=>{ if(num.isConnected) num.textContent=pc(fin); },1300);
 }
+/* El panda va diciendo qué mejorar. Se detiene si el cursor está encima o si se pidió menos movimiento */
+setInterval(()=>{ const g=$('#globo'); if(!g||!D||document.hidden||g.matches(':hover')||$('dialog[open]')) return; const ms=mensajes(); nMsj=(nMsj+1)%ms.length; const s=$('span',g); s.classList.add('sale'); setTimeout(()=>{ s.textContent=''; s.innerHTML=ms[nMsj]; s.classList.remove('sale'); },quieto?0:260); },7000);
+
 function ir(v) {
-  if (v==='llamada' && !diaDe().pts) { const h=diaDe(D.hoy); if(!h.pts) v='hoy'; U.dia=D.hoy; }
-  vista=v; flotante=null; cerrarMenu();
-  if (v==='llamada') revisar();
+  if (v==='hoy') nMsj=0; if (v!=='tienda') prueba=null; if (v!=='ruta') nodo=null;
+  vista=v; flotante=null; cerrarMenu(); $('#brindis').classList.remove('v');
   /* Dentro de Pandora no se toca el historial: el botón «atrás» debe salir de la página, no recorrer el iframe */
-  if (!DENTRO) try { if(location.hash!=='#'+v) history.pushState(null,'','#'+v); } catch {}
+  if (!DENTRO && v!=='llamada') try { if(location.hash!=='#'+v) history.pushState(null,'','#'+v); } catch {}
   pintar({animar:v==='hoy'}); scrollTo(0,0); $('#vista [tabindex="-1"]')?.focus({preventScroll:true});
   evento('vista', { vista:v });
 }
-function revisar() {
-  const c=D.criterios[momento].id, vistos=D.progreso.momentos_vistos;
-  if (U.dia!==D.hoy || vistos.includes(c)) return;
-  D.progreso.momentos_vistos=[...vistos,c]; const hechos=moverRetos('momentos'); guardar();
-  evento('momento_visto', { criterio:c, fecha:D.hoy });
-  if (hechos.length) brindis(`¡Reto cumplido! Cobra ${hechos[0].premio} puntos en Retos`);
+function abrirLlamada(id, i, vuelve) {
+  const l=D.llamadas.find(x=>desesc(x.id)===id); if(!l) return;
+  ver={ id:l.id, i:i??D.indicadores.map((c,k)=>[c.max-l.pts[k],k]).sort((a,b)=>b[0]-a[0])[0][1], vuelve, quiz:null }; ir('llamada');
 }
 const cerrarMenu = () => { $('#menu')?.classList.remove('v'); $('#velo')?.classList.remove('v'); };
+const enfoca = s => $(s)?.focus({preventScroll:true});
 
-/* ---------- Puntos, subida de nivel y celebración ---------- */
-function sumar(n) { const a=nivel(); D.progreso.puntos+=n; guardar(); const s=nivel()>a; if(s) evento('nivel_subido',{ nivel:nivel()+1, nombreNivel:esc2(D.niveles[nivel()].nombre) }); return s; }
 let tB; function brindis(t) { const b=$('#brindis'); b.textContent=t; b.classList.add('v'); clearTimeout(tB); tB=setTimeout(()=>b.classList.remove('v'),2800); }
 function confeti(donde=document.body, n=110) {
   if (quieto) return;
   const c=document.createElement('canvas'); c.className='confeti'; donde.append(c); const g=c.getContext('2d'), W=c.width=innerWidth, H=c.height=innerHeight, col=['#4564FF','#AAC0FF','#6AD9BB','#F2C76B','#A469D2','#FFFFFF'];
-  const P=[...Array(n)].map(()=>({x:W/2+(Math.random()-.5)*W*.3,y:H*.42,a:(Math.random()-.5)*W*.018,b:-Math.random()*H*.02-5,r:5+Math.random()*7,g:Math.random()*6,c:col[Math.random()*col.length|0]})); const t0=performance.now();
-  (function f(){ const t=performance.now()-t0; g.clearRect(0,0,W,H); g.globalAlpha=Math.max(0,1-Math.max(0,t-1700)/900); for(const p of P){p.x+=p.a;p.y+=p.b;p.b+=.34;p.a*=.985;p.g+=.12;g.save();g.translate(p.x,p.y);g.rotate(p.g);g.scale(1,Math.cos(p.g*1.7));g.fillStyle=p.c;g.beginPath();for(let i=0;i<6;i++)g.lineTo(p.r*Math.cos(i*Math.PI/3),p.r*Math.sin(i*Math.PI/3));g.fill();g.restore();} if(t<2600) requestAnimationFrame(f); else c.remove(); })();
+  const Q=[...Array(n)].map(()=>({x:W/2+(Math.random()-.5)*W*.3,y:H*.42,a:(Math.random()-.5)*W*.018,b:-Math.random()*H*.02-5,r:5+Math.random()*7,g:Math.random()*6,c:col[Math.random()*col.length|0]})); const t0=performance.now();
+  (function f(){ const t=performance.now()-t0; g.clearRect(0,0,W,H); g.globalAlpha=Math.max(0,1-Math.max(0,t-1700)/900); for(const p of Q){p.x+=p.a;p.y+=p.b;p.b+=.34;p.a*=.985;p.g+=.12;g.save();g.translate(p.x,p.y);g.rotate(p.g);g.scale(1,Math.cos(p.g*1.7));g.fillStyle=p.c;g.beginPath();for(let i=0;i<6;i++)g.lineTo(p.r*Math.cos(i*Math.PI/3),p.r*Math.sin(i*Math.PI/3));g.fill();g.restore();} if(t<2600) requestAnimationFrame(f); else c.remove(); })();
 }
 function subida() {
-  const N=D.niveles[nivel()], d=$('#subida');
-  d.innerHTML=`<div class="sub-in"><div class="escena">${cofre(1)}${mascota('celebra')}</div><p class="sube-t">Subiste de nivel</p><h2>${N.nombre}</h2><p>Se abrió algo nuevo: ${N.abre.charAt(0).toLowerCase()+N.abre.slice(1)}</p><button class="btn" data-a="cerrarSubida" autofocus>Ver mi ruta</button></div>`;
+  const i=nivel(), N=D.niveles[i], d=$('#subida'), b=ganaBono(M.nota);
+  d.innerHTML=`<div class="sub-in"><div class="escena">${cofre(apertura(i))}${mascota(emocion(M.nota))}</div><p class="sube-t">${b?'¡Vas ganando el bono!':'Subiste de nivel'}</p><h2>${N.nombre}</h2><p>${b?`Tu nota del mes va en ${pc(M.nota)} %. Mantenla en ${pc(D.bono)} % o más hasta el cierre.`:`Tu nota del mes va en ${pc(M.nota)} %. El siguiente nivel es ${D.niveles[i+1].nombre}, desde ${pc(D.niveles[i+1].desde)} %.`}</p><button class="btn" data-a="cerrarSubida" autofocus>${b?'¡Vamos!':'Ver mi ruta'}</button></div>`;
   d.showModal(); setTimeout(()=>confeti(d,150),quieto?0:900);
-}
-
-/* ---------- Práctica ---------- */
-let P=null;
-const EJ = () => D.practica.ejercicios;
-function pListo() { const e=EJ()[P.i]; return e.tipo==='ordena'?P.orden.length===e.pasos.length:e.tipo==='completa'?P.huecos.length===e.correctas.length:P.sel!==null; }
-function pPintar(foco) {
-  const d=$('#practica'), n=EJ().length;
-  if (P.fin) {
-    d.innerHTML=`<div class="ptop"></div><div class="pcu"><div class="pin fin">${mascota('celebra','gcelebra')}<h2 tabindex="-1">¡Práctica completa!</h2><p>${P.bien===n?'Todo a la primera. Llévalo a tu próxima llamada.':'Lo que hoy falló, mañana ya sabes cómo decirlo.'}</p><div class="suma"><div><b>${P.bien} de ${n}</b>a la primera</div><div><b>+${P.gana}</b>puntos</div><div><b>${racha()}</b>${enDias(racha())} de racha</div></div>${P.gana?'':'<p>Los puntos de hoy ya los habías sumado.</p>'}</div></div><div class="ppie"><div><button class="btn" data-a="pCerrar">Continuar</button></div></div>`;
-    $('h2',d).focus(); return;
-  }
-  const e=EJ()[P.i], R=P.rev!==null, dis=R?'disabled':'', marca=i=>`${R&&i===e.correcta?'bien':''} ${R&&i===P.sel&&i!==e.correcta?'malo':''}`;
-  let cuerpo='';
-  if (e.tipo==='elige') cuerpo=`<div class="ops">${e.opciones.map((o,i)=>`<button class="op ${marca(i)}" data-a="pSel" data-i="${i}" aria-pressed="${P.sel===i}" ${dis}><span class="num">${i+1}</span>${o}</button>`).join('')}</div>`;
-  if (e.tipo==='error') cuerpo=`<div class="ops chat">${e.chat.map((l,i)=>l.de==='cliente'?`<p class="l c"><small>Cliente</small>${l.texto}</p>`:`<button class="op ${marca(i)}" data-a="pSel" data-i="${i}" aria-pressed="${P.sel===i}" ${dis}>${l.texto}</button>`).join('')}</div>`;
-  if (e.tipo==='ordena') cuerpo=`<div class="ops">${(e.mezcla||e.pasos.map((_,i)=>i).reverse()).map(i=>{const k=P.orden.indexOf(i), v=R?i+1:k>=0?k+1:'';return `<button class="op ${R?(k===i?'bien':'malo'):''}" data-a="pOrd" data-i="${i}" aria-pressed="${k>=0}" ${dis}><span class="num">${v}</span>${e.pasos[i]}</button>`}).join('')}</div>`;
-  if (e.tipo==='completa') { const f=k=>e.fichas[k], h=i=>{const k=R?e.correctas[i]:P.huecos[i];return `<button class="hueco" data-a="pQuita" data-i="${i}" ${dis} aria-label="Espacio ${i+1}: ${k===undefined?'vacío':f(k)}">${k===undefined?'&nbsp;':f(k)}</button>`}; cuerpo=`<p class="frase">${e.trozos.map((t,i)=>t+(i<e.correctas.length?h(i):'')).join('')}</p><div class="fichas">${e.fichas.map((t,i)=>`<button class="op ${P.huecos.includes(i)?'usada':''}" data-a="pFicha" data-i="${i}" ${dis||(P.huecos.includes(i)?'disabled':'')}>${t}</button>`).join('')}</div>`; }
-  d.innerHTML=`<div class="ptop"><button data-a="pCerrar" aria-label="Salir de la práctica">${ico('x')}</button><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${P.i+(R?1:0)}" aria-label="Avance"><i style="width:${(P.i+(R?1:0))/n*100}%"></i></div></div>
-  <div class="pcu"><div class="pin"><div class="preg">${mascota(R?(P.rev?'feliz':'preocupado'):'piensa')}<div><span>${e.tema}</span><h2 tabindex="-1">${e.pregunta}</h2></div></div>${cuerpo}</div></div>
-  <div class="ppie ${R?(P.rev?'bien':'malo'):''}"><div>${R?`<p class="res" role="status"><b>${P.rev?'¡Eso es!':e.tipo==='ordena'?'Casi. Este es el orden:':'Casi. Mira por qué:'}</b>${e.porque}</p>`:e.tipo==='ordena'?'<p class="res">Toca los pasos en orden. Toca otra vez para quitar.</p>':''}<button class="btn" data-a="${R?'pSigue':'pRevisa'}" ${R||pListo()?'':'disabled'}>${R?'Continuar':'Comprobar'}</button></div></div>`;
-  if (foco) $('h2',d).focus({preventScroll:true}); if (R) $('.ppie .btn',d).focus({preventScroll:true});
-}
-const igual=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
-function terminarPractica() {
-  const pr=D.progreso, x=D.practica, n=EJ().length, repetida=pr.practico_hoy;
-  P.fin=true; P.gana=repetida?0:P.bien*x.puntos_acierto+(n-P.bien)*x.puntos_intento+x.puntos_completar;
-  if (!repetida) { pr.practico_hoy=true; pr.racha+=1; pr.dias_practica=[...pr.dias_practica,D.hoy]; moverRetos('practica'); }
-  evento('practica_terminada', { fecha:D.hoy, aciertos:P.bien, total:n, puntos:P.gana, repetida });
-  P.subio=sumar(P.gana); confeti($('#practica'),90);
 }
 
 /* ---------- Acciones ---------- */
@@ -909,43 +1143,34 @@ const A = {
   ver:b=>ir(b.dataset.v), otro:()=>brindis('En esta propuesta solo está activa «Mi calidad»'),
   menu:()=>{ $('#menu').classList.add('v'); $('#velo').classList.add('v'); $('#busca').focus(); }, velo:cerrarMenu,
   reintentar:()=>{ problema=null; pintar(); evento('reintentar'); },
-  flot:b=>{ const q=b.dataset.q; flotante=flotante===q?null:q; calMes=U.dia.slice(0,7); if(flotante==='avisos'){U.avisosVistos=true;guardar();} cabecera(); $(`[data-q="${q}"]`).focus(); },
-  dia:b=>{ U.dia=b.dataset.f; momento=0; guardar(); vista='hoy'; flotante=null; pintar({animar:true}); scrollTo(0,0); $('.fecha')?.focus({preventScroll:true}); },
-  /* En semana o mes abre la llamada donde más se perdió en ese criterio (la más reciente si empatan) */
-  detalle:b=>{ momento=+b.dataset.i; if(U.periodo!=='dia') U.dia=vigente().con.reduce((p,d)=>d.pts[momento]<=p.pts[momento]?d:p).fecha; guardar(); ir('llamada'); },
-  momento:b=>{ momento=+b.dataset.i; revisar(); const x=$('.tiempo').scrollLeft; pintar(); $('.tiempo').scrollLeft=x; const t=$(`.tiempo [data-i="${momento}"]`); t.focus({preventScroll:true}); t.scrollIntoView({block:'nearest',inline:'center'}); },
-  nodo:b=>{ U.nodo=+b.dataset.i; pintar(); $(`.nodo[data-i="${U.nodo}"]`).focus({preventScroll:true}); },
-  aceptar:b=>{ const r=D.retos.find(x=>esc2(x.id)===b.dataset.id); r.estado=r.avance>=r.total?'listo':'curso'; guardar(); evento('reto_aceptado',{ id:b.dataset.id }); pintar(); brindis('¡Reto aceptado! Vamos por él'); },
-  cobrar:b=>{ const r=D.retos.find(x=>esc2(x.id)===b.dataset.id); if(r.estado!=='listo') return; r.estado='cobrado'; evento('reto_cobrado',{ id:b.dataset.id, puntos:r.premio }); const s=sumar(r.premio); U.nodo=null; pintar(); if(s) subida(); else { confeti(document.body,60); brindis(`+${r.premio} puntos para tu nivel`); } },
-  emocion:b=>{ U.emocion=b.dataset.k; U.periodo='dia'; U.dia=D.hoy; U.avisosVistos=false; D.progreso.momentos_vistos=[]; aplicarEmocion(); const n=nota(diaDe());
-    D.retos.filter(r=>r.mide==='nota'&&r.estado!=='cobrado').forEach(r=>{ r.avance=Math.min(r.total,n); if(r.estado!=='nuevo') r.estado=r.avance>=r.total?'listo':'curso'; });
-    guardar(); ir('hoy'); $(`[data-k="${U.emocion}"]`).focus({preventScroll:true}); if(U.emocion==='celebra') setTimeout(()=>confeti(document.body,90),quieto?0:900); },
-  periodo:b=>{ const a=vigente().actual; U.periodo=b.dataset.p; if(a) U.dia=D.hoy; flotante=null; guardar(); pintar({animar:true}); $(`[data-p="${U.periodo}"]`).focus({preventScroll:true}); },
-  calmes:b=>{ calMes=b.dataset.k; cabecera(); $('.calt .mv:not(:disabled)')?.focus(); },
-  reiniciar:()=>{ iniciarDemo(true); momento=0; ir('hoy'); brindis('Demostración reiniciada'); },
-  empezar:()=>{ P={i:0,bien:0,sel:null,orden:[],huecos:[],rev:null}; $('#practica').showModal(); pPintar(true); },
-  cerrarSubida:()=>$('#subida').close(), pCerrar:()=>$('#practica').close(),
-  pSel:b=>{ P.sel=+b.dataset.i; pPintar(); $(`#practica .op[data-i="${P.sel}"]`).focus(); },
-  pOrd:b=>{ const i=+b.dataset.i; P.orden=P.orden.includes(i)?P.orden.filter(x=>x!==i):[...P.orden,i]; pPintar(); $(`#practica .op[data-i="${i}"]`).focus(); },
-  pFicha:b=>{ if(P.huecos.length<EJ()[P.i].correctas.length) P.huecos.push(+b.dataset.i); pPintar(); ($('#practica .ppie .btn:not(:disabled)')||$('#practica .fichas .op:not(:disabled)')).focus(); },
-  pQuita:b=>{ P.huecos.splice(+b.dataset.i,1); pPintar(); $('#practica .fichas .op:not(:disabled)').focus(); },
-  pRevisa:()=>{ const e=EJ()[P.i]; P.rev=e.tipo==='ordena'?igual(P.orden,e.pasos.map((_,i)=>i)):e.tipo==='completa'?igual(P.huecos,e.correctas):P.sel===e.correcta; if(P.rev) P.bien++; pPintar(); },
-  pSigue:()=>{ P.i++; P.sel=null; P.rev=null; P.orden=[]; P.huecos=[]; if(P.i===EJ().length) terminarPractica(); pPintar(true); },
+  flot:b=>{ const q=b.dataset.q; flotante=flotante===q?null:q; if(flotante==='avisos'){U.avisosVistos=true;guardar();} cabecera(); enfoca(`[data-q="${q}"]`); },
+  semana:b=>{ U.semana=+b.dataset.i; pintar(); enfoca(`.sems [data-i="${U.semana}"]`); },
+  diaLl:b=>{ const ll=D.llamadas.filter(l=>l.fecha===b.dataset.f), peor=ll.reduce((p,l)=>l.nota<p.nota?l:p); abrirLlamada(desesc(peor.id),null,'hoy'); },
+  llamada:b=>abrirLlamada(b.dataset.id,ver.i,ver.vuelve),
+  revisar:b=>abrirLlamada(b.dataset.id,+b.dataset.i,'retos'),
+  momento:b=>{ ver.i=+b.dataset.i; ver.quiz=null; pintar(); enfoca(`.tiempo [data-i="${ver.i}"]`); $(`.tiempo [data-i="${ver.i}"]`).scrollIntoView({block:'nearest',inline:'center'}); },
+  quiz:b=>{ const l=D.llamadas.find(x=>x.id===ver.id), c=D.indicadores[ver.i], pr=D.progreso, ok=b.dataset.id===desesc(c.id), pago=pr.revisiones_hoy<REGLAS.revisiones_dia;
+    ver.quiz=ok?'ok':'no'; pr.revisiones=[...pr.revisiones,claveRev(l,ver.i)]; if(pago){ pr.revisiones_hoy++; pr.monedas+=REGLAS.revision_monedas; } guardar();
+    evento('revision',{ llamada:desesc(l.id), indicador:desesc(c.id), acierto:ok, monedas:pago?REGLAS.revision_monedas:0 }); pintar(); if(pago) brindis(`+${REGLAS.revision_monedas} monedas por evaluarte`); const n=$('.vere'); n.tabIndex=-1; n.focus({preventScroll:true}); },
+  nodo:b=>{ nodo=+b.dataset.i; pintar(); enfoca(`.nodo[data-i="${nodo}"]`); },
+  cobrar:b=>{ const r=retos().find(x=>desesc(x.id)===b.dataset.id); if(!r||!r.listo||r.cobrado) return; D.progreso.retos_cobrados=[...D.progreso.retos_cobrados,r.id]; D.progreso.monedas+=r.premio; guardar(); evento('reto_cobrado',{ id:b.dataset.id, indicador:desesc(r.idInd), monedas:r.premio }); pintar(); confeti(document.body,60); brindis(`+${r.premio} monedas. ¡Úsalas en el clóset!`); enfoca('#vista [tabindex="-1"]'); },
+  practicar:b=>empezarPractica(D.escenarios.find(e=>desesc(e.id)===b.dataset.id)?.id),
+  practicarInd:b=>{ const e=D.escenarios.find(x=>desesc(x.indicador)===b.dataset.id); if(e) empezarPractica(e.id); else ir('practica'); },
+  pPista:()=>{ P.pista=true; pintarPractica(); }, pCerrar:()=>$('#practica').close(), cerrarSubida:()=>$('#subida').close(),
+  probar:b=>{ prueba=b.dataset.id; pintar(); enfoca(`.art[data-id="${prueba}"]`); }, noProbar:()=>{ const x=prueba; prueba=null; pintar(); enfoca(`.art[data-id="${x}"]`); },
+  comprar:b=>{ const x=TIENDA.find(t=>t.id===b.dataset.id), pr=D.progreso; if(pr.monedas<x.precio||pr.comprados.includes(x.id)) return; pr.monedas-=x.precio; pr.comprados=[...pr.comprados,x.id]; pr.puesto={ ...pr.puesto, [x.lugar]:x.id }; prueba=null; guardar(); evento('compra',{ articulo:x.id, precio:x.precio, puesto:pr.puesto }); pintar(); confeti(document.body,70); brindis(`¡A Pando le encantó! ${x.nombre}`); enfoca(`.art[data-id="${x.id}"]`); },
+  vestir:b=>{ const x=TIENDA.find(t=>t.id===b.dataset.id), pr=D.progreso; prueba=null; const p={ ...pr.puesto }; if(p[x.lugar]===x.id) delete p[x.lugar]; else p[x.lugar]=x.id; pr.puesto=p; guardar(); evento('ropa',{ puesto:p }); pintar(); enfoca(`.art[data-id="${x.id}"]`); },
+  perfil:b=>{ const antes=nivel(); cambiarPerfil(b.dataset.k); nodo=null; nMsj=0; if(vista==='llamada') vista='hoy'; pintar({animar:vista==='hoy'}); enfoca(`[data-k="${U.perfil}"]`); if(nivel()===4&&antes<4) setTimeout(subida,quieto?0:1300); },
+  reiniciar:()=>{ iniciarDemo(true); ir('hoy'); brindis('Demostración reiniciada'); },
 };
-/* Los datos van escapados y dataset los devuelve sin escapar: se comparan sin escapar */
-const esc2 = s => { const t=document.createElement('textarea'); t.innerHTML=s; return t.value; };
-
 document.addEventListener('click', e=>{
   const b=e.target.closest('[data-a]');
   if (b) { if(!b.disabled) A[b.dataset.a]?.(b); return; }
   if (flotante && !e.target.closest('.flot')) { flotante=null; cabecera(); }
 });
-document.addEventListener('keydown', e=>{
-  if ((e.key==='Enter'||e.key===' ')&&e.target.matches?.('g[data-a]')) { e.preventDefault(); A[e.target.dataset.a](e.target); }
-  if (e.key==='Escape') { if(flotante){const q=flotante;flotante=null;cabecera();$(`[data-q="${q}"]`).focus();} cerrarMenu(); tip(null); }
-});
-$('#practica').addEventListener('close',()=>{ const s=P?.fin&&P.subio; P=null; U.nodo=null; pintar(); if(s) subida(); });
-$('#subida').addEventListener('close',()=>ir('niveles'));
+document.addEventListener('keydown', e=>{ if (e.key==='Escape') { if(flotante){const q=flotante;flotante=null;cabecera();enfoca(`[data-q="${q}"]`);} cerrarMenu(); tip(null); } });
+$('#practica').addEventListener('close',()=>{ P=null; clearInterval(relojP); pintar(); });
+$('#subida').addEventListener('close',()=>ir(ganaBono(M.nota)?'hoy':'ruta'));
 const tip = (el,x,y) => { const t=$('#tip'); if(!el){t.classList.remove('v');return;} const b=document.createElement('b'); b.textContent=el.dataset.tip; t.replaceChildren(b,el.dataset.tip2||''); t.classList.add('v'); const r=t.getBoundingClientRect(); t.style.transform=`translate(${Math.max(8,Math.min(innerWidth-r.width-8,x-r.width/2))}px,${Math.max(8,y-r.height-14)}px)`; };
 document.addEventListener('pointermove',e=>{ if(e.pointerType==='touch') return; tip(e.target.closest?.('[data-tip]'),e.clientX,e.clientY); });
 document.addEventListener('focusin',e=>{ const el=e.target.closest?.('[data-tip]'); if(el&&el.matches(':focus-visible')){const r=el.getBoundingClientRect();tip(el,r.x+r.width/2,r.y);}else tip(null); });
@@ -955,13 +1180,11 @@ let ultimo='';
 function recibirDatos(crudo) {
   const txt=JSON.stringify(crudo); if (txt===ultimo && D) return true;      // mismos datos: no se redibuja
   let nuevo; try { nuevo=normalizar(crudo); } catch(e) { console.error('[Mi calidad] Datos inválidos:', e.message); emitir('calidad:invalido',{ motivo:e.message }); if(!D){ problema='Los datos llegaron incompletos. Ya puedes avisar a soporte.'; pintar(); } return false; }
-  const primera=!D, notaAntes=D&&nota(diaDe(D.hoy)), enHoy=!D||U.dia===D.hoy, y=scrollY;
-  D=nuevo; ultimo=txt; problema=null;
-  if (enHoy || !D.dias.some(d=>d.fecha===U.dia)) U.dia=D.hoy;
-  momento=Math.min(momento,D.criterios.length-1);
-  const cambio=primera||notaAntes!==nota(diaDe(D.hoy)); if(!primera&&cambio) U.avisosVistos=false;
-  if (vista==='llamada'&&!diaDe().pts) vista='hoy';
+  const primera=!D, antes=M&&M.nota, nivAntes=M&&M.nota!==null?nivel():null, mesAntes=M&&M.mes, y=scrollY;
+  ponerDatosVigentes(nuevo); ultimo=txt; problema=null; if (vista==='llamada'&&!D.llamadas.some(l=>l.id===ver.id)) vista='hoy';
+  const cambio=primera||antes!==M.nota; if(!primera&&cambio) U.avisosVistos=false;
   pintar({animar:vista==='hoy'&&cambio}); if(!primera) scrollTo(0,y);
+  if(!primera&&mesAntes===M.mes&&nivAntes!==null&&M.nota!==null&&nivel()>nivAntes&&!$('dialog[open]')) subida();
   return true;
 }
 function recibirError(texto) { if(!D){ problema=texto||'Revisa tu conexión e intenta de nuevo.'; pintar(); } else brindis(texto||'No se pudo actualizar'); }
@@ -971,15 +1194,15 @@ if (!CFG.demo && DENTRO) window.addEventListener('message', e=>{
   const m=e.data; if(!m||typeof m!=='object') return;
   if (m.tipo==='calidad:datos') recibirDatos(m.datos);
   else if (m.tipo==='calidad:error') recibirError(typeof m.texto==='string'?m.texto:'');
-  else if (m.tipo==='calidad:vista' && D && ['hoy','llamada','niveles','retos','practica'].includes(m.vista)) ir(m.vista);
+  else if (m.tipo==='calidad:practica_respuesta') recibirPractica(m);
+  else if (m.tipo==='calidad:vista' && D && VISTAS.includes(m.vista)) ir(m.vista);
 });
 
 /* ---------- Arranque ---------- */
-const deHash = () => { const h=location.hash.slice(1); return ['hoy','llamada','niveles','retos','practica'].includes(h)?h:'hoy'; };
-addEventListener('popstate',()=>{ if(!D) return; vista=deHash(); if(vista==='llamada'&&!diaDe().pts) vista='hoy'; flotante=null; pintar({animar:vista==='hoy'}); });
+const deHash = () => { const h=location.hash.slice(1); return VISTAS.includes(h)?h:'hoy'; };
+addEventListener('popstate',()=>{ if(!D) return; vista=deHash(); flotante=null; pintar({animar:vista==='hoy'}); });
 document.body.classList.toggle('minima',CFG.minima); document.body.classList.toggle('demo',CFG.demo);
 vista=deHash(); if(CFG.demo) iniciarDemo(false); else propuesta();
-if (D && vista==='llamada' && !diaDe().pts) vista='hoy';
 menu(); pintar({animar:true}); emitir('calidad:lista',{ version:VERSION });
 
 </script>
