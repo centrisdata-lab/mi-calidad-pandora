@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para llegar a la meta y practica con Pandorito.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=8">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=9">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -298,7 +298,7 @@ body.demo.una main{--arriba:46px}
 .pista{display:flex;gap:9px;background:var(--oro-f);color:var(--oro-t);border-radius:12px;padding:10px 14px;margin-bottom:10px;font-weight:600;font-size:15px}.comp{display:grid;gap:9px}.comp textarea{width:100%;resize:none;border:2px solid #C9D3EE;border-radius:16px;padding:12px 16px;font:500 17px/1.4 Barlow,sans-serif;color:var(--tinta);background:#fff}.comp textarea:focus{outline:0;border-color:var(--azul)}.comp textarea::placeholder{color:var(--suave)}.comp textarea:disabled{background:var(--niebla)}.comp>div{display:flex;justify-content:space-between;align-items:center}
 .rolfin{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);align-items:center;gap:50px;max-width:1060px;margin:0 auto;padding:24px;overflow:auto}.finp .mascota{max-height:56vh}.fint h2{font-size:32px;font-weight:900;color:var(--marca);margin-bottom:6px}.logros{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;margin:14px 0}.logros li{display:flex;gap:8px;align-items:center;font-weight:600}.logros .si{color:var(--menta-t)}.logros .medio{color:var(--oro-t)}.logros .no{color:var(--rojo)}.logros small{font-weight:500}.gano{margin:14px 0;font-size:18px}.gano b{font-family:var(--tit);font-weight:900;color:var(--oro-t)}
 
-/* Clóset */
+/* Tienda */
 .tienda{display:grid;grid-template-columns:330px minmax(0,1fr);gap:18px}.prob{border-radius:26px;background:linear-gradient(160deg,#D9E3FF,#E6E4FB);padding:18px 20px;display:flex;flex-direction:column;align-items:center;min-height:0}.pp{flex:1;min-height:0;display:grid;place-items:center;width:100%;padding-top:14px}.pp .mascota{width:auto;max-width:100%;height:min(290px,38vh)}
 .gana{width:100%;background:rgb(255 255 255/.72);border-radius:16px;padding:12px 16px}.gana li{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:2px 0}.gana b{color:var(--oro-t);white-space:nowrap}.acc2{width:100%;text-align:center;background:#fff;border-radius:16px;padding:14px}.acc2 p{font-weight:600;color:var(--tinta);margin-bottom:8px}.acc2 .nav{justify-content:center;margin:0;padding:0}.acc2 .btn{padding:0 14px}
 .vit{display:flex;flex-direction:column;min-height:0}
@@ -353,7 +353,7 @@ main .intro h2{font-size:23px;font-weight:800;margin-bottom:2px}main .intro .it 
 #practica .fint h2{font-size:25px;font-weight:800}#practica .fint p,#practica .logros li{font-size:14.500px}#practica .logros li{font-weight:500}#practica .asi{font-size:14.500px}#practica .asi b{font-size:13.500px;font-weight:700}#practica .fint p.gano{font-size:15.500px}#practica .fint .btn{font-size:15px}
 @media(max-width:760px){#practica .comp textarea{font-size:16px}}
 @media(min-width:1021px){.una .intro{min-height:min(460px,62vh)}}
-/* Clóset: 15 artículos en 5 × 3 */
+/* Tienda: 15 artículos en 5 × 3 */
 @media(min-width:1021px){main .vit{container-type:inline-size}main .arts{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}main .art strong{font-size:13.500px;font-weight:700}main .pre,main .ya{font-size:13.500px}}
 @container (max-width:560px){main .arts{gap:7px}main .art{padding:6px 3px}main .art strong{font-size:12.500px}main .art .articulo{padding:5px}}
 main .vit .enca p{font-size:14px}
@@ -704,7 +704,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.6';
+const VERSION = '2.0.7';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -1101,7 +1101,7 @@ function vTienda() {
   return `<section class="tienda"><div class="prob"><div class="pp">${mascota(M.nota===null?'saluda':emocion(M.nota),'',puesto)}</div>
     ${a?`<div class="acc2"><p>${pr.monedas>=a.precio?`¿Le compras «${a.nombre}»?`:`Te faltan ${miles(a.precio-pr.monedas)} monedas para «${a.nombre}».`}</p><div class="nav">${pr.monedas>=a.precio?`<button class="btn ch premio" data-a="comprar" data-id="${a.id}">${moneda()} Comprar por ${miles(a.precio)}</button>`:''}<button class="btn ch sec" data-a="noProbar">${pr.monedas>=a.precio?'Ahora no':'Quitar'}</button></div></div>`
     :`<div class="gana"><h3>Cómo ganas monedas</h3><ul><li><span>Tu porcentaje de cada día</span><b>84 % = 84</b></li><li><span>Reto de la semana</span><b>${REGLAS.reto_monedas}</b></li><li><span>Práctica del día</span><b>hasta ${REGLAS.practica_base+REGLAS.practica_extra}</b></li><li><span>Revisar tus errores</span><b>hasta ${REGLAS.revision_monedas*REGLAS.revisiones_dia} al día</b></li><li><span>Cerrar el mes</span><b>hasta ${miles(PREMIO_NIVEL[4])}</b></li></ul></div>`}</div>
-  <div class="vit"><div class="enca"><h2 tabindex="-1">El clóset de Pandorito</h2><p>Toca algo para probárselo</p></div>
+  <div class="vit"><div class="enca"><h2 tabindex="-1">La tienda de Pandorito</h2><p>Toca algo para probárselo</p></div>
   <ul class="arts">${TIENDA.map(x=>{const suyo=pr.comprados.includes(x.id), on=pr.puesto[x.lugar]===x.id, pru=prueba===x.id;return `<li><button class="art ${suyo?'suyo':''} ${on?'on':''} ${pru?'pru':''}" data-a="${suyo?'vestir':'probar'}" data-id="${x.id}" aria-pressed="${on||pru}" aria-label="${x.nombre}. ${on?'Puesto. Toca para quitar':suyo?'Es tuyo. Toca para ponérselo':`${miles(x.precio)} monedas. Toca para probárselo`}">${articulo(x.lugar,x.id)}<strong>${x.nombre}</strong>${on?`<span class="rev">${ico('check')}Puesto</span>`:suyo?'<span class="ya">Ponérselo</span>':`<span class="pre ${pr.monedas<x.precio?'caro':''}">${moneda()}${miles(x.precio)}</span>`}</button></li>`}).join('')}</ul></div></section>`;
 }
 
@@ -1121,8 +1121,8 @@ function cabecera() {
   $('#cab').innerHTML = `${CFG.minima?'':`<button class="redondo abre-menu" data-a="menu" aria-label="Abrir menú">${ico('menu')}</button>`}<span class="avatar">${carita(emocion(M.nota))}</span><div><p>${h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches'}</p><h1>¡Hola, ${D.asesor.nombre}!</h1></div>
   <div class="der"><button class="fecha" data-a="flot" data-q="meses" aria-expanded="${flotante==='meses'}" aria-label="Ver mis meses. Mes actual: ${M.nombre}">${ico('cal')}<span>${mayus(M.nombre)}<span class="largo"> ${M.mes.slice(0,4)}</span></span>${ico('abajo','fl')}</button><button class="redondo" data-a="flot" data-q="avisos" aria-expanded="${flotante==='avisos'}" aria-label="Avisos${avisos?`, ${avisos} sin leer`:''}">${ico('camp')}${avisos?`<span class="n">${avisos}</span>`:''}</button>${flot}</div>`;
   const en=vista==='llamada'?ver.vuelve:vista;
-  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica'],['tienda','bolsa','Clóset']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por recibir</span>':''}</button>`).join('')}</nav>
-  <div class="marcas"><span class="mf" ${tipA('Días seguidos practicando','Practica hoy para no perder la racha')}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'}</span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir al clóset">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
+  $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica'],['tienda','bolsa','Tienda']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por recibir</span>':''}</button>`).join('')}</nav>
+  <div class="marcas"><span class="mf" ${tipA('Días seguidos practicando','Practica hoy para no perder la racha')}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'}</span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir a la tienda">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
 }
 function propuesta() {
   if (!CFG.demo) { $('#prop')?.remove(); return; }
@@ -1196,7 +1196,7 @@ const A = {
     ver.quiz=ok?'ok':'no'; pr.revisiones=[...pr.revisiones,claveRev(l,ver.i)]; if(pago){ pr.revisiones_hoy++; pr.monedas+=REGLAS.revision_monedas; } guardar();
     evento('revision',{ llamada:desesc(l.id), indicador:desesc(c.id), acierto:ok, monedas:pago?REGLAS.revision_monedas:0 }); pintar(); if(pago) brindis(`+${REGLAS.revision_monedas} monedas por evaluarte`); const n=$('.vere'); n.tabIndex=-1; n.focus({preventScroll:true}); },
   nodo:b=>{ nodo=+b.dataset.i; pintar(); enfoca(`.nodo[data-i="${nodo}"]`); },
-  cobrar:b=>{ const r=retos().find(x=>desesc(x.id)===b.dataset.id); if(!r||!r.listo||r.cobrado) return; D.progreso.retos_cobrados=[...D.progreso.retos_cobrados,r.id]; D.progreso.monedas+=r.premio; guardar(); evento('reto_cobrado',{ id:b.dataset.id, indicador:desesc(r.idInd), monedas:r.premio }); pintar(); confeti(document.body,60); brindis(`+${r.premio} monedas. ¡Úsalas en el clóset!`); enfoca('#vista [tabindex="-1"]'); },
+  cobrar:b=>{ const r=retos().find(x=>desesc(x.id)===b.dataset.id); if(!r||!r.listo||r.cobrado) return; D.progreso.retos_cobrados=[...D.progreso.retos_cobrados,r.id]; D.progreso.monedas+=r.premio; guardar(); evento('reto_cobrado',{ id:b.dataset.id, indicador:desesc(r.idInd), monedas:r.premio }); pintar(); confeti(document.body,60); brindis(`+${r.premio} monedas. ¡Úsalas en la tienda!`); enfoca('#vista [tabindex="-1"]'); },
   practicar:b=>empezarPractica(D.escenarios.find(e=>desesc(e.id)===b.dataset.id)?.id),
   practicarInd:b=>{ const e=D.escenarios.find(x=>desesc(x.indicador)===b.dataset.id); if(e) empezarPractica(e.id); else ir('practica'); },
   pPista:()=>{ P.pista=true; pintarPractica(); }, pCerrar:()=>$('#practica').close(), cerrarSubida:()=>$('#subida').close(),
