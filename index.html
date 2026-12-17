@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para llegar a la meta y practica con Pandorito.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=7">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=8">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -353,6 +353,11 @@ main .intro h2{font-size:23px;font-weight:800;margin-bottom:2px}main .intro .it 
 #practica .fint h2{font-size:25px;font-weight:800}#practica .fint p,#practica .logros li{font-size:14.500px}#practica .logros li{font-weight:500}#practica .asi{font-size:14.500px}#practica .asi b{font-size:13.500px;font-weight:700}#practica .fint p.gano{font-size:15.500px}#practica .fint .btn{font-size:15px}
 @media(max-width:760px){#practica .comp textarea{font-size:16px}}
 @media(min-width:1021px){.una .intro{min-height:min(460px,62vh)}}
+/* Clóset: 15 artículos en 5 × 3 */
+@media(min-width:1021px){main .vit{container-type:inline-size}main .arts{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}main .art strong{font-size:13.500px;font-weight:700}main .pre,main .ya{font-size:13.500px}}
+@container (max-width:560px){main .arts{gap:7px}main .art{padding:6px 3px}main .art strong{font-size:12.500px}main .art .articulo{padding:5px}}
+main .vit .enca p{font-size:14px}
+@media(min-width:1021px) and (max-width:1180px){main .pest button{padding-left:11px;padding-right:11px;font-size:14.500px}main .marcas{gap:10px}}
 </style>
 </head>
 <body>
@@ -425,33 +430,40 @@ const zeta = (x,y,s,n) => `<path class="m-zeta m-z${n}" d="M${x} ${y}h${s}l${-s}
 function corazon(x,y,s,c){return `<path transform="translate(${x} ${y}) scale(${s})" d="M0 9C-14-1-10-11-4-11-1-11 0-8 0-7 0-8 1-11 4-11 10-11 14-1 0 9Z" fill="${c}"/>`}
 
 /* ---------- Vestuario: cada artículo se dibuja en su lugar y se mueve con la pose ---------- */
-const ORO2='#D9A441', CREMA='#F3E7CB';
+const ORO2='#D9A441', CREMA='#F3E7CB', BEIGE='#EBDDC3', BEIGE2='#D3BF9C', MORADO='#59178A', LILA='#7A35B0', VERDE='#2DB88E', VERDE2='#4AD6AD';
+/* «e a la x» de Enlace: (x,y) es el centro de la e */
+const ex = (x,y,s,ce=MORADO,cx=VERDE) => `<g transform="translate(${x} ${y}) scale(${s})" fill="none" stroke-linecap="round"><path d="M-9 1H9.900A10 10 0 1 0 7 8.200" stroke="${ce}" stroke-width="5.600" stroke-linejoin="round"/><path d="M16-18l8.500 10M24.500-18l-8.500 10" stroke="${cx}" stroke-width="4.600"/></g>`;
 const ROPA = {
   cabeza:{
     gorra:`<path d="M98 52C98 4 222 4 222 52Z" fill="#4564FF"/><path d="M160 14V50M128 20Q120 34 119 51M192 20Q200 34 201 51" stroke="#2E4BD0" stroke-width="3" fill="none"/><circle cx="160" cy="13" r="6" fill="#2E4BD0"/><path d="M86 55Q160 28 234 55 238 68 226 66 160 46 94 66 82 68 86 55Z" fill="#04148B"/>`,
     vueltiao:`<ellipse cx="160" cy="46" rx="104" ry="17" fill="${CREMA}"/><path d="M62 46Q160 72 258 46" fill="none" stroke="#3A3A4A" stroke-width="4"/><path d="M72 53Q160 80 248 53" fill="none" stroke="#3A3A4A" stroke-width="2.500" stroke-dasharray="9 6"/><path d="M110 44C112 -4 136 -4 160 4 184 -4 208 -4 210 44Q160 58 110 44Z" fill="${CREMA}"/><path d="M110 40Q160 54 210 40M113 28Q160 41 207 28" fill="none" stroke="#3A3A4A" stroke-width="5"/><path d="M116 17Q160 29 204 17" fill="none" stroke="#3A3A4A" stroke-width="3" stroke-dasharray="8 6"/>`,
-    navidad:`<path d="M104 46C112 -2 168 -22 214 -2 240 8 246 26 244 40 232 26 220 24 214 26 218 34 218 42 216 46Z" fill="#B4475A"/><circle cx="245" cy="46" r="13" fill="#fff"/><rect x="92" y="36" width="136" height="24" rx="12" fill="#fff"/><path d="M104 54Q160 62 216 54" stroke="#DCE5FF" stroke-width="4" fill="none" stroke-linecap="round"/>`,
+    gorro_enlace:`<path d="M98 48C98 -12 222 -12 222 48Z" fill="${BEIGE}"/><path d="M134 15Q124 26 122 44M160 11V44M186 15Q196 26 198 44" stroke="${BEIGE2}" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="90" y="30" width="140" height="31" rx="13" fill="#F6ECD8"/><path d="M103 59Q160 65 217 59" stroke="${BEIGE2}" stroke-width="3.500" fill="none" stroke-linecap="round"/>${ex(154,48,.82)}`,
+    gorra_enlace:`<path d="M98 52C98 -4 222 -4 222 52Z" fill="${LILA}"/><path d="M122 16Q113 32 112 51M198 16Q207 32 208 51" stroke="${MORADO}" stroke-width="3" fill="none"/><circle cx="160" cy="8" r="6" fill="${VERDE2}"/><path d="M86 57Q160 34 234 57 238 70 226 68 160 51 94 68 82 70 86 57Z" fill="${VERDE}"/>${ex(153,33,.85,'#fff',VERDE2)}`,
     corona:`<path d="M112 50L102 2 133 25 160 -10 187 25 218 2 208 50Q160 38 112 50Z" fill="#F2C76B" stroke="#F2C76B" stroke-width="7" stroke-linejoin="round"/><path d="M112 50Q160 38 208 50L206 38Q160 27 114 38Z" fill="${ORO2}"/><circle cx="160" cy="22" r="6" fill="#4564FF"/><circle cx="129" cy="30" r="4.500" fill="#5FCBAA"/><circle cx="191" cy="30" r="4.500" fill="#5FCBAA"/>`,
   },
   cara:{
     gafas:`<g fill="none" stroke="#F2C76B" stroke-width="6.500"><circle cx="119" cy="123" r="28"/><circle cx="201" cy="123" r="28"/><path d="M147 120Q160 111 173 120" stroke-linecap="round"/><path d="M91 118L74 112M229 118L246 112" stroke-linecap="round"/></g>`,
-    gafas_cielo:`<g fill="#AAC0FF" fill-opacity=".16" stroke="#AAC0FF" stroke-width="7" stroke-linejoin="round"><rect x="90" y="97" width="58" height="50" rx="13"/><rect x="172" y="97" width="58" height="50" rx="13"/><path d="M148 116H172M90 112L74 110M230 112L246 110" stroke-linecap="round"/></g>`,
+    gafas_enlace:`<g fill-opacity=".14" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"><rect x="90" y="97" width="58" height="50" rx="15" fill="#B88BE0" stroke="#A66BDB"/><path d="M90 112L74 110" stroke="#A66BDB"/><rect x="172" y="97" width="58" height="50" rx="15" fill="${VERDE2}" stroke="${VERDE2}"/><path d="M152 116H172M230 112L246 110" stroke="${VERDE2}"/></g>`,
   },
   cuello:{
-    corbatin:`<path d="M160 216L128 199Q121 216 128 233ZM160 216L192 199Q199 216 192 233Z" fill="#B4475A" stroke="#B4475A" stroke-width="6" stroke-linejoin="round"/><rect x="151" y="206" width="18" height="20" rx="6" fill="#8F3446"/>`,
-    bufanda:`<path d="M188 212Q206 232 200 266" stroke="#4BAE92" stroke-width="25" fill="none" stroke-linecap="butt"/><path d="M188 256L213 259M190 244L214 247" stroke="#E5F9F3" stroke-width="5"/><path d="M98 200Q160 236 222 200" stroke="#5FCBAA" stroke-width="25" fill="none" stroke-linecap="round"/><path d="M124 204L118 224M160 211V233M196 204L202 224" stroke="#E5F9F3" stroke-width="5"/>`,
+    corbatin:`<path d="M160 216L128 199Q121 216 128 233ZM160 216L192 199Q199 216 192 233Z" fill="#2DB88E" stroke="#2DB88E" stroke-width="6" stroke-linejoin="round"/><rect x="151" y="206" width="18" height="20" rx="6" fill="#17805F"/>`,
+    bufanda:`<path d="M188 212Q206 232 200 266" stroke="${MORADO}" stroke-width="25" fill="none" stroke-linecap="butt"/><path d="M188 256L213 259M190 244L214 247" stroke="${VERDE2}" stroke-width="5"/><path d="M98 200Q160 236 222 200" stroke="${LILA}" stroke-width="25" fill="none" stroke-linecap="round"/><path d="M124 204L118 224M160 211V233M196 204L202 224" stroke="${VERDE2}" stroke-width="5"/>`,
+    carne_enlace:`<path d="M122 200L160 240 198 200" fill="none" stroke="${LILA}" stroke-width="9" stroke-linejoin="round"/><rect x="152" y="231" width="16" height="13" rx="4" fill="${VERDE}"/><rect x="131" y="241" width="58" height="46" rx="9" fill="#fff" stroke="${LILA}" stroke-width="4"/>${ex(153,268,1.05)}`,
     medalla:`<path d="M124 200L160 246 196 200" fill="none" stroke="#4564FF" stroke-width="11" stroke-linejoin="round"/><circle cx="160" cy="256" r="22" fill="#F2C76B"/><circle cx="160" cy="256" r="16" fill="none" stroke="${ORO2}" stroke-width="3"/><path d="M160 245l3.300 6.900 7.600 1-5.500 5.300 1.300 7.500-6.700-3.600-6.700 3.600 1.300-7.500-5.500-5.300 7.600-1Z" fill="#fff"/>`,
   },
   cuerpo:{
     camiseta:{ manga:'#4564FF', dibujo:`<path d="M70 170H126Q160 226 194 170H250V292Q160 314 70 292Z" fill="#4564FF"/><path d="M124 188Q160 232 196 188" fill="none" stroke="#2E4BD0" stroke-width="7"/><path d="M160 238l20 11.500v23L160 284l-20-11.500v-23Z" fill="#fff"/><path d="M141 250l19 11 19-11M160 261v22" stroke="#4564FF" stroke-width="3.500" fill="none"/>` },
+    buso_enlace:{ manga:BEIGE, largo:80, dibujo:`<path d="M70 170H250V294Q160 316 70 294Z" fill="${BEIGE}"/><path d="M70 291Q160 313 250 291" fill="none" stroke="${BEIGE2}" stroke-width="7"/>${ex(152,260,1.5)}`,
+      capucha:`<path d="M82 182C64 214 104 236 160 238 216 236 256 214 238 182Z" fill="${BEIGE2}"/><path d="M90 182C80 206 112 226 160 227 208 226 240 206 230 182Z" fill="#F6ECD8"/><path d="M118 228V244M203 228V244" stroke="#FFF8EA" stroke-width="5" stroke-linecap="round"/>`,
+      vista:`<path d="M58 30L36 92M142 30L164 92" stroke="#DDCBAA" stroke-width="24" stroke-linecap="round"/><path d="M39 84L33 101M161 84L167 101" stroke="${BEIGE2}" stroke-width="24"/><path d="M56 16Q78 8 100 8T144 16L136 112Q100 120 64 112Z" fill="${BEIGE}"/><path d="M65 107Q100 115 135 107" stroke="${BEIGE2}" stroke-width="6" fill="none"/><path d="M66 12C66 -14 134 -14 134 12 130 32 70 32 66 12Z" fill="${BEIGE2}"/><path d="M78 9C80 -6 120 -6 122 9 118 22 82 22 78 9Z" fill="#F6ECD8"/><path d="M86 27V41M114 27V41" stroke="#FFF8EA" stroke-width="4" stroke-linecap="round"/>${ex(94,74,1.45)}` },
     saco:{ manga:'#59178A', dibujo:`<path d="M70 170H250V320H70Z" fill="#59178A"/><path d="M122 186L160 270 198 186Z" fill="#fff"/><path d="M150 212L160 206 170 212 166 224 173 258 160 270 147 258 154 224Z" fill="#AAC0FF"/><path d="M122 184L160 272 146 300 108 214ZM198 184L160 272 174 300 212 214Z" fill="#461370"/><circle cx="160" cy="288" r="4" fill="#F2C76B"/>` },
   },
   espalda:{
-    capa:`<path d="M112 200Q44 250 40 316 74 300 98 314 130 300 160 314 190 300 222 314 246 300 280 316 276 250 208 200Z" fill="#B4475A"/><path d="M112 200Q74 250 72 304M208 200Q246 250 248 304" stroke="#8F3446" stroke-width="5" fill="none" stroke-linecap="round"/>`,
+    capa:`<path d="M112 200Q44 250 40 316 74 300 98 314 130 300 160 314 190 300 222 314 246 300 280 316 276 250 208 200Z" fill="${LILA}"/><path d="M112 200Q74 250 72 304M208 200Q246 250 248 304" stroke="${VERDE2}" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M114 205Q160 186 206 205" stroke="${VERDE}" stroke-width="13" fill="none" stroke-linecap="round"/>${ex(152,262,2,'#fff',VERDE2)}`,
   },
 };
 /* Las mangas repiten el brazo en el color de la prenda, solo en el tramo del hombro */
-const mangas = (brazos, color) => brazos.replace(/stroke="#[0-9A-Fa-f]+" stroke-width="(\d+)" stroke-linecap="round"/g, (_,w)=>`stroke="${color}" stroke-width="${Math.min(+w+3,40)}" pathLength="100" stroke-dasharray="40 300" stroke-linecap="butt"`);
+const mangas = (brazos, color, largo=40) => brazos.replace(/d="M(\d+) (\d+)([^"]*)"([^>]*?)stroke="#[0-9A-Fa-f]+" stroke-width="(\d+)" stroke-linecap="round" stroke-linejoin="round"\/>/g, (_,x,y,d,r,w)=>{ const g=Math.min(+w+3,40); return `d="M${x} ${y}${d}"${r}stroke="${color}" stroke-width="${g}" pathLength="100" stroke-dasharray="${largo} 300" stroke-linecap="butt"/><circle cx="${x}" cy="${y}" r="${g/2}" fill="${color}"/>`; });
 
 /* ---------- Pandorito ---------- */
 function pando(g, v={}) {
@@ -473,14 +485,14 @@ function pando(g, v={}) {
   return `<ellipse class="m-sombra" cx="160" cy="317" rx="92" ry="9" fill="${T.marca}" opacity=".13"/>
   <g class="m-cuerpo">
     ${pon('espalda')}<ellipse cx="226" cy="284" rx="17" ry="15" fill="#fff"/>
-    ${A.atras}${prenda?mangas(A.atras,prenda.manga):''}
+    ${A.atras}${prenda?mangas(A.atras,prenda.manga,prenda.largo):''}
     <clipPath id="c${u}"><path d="M160 178C212 178 234 224 234 258 234 296 202 312 160 312S86 296 86 258C86 224 108 178 160 178Z"/></clipPath>
     <g clip-path="url(#c${u})"><rect x="70" y="170" width="180" height="150" fill="#fff"/>
       <path d="M70 170H250V236Q206 214 160 232 114 214 70 236Z" fill="${N}"/>
       <path d="M234 220Q232 300 150 314H250V220Z" fill="${T.hielo}"/>${prenda?prenda.dibujo:''}</g>
     ${[112,208].map(x=>`<g><ellipse cx="${x}" cy="300" rx="31" ry="20" fill="${N}"/><ellipse cx="${x}" cy="303" rx="13" ry="9" fill="#5366C4"/>${[-15,0,15].map(d=>`<circle cx="${x+d}" cy="${d?291:287}" r="4" fill="#5366C4"/>`).join('')}</g>`).join('')}
   </g>
-  <g class="m-cabeza" ${mov?`transform="${mov.trim()}"`:''}>
+  ${prenda?.capucha||''}<g class="m-cabeza" ${mov?`transform="${mov.trim()}"`:''}>
     ${[80,240].map(x=>`<g ${baja?`transform="rotate(${x<160?-24:24} 160 150)"`:''}><circle cx="${x}" cy="58" r="31" fill="${N}"/><circle cx="${x+(x<160?3:-3)}" cy="62" r="16" fill="#5366C4"/></g>`).join('')}
     <clipPath id="h${u}"><path id="hp${u}" d="M160 36C226 36 264 76 264 126 264 180 218 206 160 206S56 180 56 126C56 76 94 36 160 36Z"/></clipPath>
     <g clip-path="url(#h${u})"><rect x="40" y="30" width="240" height="190" fill="#fff"/><path d="M56 150Q84 196 160 196T264 150V220H56Z" fill="${T.hielo}"/></g>
@@ -494,7 +506,7 @@ function pando(g, v={}) {
     ${[44,248].map(x=>`<rect x="${x}" y="98" width="28" height="54" rx="14" fill="${T.azul}"/><rect x="${x+(x<160?5:15)}" y="110" width="8" height="30" rx="4" fill="${T.cielo}"/>`).join('')}`}
     ${pon('cara')}${pon('cabeza')}
   </g>
-  ${pon('cuello')}${A.frente}${prenda?mangas(A.frente,prenda.manga):''}${g==='acompana'?corazon(142,246,1.3,'#E58F98'):''}${g==='piensa'?pensar(276,44):''}${g==='preocupado'?gota(268,62,1.5,'m-sudor'):''}${g==='celebra'?destello(22,92,15)+destello(300,84,18)+destello(292,22,10)+destello(40,30,11):''}${g==='dormido'?zeta(276,34,15,1)+zeta(294,2,22,2):''}`;
+  ${pon('cuello')}${A.frente}${prenda?mangas(A.frente,prenda.manga,prenda.largo):''}${g==='acompana'?corazon(142,246,1.3,'#E58F98'):''}${g==='piensa'?pensar(276,44):''}${g==='preocupado'?gota(268,62,1.5,'m-sudor'):''}${g==='celebra'?destello(22,92,15)+destello(300,84,18)+destello(292,22,10)+destello(40,30,11):''}${g==='dormido'?zeta(276,34,15,1)+zeta(294,2,22,2):''}`;
 }
 
 /* Lo que lleva puesto: la aplicación cambia VESTIDO.actual */
@@ -527,10 +539,10 @@ function cofre(ap=0, clase='') {
 }
 
 /* Solo el artículo, para la tienda */
-const CAJAS = { gorra:'76 -2 168 78', vueltiao:'48 -10 224 92', navidad:'84 -18 182 86', corona:'92 -22 136 82', gafas:'66 84 188 78', gafas_cielo:'66 84 188 76', corbatin:'114 190 92 52', bufanda:'78 182 164 92', medalla:'112 188 96 96', camiseta:'78 172 164 130', saco:'78 172 164 130', capa:'30 190 260 134' };
+const CAJAS = { gorra:'76 -2 168 78', vueltiao:'48 -10 224 92', gorro_enlace:'82 -8 156 78', gorra_enlace:'76 -4 168 78', corona:'92 -22 136 82', gafas:'66 84 188 78', gafas_enlace:'66 84 188 76', corbatin:'114 190 92 52', bufanda:'78 182 164 92', medalla:'112 188 96 96', carne_enlace:'108 192 104 102', camiseta:'78 172 164 130', buso_enlace:'18 -14 164 134', saco:'78 172 164 130', capa:'30 190 260 134' };
 function articulo(lugar, id) {
   const a=ROPA[lugar]?.[id]; if(!a) return '';
-  const u='k'+(++_uid), d=a.dibujo ? `<clipPath id="${u}"><path d="M120 178Q160 190 200 178L236 196 226 228 212 222 214 298H106L108 222 94 228 84 196Z"/></clipPath><g clip-path="url(#${u})">${`<rect x="70" y="170" width="180" height="140" fill="${a.manga}"/>`}${a.dibujo}</g>` : a;
+  const u='k'+(++_uid), d=a.vista ? a.vista : a.dibujo ? `<clipPath id="${u}"><path d="M120 178Q160 190 200 178L236 196 226 228 212 222 214 298H106L108 222 94 228 84 196Z"/></clipPath><g clip-path="url(#${u})">${`<rect x="70" y="170" width="180" height="140" fill="${a.manga}"/>`}${a.dibujo}</g>` : a;
   return `<svg class="articulo" viewBox="${CAJAS[id]}" aria-hidden="true">${d}</svg>`;
 }
 if (typeof module!=='undefined') module.exports={mascota,carita,cofre,articulo,ROPA};
@@ -692,7 +704,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.5';
+const VERSION = '2.0.6';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -857,12 +869,16 @@ const revisada = (l,i) => D.progreso.revisiones.includes(claveRev(l,i));
 
 /* ---------- Tienda ---------- */
 const TIENDA = [
+  /* Colección Enlace */
+  { id:'buso_enlace', lugar:'cuerpo', nombre:'Buso Enlace', precio:600 }, { id:'gorro_enlace', lugar:'cabeza', nombre:'Gorro Enlace', precio:450 },
+  { id:'gorra_enlace', lugar:'cabeza', nombre:'Gorra Enlace', precio:350 }, { id:'gafas_enlace', lugar:'cara', nombre:'Gafas Enlace', precio:400 },
+  { id:'carne_enlace', lugar:'cuello', nombre:'Carné Enlace', precio:200 }, { id:'bufanda', lugar:'cuello', nombre:'Bufanda Enlace', precio:350 },
+  { id:'capa', lugar:'espalda', nombre:'Capa Enlace', precio:1800 },
+  /* Pandora y accesorios */
+  { id:'camiseta', lugar:'cuerpo', nombre:'Camiseta Pandora', precio:500 }, { id:'gorra', lugar:'cabeza', nombre:'Gorra Pandora', precio:300 },
   { id:'corbatin', lugar:'cuello', nombre:'Corbatín', precio:150 }, { id:'gafas', lugar:'cara', nombre:'Gafas doradas', precio:250 },
-  { id:'gorra', lugar:'cabeza', nombre:'Gorra Pandora', precio:300 }, { id:'bufanda', lugar:'cuello', nombre:'Bufanda', precio:350 },
-  { id:'gafas_cielo', lugar:'cara', nombre:'Gafas cielo', precio:400 }, { id:'navidad', lugar:'cabeza', nombre:'Gorro navideño', precio:450 },
-  { id:'camiseta', lugar:'cuerpo', nombre:'Camiseta Pandora', precio:500 }, { id:'vueltiao', lugar:'cabeza', nombre:'Sombrero vueltiao', precio:700 },
-  { id:'saco', lugar:'cuerpo', nombre:'Traje elegante', precio:900 }, { id:'medalla', lugar:'cuello', nombre:'Medalla', precio:1200 },
-  { id:'capa', lugar:'espalda', nombre:'Capa de héroe', precio:1800 }, { id:'corona', lugar:'cabeza', nombre:'Corona', precio:3000 },
+  { id:'vueltiao', lugar:'cabeza', nombre:'Sombrero vueltiao', precio:700 }, { id:'saco', lugar:'cuerpo', nombre:'Traje elegante', precio:900 },
+  { id:'medalla', lugar:'cuello', nombre:'Medalla', precio:1200 }, { id:'corona', lugar:'cabeza', nombre:'Corona', precio:3000 },
 ];
 const PREMIO_NIVEL = [0,100,250,500,1000];     // al cerrar el mes, según el nivel final
 
@@ -1085,7 +1101,7 @@ function vTienda() {
   return `<section class="tienda"><div class="prob"><div class="pp">${mascota(M.nota===null?'saluda':emocion(M.nota),'',puesto)}</div>
     ${a?`<div class="acc2"><p>${pr.monedas>=a.precio?`¿Le compras «${a.nombre}»?`:`Te faltan ${miles(a.precio-pr.monedas)} monedas para «${a.nombre}».`}</p><div class="nav">${pr.monedas>=a.precio?`<button class="btn ch premio" data-a="comprar" data-id="${a.id}">${moneda()} Comprar por ${miles(a.precio)}</button>`:''}<button class="btn ch sec" data-a="noProbar">${pr.monedas>=a.precio?'Ahora no':'Quitar'}</button></div></div>`
     :`<div class="gana"><h3>Cómo ganas monedas</h3><ul><li><span>Tu porcentaje de cada día</span><b>84 % = 84</b></li><li><span>Reto de la semana</span><b>${REGLAS.reto_monedas}</b></li><li><span>Práctica del día</span><b>hasta ${REGLAS.practica_base+REGLAS.practica_extra}</b></li><li><span>Revisar tus errores</span><b>hasta ${REGLAS.revision_monedas*REGLAS.revisiones_dia} al día</b></li><li><span>Cerrar el mes</span><b>hasta ${miles(PREMIO_NIVEL[4])}</b></li></ul></div>`}</div>
-  <div class="vit"><div class="enca"><h2 tabindex="-1">El clóset de Pandorito</h2><p>Toca algo para probárselo. Lo que compres es tuyo para siempre.</p></div>
+  <div class="vit"><div class="enca"><h2 tabindex="-1">El clóset de Pandorito</h2><p>Toca algo para probárselo</p></div>
   <ul class="arts">${TIENDA.map(x=>{const suyo=pr.comprados.includes(x.id), on=pr.puesto[x.lugar]===x.id, pru=prueba===x.id;return `<li><button class="art ${suyo?'suyo':''} ${on?'on':''} ${pru?'pru':''}" data-a="${suyo?'vestir':'probar'}" data-id="${x.id}" aria-pressed="${on||pru}" aria-label="${x.nombre}. ${on?'Puesto. Toca para quitar':suyo?'Es tuyo. Toca para ponérselo':`${miles(x.precio)} monedas. Toca para probárselo`}">${articulo(x.lugar,x.id)}<strong>${x.nombre}</strong>${on?`<span class="rev">${ico('check')}Puesto</span>`:suyo?'<span class="ya">Ponérselo</span>':`<span class="pre ${pr.monedas<x.precio?'caro':''}">${moneda()}${miles(x.precio)}</span>`}</button></li>`}).join('')}</ul></div></section>`;
 }
 
