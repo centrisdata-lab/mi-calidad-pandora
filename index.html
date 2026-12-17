@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para ganar el bono y practica con Pando.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=3">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -102,8 +102,8 @@ main{padding:20px 30px 60px;min-width:0;max-width:1420px;width:100%;margin:0 aut
 .globo:after{content:"";position:absolute;left:50%;bottom:-8px;width:18px;height:18px;margin-left:-9px;background:#fff;transform:rotate(45deg);border-radius:4px}
 .anillo{position:relative;width:334px;aspect-ratio:1;display:grid;place-items:center}
 .anillo svg.ar{position:absolute;inset:0;width:100%;height:100%}
-.ar .falta{stroke:#E9BFC7}.ar .lleno{stroke:url(#gAnillo);transition:stroke-dasharray 1.1s cubic-bezier(.2,.75,.25,1)}
-.ar g{cursor:pointer}.ar g:hover .lleno,.ar g:focus-visible .lleno{stroke:var(--vivo)}.ar g:focus{outline:0}.ar g:focus-visible .falta{stroke:var(--oro)}
+.ar .pista{stroke:#fff}.ar .zona{stroke:#F2C76B}.ar .lleno{stroke:url(#gAnillo);transition:stroke-dasharray 1.1s cubic-bezier(.2,.75,.25,1)}.ar .aguja{transform-origin:160px 160px;transition:transform 1.1s cubic-bezier(.2,.75,.25,1)}
+.ar .rayas{stroke:#C3D0F5;stroke-width:2}.ar .rbono{stroke:#A87A1F;stroke-width:3.5}.ar text{font:700 14.5px var(--tit);fill:var(--suave);text-anchor:middle;dominant-baseline:central}.ar text.b{fill:var(--oro-t);font-weight:900;font-size:17px}
 .nota{text-align:center;pointer-events:none}.nota h2{font-size:17px;font-weight:700;color:var(--texto)}
 .nota .num{font:900 112px/.98 var(--tit);color:var(--marca);letter-spacing:-.045em}.nota .num small{font-size:.42em;letter-spacing:0;margin-left:.05em}
 .delta{display:inline-flex;align-items:center;gap:4px;font-weight:600;font-size:15px;color:var(--texto)}.delta .ico{width:17px}.delta.sube{color:var(--menta-t)}
@@ -259,8 +259,9 @@ body.demo.una main{--arriba:46px}
 .mejora{background:#EAF0FF}.mejora ul{flex:1;display:flex;flex-direction:column;justify-content:space-around;margin-bottom:10px}.mejora li{display:grid;grid-template-columns:40px 1fr auto;gap:12px;align-items:center;padding:5px 0}.mejora .ic{background:#fff}
 .mejora strong,.plan strong,.fallas strong,.otras strong,.caso strong{display:block;font:800 15px/1.25 var(--tit);color:var(--tinta)}.mejora small,.plan small,.fallas small,.otras small,.caso small{display:block;font-size:14.500px;line-height:1.3;color:var(--texto)}
 
-.hero .nota .num.largo{font-size:26.5cqw}
+.hero .nota .num{font-size:25cqw}.hero .nota .num.largo{font-size:21.5cqw}.hero .nota h2{font-size:clamp(13px,5cqw,19px)}.hero .nota .delta{font-size:clamp(13px,4.4cqw,16px)}
 .arbol .sems{flex:1 1 auto;max-height:110px}
+@container (max-width:250px){.ar text{font-size:20px}.ar text.b{font-size:22px}.ar text.im{display:none}}
 /* Mi ruta */
 .ruta{position:relative;display:block;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EAEFFF 60%,#E6E4FB);overflow:hidden;height:380px;container-type:size}
 .ruta>svg.camino{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
@@ -662,7 +663,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.0';
+const VERSION = '2.0.1';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -953,14 +954,18 @@ const fechaCorta = iso => { const f=aFecha(iso); return `${NDIA[f.getDay()].toLo
 const tramo = s => { const a=aFecha(s.lunes), b=aFecha(s.fin); return `${a.getDate()}${a.getMonth()===b.getMonth()?'':` ${NMES[a.getMonth()].slice(0,3)}`} al ${b.getDate()} ${NMES[b.getMonth()].slice(0,3)}`; };
 const mesSiguiente = () => { const [a,m]=M.mes.split('-').map(Number); return NMES[m%12]; };
 
-/* ---------- Anillo del mes: un tramo por indicador ---------- */
-function anillo(pts) {
-  const R=136, C=160, hueco=D.indicadores.length>5?13:15, util=360-hueco*D.indicadores.length;
-  let ang=-90+hueco/2;
-  const punto = a => [C+R*Math.cos(a*Math.PI/180), C+R*Math.sin(a*Math.PI/180)].map(v=>v.toFixed(2)).join(' ');
-  return `<svg class="ar" viewBox="0 0 320 320" aria-hidden="true"><defs><linearGradient id="gAnillo" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="260" y2="310"><stop offset="0" stop-color="#6C88FF"/><stop offset="1" stop-color="#04148B"/></linearGradient></defs>
-  ${D.indicadores.map((c,i)=>{ const g=util*c.max/100, a=ang, b=ang+g; ang=b+hueco; const pct=pts[i]/c.max*100, p=`d="M${punto(a)}A${R} ${R} 0 ${g>180?1:0} 1 ${punto(b)}" fill="none" stroke-width="23" stroke-linecap="round" pathLength="100"`;
-    return `<g ${tipA(c.nombre,`${pc(pts[i])} de ${c.max} puntos en promedio`)}><path class="falta" ${p}/>${pct?`<path class="lleno" ${p} stroke-dasharray="${animar&&!quieto?0:pct} 300" data-pct="${pct}"/>`:''}</g>`; }).join('')}</svg>`;
+/* ---------- Círculo del mes: 0 a 100 %, de 10 en 10, lleno hasta la nota y con la zona del bono ---------- */
+function anillo(n) {
+  const C=160, R=121, G=24, pos=(v,r)=>{ const a=(v*3.6-90)*Math.PI/180; return [C+r*Math.cos(a),C+r*Math.sin(a)].map(x=>x.toFixed(1)); };
+  const va=animar&&!quieto?0:n, aro=(clase,extra)=>`<circle class="${clase}" cx="${C}" cy="${C}" r="${R}" fill="none" stroke-width="${G}" pathLength="100" transform="rotate(-90 ${C} ${C})" ${extra}/>`;
+  const raya=v=>{ const [a,b]=pos(v,R-G/2), [c,d]=pos(v,R+G/2); return `M${a} ${b}L${c} ${d}`; };
+  const num=(v,txt,clase='')=>{ const [x,y]=pos(v,R+G/2+15); return `<text x="${x}" y="${y}" class="${clase}">${txt}</text>`; };
+  const dec=[10,20,30,40,50,60,70,80,90].filter(v=>Math.abs(v-D.bono)>3);
+  return `<svg class="ar" viewBox="0 0 320 320" aria-hidden="true"><defs><linearGradient id="gAnillo" gradientUnits="userSpaceOnUse" x1="40" y1="20" x2="260" y2="310"><stop offset="0" stop-color="#4564FF"/><stop offset="1" stop-color="#04148B"/></linearGradient></defs>
+  <g ${tipA(`Vas en ${pc(n)} %`,ganaBono(n)?'Estás en la zona del bono':`Te faltan ${puntos(D.bono-n)} para el bono`)}>${aro('pista','')}${aro('zona',`stroke-dasharray="${100-D.bono} 300" stroke-dashoffset="${-D.bono}"`)}${aro('lleno',`stroke-dasharray="${va} 300" data-pct="${n}"`)}
+  <path class="rayas" d="${[0,10,20,30,40,50,60,70,80,90].map(raya).join('')}"/><path class="rbono" d="${raya(D.bono)}"/>
+  <g class="aguja" data-pct="${n}" style="transform:rotate(${va*3.6}deg)"><circle cx="${C}" cy="${C-R}" r="${G/2+3}" fill="#fff"/><circle cx="${C}" cy="${C-R}" r="${G/2-3.5}" fill="#04148B"/></g></g>
+  ${dec.map(v=>num(v,v,v%20?'im':'')).join('')}${num(100,'100')}${num(D.bono,pc(D.bono),'b')}</svg>`;
 }
 /* Escala de los cinco niveles con el punto donde va la nota */
 function escala(n) {
@@ -983,7 +988,7 @@ function vHoy() {
   const dias=s.dias.filter(d=>d.habil||d.pts);
   return `<section class="hero" aria-label="Tu nota de ${M.nombre}">
     <div class="quien"><p class="globo" id="globo"><span>${ms[nMsj%ms.length]}</span></p>${mascota(emocion(M.nota),i>=3?'gcelebra':'')}</div>
-    <div class="anillo">${anillo(M.pts)}<div class="nota"><h2>Tu nota de ${M.nombre}</h2><div class="num ${pc(M.nota).length>3?'largo':''}"><span id="num" data-n="${bajo(M.nota)}">${pc(M.nota)}</span><small>%</small></div><span class="delta ${ganaBono(M.nota)?'sube':''}">${ganaBono(M.nota)?`${ico('check')}Con bono`:`Bono desde ${pc(D.bono)} %`}</span></div></div>
+    <div class="anillo">${anillo(M.nota)}<div class="nota"><h2>Nota del mes</h2><div class="num ${pc(M.nota).length>3?'largo':''}"><span id="num" data-n="${bajo(M.nota)}">${pc(M.nota)}</span><small>%</small></div><span class="delta ${ganaBono(M.nota)?'sube':''}">${ganaBono(M.nota)?`${ico('check')}Con bono`:`Bono desde ${pc(D.bono)} %`}</span></div></div>
     <div class="nivel"><p>Vas en el nivel</p><h2>${D.niveles[i].nombre}</h2>${escala(M.nota)}<p class="faltan">${sig?`Te faltan <b>${puntos(sig.desde-M.nota)}</b> para ${sig.nombre}`:'<b>Este es el nivel del bono.</b> Cuídalo hasta el cierre'}</p><button class="enl" data-a="ver" data-v="ruta">${sig?'Cómo subir':'Ver mi ruta'} ${ico('flecha')}</button></div>
   </section>
   <div class="fila f2h">
@@ -1102,7 +1107,7 @@ function pintar(opc={}) {
 }
 function entrada() {
   const num=$('#num'); if(!num||quieto) return;
-  requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.ar .lleno').forEach(p=>p.setAttribute('stroke-dasharray',`${p.dataset.pct} 300`))));
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ document.querySelectorAll('.ar .lleno').forEach(p=>p.setAttribute('stroke-dasharray',`${p.dataset.pct} 300`)); $('.ar .aguja')?.style.setProperty('transform',`rotate(${$('.ar .aguja').dataset.pct*3.6}deg)`); }));
   const fin=+num.dataset.n, t0=performance.now();
   (function paso(){ const k=Math.min(1,(performance.now()-t0)/1100); if(!num.isConnected) return; num.textContent=k<1?Math.round(fin*(1-Math.pow(1-k,3))):pc(fin); if(k<1) requestAnimationFrame(paso); })();
   setTimeout(()=>{ if(num.isConnected) num.textContent=pc(fin); },1300);
