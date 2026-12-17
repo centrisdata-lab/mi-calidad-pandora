@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para llegar a la meta y practica con Pandorito.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=6">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -321,8 +321,22 @@ body.demo.una main{--arriba:46px}
 .rol{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}.cli{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:2px 12px;text-align:left;padding:10px 14px}.cli>.redondo{position:static;order:5;margin-left:auto}.cli .mascota{height:74px;width:74px;margin:0}.cli h2{font-size:20px}.enl2{margin:0;font-size:15px}.sit{order:6;width:100%;padding:7px 12px;font-size:14.500px}.conv{padding:12px 14px}.rolfin{display:block;padding:18px;height:100%}.finp .mascota{height:190px;width:auto;margin:0 auto}.fint h2{font-size:26px}.logros{grid-template-columns:1fr}
 .cab .fecha{order:0}.cab .der{display:flex}.cab .flot{top:54px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
-/* El bloque del nivel: solo nombre, frase y enlace */
-.una .hero .nivel h2{font-size:clamp(30px,16cqh,46px);line-height:1.1}.una .hero .nivel p{font-size:clamp(15px,6.4cqh,18px)}.una .hero .nivel p.faltan{margin-top:6px}.una .hero .nivel .enl{margin-top:4px}
+/* ================= Hoy, ligero: menos letra y más aire ================= */
+main .hero .globo{font-size:14px;font-weight:500;padding:8px 13px;border-radius:13px;flex:0 1 auto;max-width:170px}
+main .hero .nota h2{font-size:13px;font-weight:600}
+main .hero .nota .num{font-size:min(23cqw,66px)}main .hero .nota .num.largo{font-size:min(20cqw,60px)}
+main .hero .nota .delta{font-size:12.500px;font-weight:500}main .hero .nota .delta .ico{width:14px;height:14px}
+main .hero .nivel p{font-size:14px;margin:0}main .hero .nivel h2{font-size:clamp(23px,9.5cqh,30px);line-height:1.2;margin:0}main .hero .nivel p.faltan{margin:3px 0 0}main .hero .nivel p.faltan b{font-weight:600}
+main .hero .nivel .enl{font-size:14px;margin-top:3px;min-height:30px}
+main .f2h .tit h2{font-size:16px;font-weight:700}main .f2h .tit span{font-size:13px}
+main .f2h .sems span{font-size:13px;font-weight:500}main .f2h .sems b{font-size:19px;font-weight:800}
+main .f2h .dias p{font-size:13px;margin-bottom:5px}main .f2h .dl>*{font-size:13px}main .f2h .dl b{font-size:15.500px;font-weight:700}
+main .f2h .mejora strong{font-size:14.500px;font-weight:700}main .f2h .mejora small{font-size:13.500px;margin-top:1px}main .f2h .mejora .menos{font-size:13px;font-weight:700;padding:2px 9px}
+main .f2h .btn{font-size:14.500px}
+main .f2h .mejora li{display:block;padding:0}.mejora li button{display:grid;grid-template-columns:34px 1fr auto 15px;gap:11px;align-items:center;width:100%;text-align:left;padding:5px 6px;min-height:44px;border-radius:12px}.mejora li button:hover{background:rgb(255 255 255/.55)}
+main .f2h .mejora .ic{width:34px;height:34px;border-radius:10px}main .f2h .mejora .ic .ico{width:19px;height:19px}.mejora .fl{width:15px!important;transition:transform .2s}.mejora [aria-expanded=true] .fl{transform:rotate(180deg)}
+@media(min-width:1021px){main .pest button,main .marcas span,main .sal{font-size:15px}main .marcas b{font-size:16px}}
+@container (min-width:290px){main .ar text{font-size:13px;font-weight:800}}
 </style>
 </head>
 <body>
@@ -662,7 +676,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.0.3';
+const VERSION = '2.0.4';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -968,11 +982,11 @@ function anillo(n) {
 /* ---------- Mensajes del panda: el del nivel y, enseguida, lo que hay que mejorar ---------- */
 function mensajes() {
   if (M.nota===null) return ['Todavía no tienes llamadas evaluadas este mes. ¡Vamos a practicar!'];
-  const i=nivel(), sig=D.niveles[i+1], f=sig&&puntos(sig.desde-M.nota), b=puntos(Math.max(.1,D.bono-M.nota));
-  const uno=[`Estamos empezando y vamos juntos. Te faltan ${f} para ser ${sig?.nombre}.`, `Nos falta un empujón: ${f} más y eres ${sig?.nombre}.`, `¡Vas bien! Te faltan ${f} para ser ${sig?.nombre}.`, `¡Estás cerquita de la meta! Te faltan ${b}.`, `¡Vas cumpliendo la meta! Mantén el ${pc(D.bono)} % hasta cerrar el mes.`][i];
-  return [uno, ...debiles().slice(0,3).map(c=>`Mejora ${c.corto}. ${c.consejo}`)];
+  const uno=['Vamos juntos, paso a paso', '¡Un empujón más!', '¡Vas bien, sigue así!', '¡Estás cerquita de la meta!', '¡Vas cumpliendo la meta!'][nivel()];
+  return [uno, ...debiles().slice(0,3).map(c=>`Mejora ${c.corto}`)];
 }
 
+let consejo=0; // cuál consejo de «Qué mejorar ahora» está abierto
 /* ---------- Hoy: el mes manda; las semanas lo forman; los días forman la semana ---------- */
 function vHoy() {
   if (M.nota===null) return `<section class="vacia"><div>${mascota('dormido')}</div><div><h2>Este mes todavía no tienes llamadas evaluadas</h2><p>Tu nota del mes arranca con la primera. Mientras tanto, puedes practicar.</p><button class="btn" data-a="ver" data-v="practica">Practicar con Pandorito</button></div></section>`;
@@ -981,13 +995,13 @@ function vHoy() {
   return `<section class="hero" aria-label="Tu nota de ${M.nombre}">
     <div class="quien"><p class="globo" id="globo"><span>${ms[nMsj%ms.length]}</span></p>${mascota(emocion(M.nota),i>=3?'gcelebra':'')}</div>
     <div class="anillo">${anillo(M.nota)}<div class="nota"><h2>Nota del mes</h2><div class="num ${pc(M.nota).length>3?'largo':''}"><span id="num" data-n="${bajo(M.nota)}">${pc(M.nota)}</span><small>%</small></div><span class="delta ${ganaBono(M.nota)?'sube':''}">${ganaBono(M.nota)?`${ico('check')}Meta cumplida`:`Meta: ${pc(D.bono)} %`}</span></div></div>
-    <div class="nivel"><p>Vas en el nivel</p><h2>${D.niveles[i].nombre}</h2><p class="faltan">${sig?`Te faltan <b>${puntos(sig.desde-M.nota)}</b> para ${sig.nombre}`:'<b>Ya estás en la meta.</b> Cuídala hasta el cierre'}</p><button class="enl" data-a="ver" data-v="ruta">${sig?'Cómo subir':'Ver mi ruta'} ${ico('flecha')}</button></div>
+    <div class="nivel"><p>Nivel</p><h2>${D.niveles[i].nombre}</h2><p class="faltan">${sig?`Te faltan <b>${puntos(sig.desde-M.nota)}</b> para ${sig.nombre}`:'Cuida tu meta hasta el cierre'}</p><button class="enl" data-a="ver" data-v="ruta">${sig?'Cómo subir':'Ver mi ruta'} ${ico('flecha')}</button></div>
   </section>
   <div class="fila f2h">
     <section class="tarj arbol" style="--n:${M.semanas.length};--i:${U.semana};--d:${dias.length}"><div class="tit"><h2>Así se forma tu nota del mes</h2><span>Promedio de ${M.semanas.length} semanas</span></div>
-      <div class="sems" role="group" aria-label="Semanas de ${M.nombre}">${M.semanas.map(x=>`<button data-a="semana" data-i="${x.i}" class="${x.estado}" aria-pressed="${x.i===U.semana}" ${x.pts?'':'disabled'} aria-label="Semana ${x.numero}, ${tramo(x)}: ${x.pts?`${pc(x.nota)} %`:'sin nota'}, ${{cerrada:'cerrada',curso:'en curso',futura:'por venir'}[x.estado]}"><span>Semana ${x.numero}</span><b>${x.pts?`${pc(x.nota)}<small>%</small>`:'–'}</b><em>${{cerrada:'Cerrada',curso:'En curso',futura:tramo(x)}[x.estado]}</em></button>`).join('')}</div>
-      <div class="dias"><p>La semana ${s.numero} es el promedio de sus días${s.estado==='curso'?' y todavía puede subir':''}:</p><div class="dl">${dias.map(d=>d.pts?`<button data-a="diaLl" data-f="${d.fecha}" class="${d.hoy?'hoy':''}" ${tipA(`${d.dia} ${d.n}`,`${pl(d.llamadas.length,'llamada evaluada','llamadas evaluadas')}. Toca para verlas`)} aria-label="${d.dia} ${d.n}: ${pc(d.nota)} %, ${pl(d.llamadas.length,'llamada','llamadas')}. Ver"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>${pc(d.nota)}<small>%</small></b></button>`:`<div class="sin"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>–</b></div>`).join('')}</div></div></section>
-    <section class="tarj mejora"><div class="tit"><h2>Qué mejorar ahora</h2><span>Por llamada</span></div>${deb.length?`<ul>${deb.map(c=>`<li><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong><small>${c.consejo}</small></span><span class="menos">−${falta1(c.pierde)}</span></li>`).join('')}</ul>`:'<p>No estás perdiendo puntos. ¡Sigue así!</p>'}<button class="btn" data-a="ver" data-v="practica">Practicar con Pandorito ${ico('flecha')}</button></section>
+      <div class="sems" role="group" aria-label="Semanas de ${M.nombre}">${M.semanas.map(x=>`<button data-a="semana" data-i="${x.i}" class="${x.estado}" aria-pressed="${x.i===U.semana}" ${x.pts?'':'disabled'} aria-label="Semana ${x.numero}, ${tramo(x)}: ${x.pts?`${pc(x.nota)} %`:'sin nota'}, ${{cerrada:'cerrada',curso:'en curso',futura:'por venir'}[x.estado]}"><span>Semana ${x.numero}</span><b>${x.pts?`${pc(x.nota)}<small>%</small>`:'–'}</b></button>`).join('')}</div>
+      <div class="dias"><p>Días de la semana ${s.numero}</p><div class="dl">${dias.map(d=>d.pts?`<button data-a="diaLl" data-f="${d.fecha}" class="${d.hoy?'hoy':''}" ${tipA(`${d.dia} ${d.n}`,`${pl(d.llamadas.length,'llamada evaluada','llamadas evaluadas')}. Toca para verlas`)} aria-label="${d.dia} ${d.n}: ${pc(d.nota)} %, ${pl(d.llamadas.length,'llamada','llamadas')}. Ver"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>${pc(d.nota)}<small>%</small></b></button>`:`<div class="sin"><span>${d.hoy?'Hoy':`${d.dia.slice(0,3)} ${d.n}`}</span><b>–</b></div>`).join('')}</div></div></section>
+    <section class="tarj mejora"><div class="tit"><h2>Qué mejorar ahora</h2><span>Por llamada</span></div>${deb.length?`<ul>${deb.map((c,k)=>`<li><button data-a="consejo" data-i="${k}" aria-expanded="${k===consejo}"><span class="ic">${ico(c.icono)}</span><span><strong>${c.nombre}</strong>${k===consejo?`<small>${c.consejo}</small>`:''}</span><span class="menos">−${falta1(c.pierde)}</span>${ico('abajo','fl')}</button></li>`).join('')}</ul>`:'<p>No estás perdiendo puntos. ¡Sigue así!</p>'}<button class="btn" data-a="ver" data-v="practica">Practicar con Pandorito ${ico('flecha')}</button></section>
   </div>`;
 }
 
@@ -1077,7 +1091,7 @@ function cabecera() {
   <div class="der"><button class="fecha" data-a="flot" data-q="meses" aria-expanded="${flotante==='meses'}" aria-label="Ver mis meses. Mes actual: ${M.nombre}">${ico('cal')}<span>${mayus(M.nombre)}<span class="largo"> ${M.mes.slice(0,4)}</span></span>${ico('abajo','fl')}</button><button class="redondo" data-a="flot" data-q="avisos" aria-expanded="${flotante==='avisos'}" aria-label="Avisos${avisos?`, ${avisos} sin leer`:''}">${ico('camp')}${avisos?`<span class="n">${avisos}</span>`:''}</button>${flot}</div>`;
   const en=vista==='llamada'?ver.vuelve:vista;
   $('#barra').innerHTML = `<nav class="pest" aria-label="Mi calidad">${[['hoy','casa','Hoy'],['ruta','ruta','Mi ruta'],['retos','copa','Retos'],['practica','rayo','Práctica'],['tienda','bolsa','Clóset']].map(([v,i,t])=>`<button data-a="ver" data-v="${v}" ${en===v?'aria-current="page"':''}>${ico(i)}${t}${v==='retos'&&cobra?'<i class="pt"></i><span class="oculto">, por recibir</span>':''}</button>`).join('')}</nav>
-  <div class="marcas"><span class="mf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'} <span class="largo">practicando</span></span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir al clóset">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
+  <div class="marcas"><span class="mf" ${tipA('Días seguidos practicando','Practica hoy para no perder la racha')}><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="${I.fuego}" fill="#F6D9C4"/></svg><b>${D.progreso.racha}</b> ${D.progreso.racha===1?'día':'días'}</span><button data-a="ver" data-v="tienda" class="sal" aria-label="${miles(D.progreso.monedas)} monedas. Ir al clóset">${moneda()}<b id="saldo">${miles(D.progreso.monedas)}</b> monedas</button></div>`;
 }
 function propuesta() {
   if (!CFG.demo) { $('#prop')?.remove(); return; }
@@ -1141,6 +1155,7 @@ const A = {
   menu:()=>{ $('#menu').classList.add('v'); $('#velo').classList.add('v'); $('#busca').focus(); }, velo:cerrarMenu,
   reintentar:()=>{ problema=null; pintar(); evento('reintentar'); },
   flot:b=>{ const q=b.dataset.q; flotante=flotante===q?null:q; if(flotante==='avisos'){U.avisosVistos=true;guardar();} cabecera(); enfoca(`[data-q="${q}"]`); },
+  consejo:b=>{ const i=+b.dataset.i; consejo=consejo===i?-1:i; pintar(); enfoca(`.mejora [data-i="${i}"]`); },
   semana:b=>{ U.semana=+b.dataset.i; pintar(); enfoca(`.sems [data-i="${U.semana}"]`); },
   diaLl:b=>{ const ll=D.llamadas.filter(l=>l.fecha===b.dataset.f), peor=ll.reduce((p,l)=>l.nota<p.nota?l:p); abrirLlamada(desesc(peor.id),null,'hoy'); },
   llamada:b=>abrirLlamada(b.dataset.id,ver.i,ver.vuelve),
