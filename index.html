@@ -12,7 +12,7 @@
 <meta property="og:title" content="Mi calidad · Propuesta para Pandora">
 <meta property="og:description" content="Propuesta interactiva con datos de ejemplo: el asesor ve cómo va su nota del mes, qué mejorar para llegar a la meta y practica con Pandorito.">
 <meta property="og:url" content="https://centrisdata-lab.github.io/mi-calidad-pandora/">
-<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=11">
+<meta property="og:image" content="https://centrisdata-lab.github.io/mi-calidad-pandora/vista-previa.jpg?v=12">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -343,10 +343,10 @@ main .nt3{display:flex;align-items:center;gap:5px;margin-top:3px;color:var(--oro
 main .vit .enca p{font-size:14px}
 @media(min-width:1021px) and (max-width:1180px){main .pest button{padding-left:11px;padding-right:11px;font-size:14.500px}main .marcas{gap:10px}}
 /* ================= 2.1: tendencias y un solo Retos ================= */
-.td{font-style:normal;display:inline-flex;align-items:center;gap:3px;line-height:1.2;white-space:nowrap}.td svg{width:8px;height:7px;flex:none}
+.td{font-style:normal;display:inline-flex;align-items:center;gap:3px;line-height:1.2;white-space:nowrap}.td svg{width:13px;height:11px;flex:none}
 main .td{font-size:12.500px;font-weight:600}main .td.sube{color:var(--menta-t)}main .td.baja{color:var(--rojo)}main .td.igual{color:var(--suave)}
 main .sems .td{min-height:16px;margin-top:1px}main .sems [aria-pressed=true] .td.sube{color:#7FE3C2}main .sems [aria-pressed=true] .td.baja{color:#FFB9C4}main .sems [aria-pressed=true] .td.igual{color:#fff}
-main .dl>*{grid-template-columns:auto auto;justify-content:center;column-gap:6px;align-items:center}main .dl>*>span{grid-column:1/-1}main .dl .sin b{grid-column:1/-1}main .dl button>b:nth-last-child(2):has(+.td:empty){grid-column:1/-1}main .dl .td:empty{display:none}main .dl .td{font-size:12px}
+main .dl>*{grid-template-columns:auto auto;justify-content:center;column-gap:6px;align-items:center}main .dl>*>span{grid-column:1/-1}main .dl .sin b{grid-column:1/-1}main .dl button>b:nth-last-child(2):has(+.td:empty){grid-column:1/-1}main .dl .td:empty{display:none}main .dl .td svg{width:11px;height:9px}
 .reta{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:26px;align-items:center;border-radius:26px;background:linear-gradient(115deg,#D9E3FF,#EDF1FF);padding:26px 30px}
 .rp{display:grid;place-items:center;min-height:0}.rp .mascota{height:min(380px,52vh);width:auto;max-width:100%}
 .rl{display:flex;flex-direction:column}main .rl .tit{margin-bottom:8px}main .rl .tit h2{font-size:19px;font-weight:800;color:var(--marca)}main .rl .tit span{font-size:13px}
@@ -713,7 +713,7 @@ const ESCENARIOS = [
 ];
 
 /* Configuración, validación y REGLAS (notas, niveles, plan, retos, monedas). Aquí no se dibuja nada. */
-const VERSION = '2.1.1';
+const VERSION = '2.1.2';
 const QS = new URLSearchParams(location.search);
 const CFG = {
   demo: QS.get('demo') !== '0',                 // datos de ejemplo y barra de la propuesta
@@ -1012,9 +1012,9 @@ const fechaCorta = iso => { const f=aFecha(iso); return `${NDIA[f.getDay()].toLo
 const tramo = s => { const a=aFecha(s.lunes), b=aFecha(s.fin); return `${a.getDate()}${a.getMonth()===b.getMonth()?'':` ${NMES[a.getMonth()].slice(0,3)}`} al ${b.getDate()} ${NMES[b.getMonth()].slice(0,3)}`; };
 const mesSiguiente = () => { const [a,m]=M.mes.split('-').map(Number); return NMES[m%12]; };
 
-/* Flecha de tendencia. Sin anterior (primera semana o primer día) queda vacía */
-const tend = ({d}) => `<em class="td ${d===null?'':d>0?'sube':d<0?'baja':'igual'}">${d===null?'':d===0?'=':`<svg viewBox="0 0 10 8" aria-hidden="true"><path d="${d>0?'M5 .5L9.500 7.500H.5Z':'M5 7.500L9.500 .5H.5Z'}" fill="currentColor"/></svg>${pc(Math.abs(d))}`}</em>`;
-const tendTxt = ({d,con}) => d===null ? '' : d===0 ? `Igual que ${con}` : `${d>0?'Subió':'Bajó'} ${pc(Math.abs(d))} frente a${con.startsWith('el ')?'l '+con.slice(3):' '+con}`;
+/* Tendencia: solo la flecha (sube o baja) o el igual, sin números. Sin anterior (primera semana o primer día) queda vacía */
+const tend = ({d}) => `<em class="td ${d===null?'':d>0?'sube':d<0?'baja':'igual'}">${d===null?'':`<svg viewBox="0 0 12 10" aria-hidden="true"><path d="${d>0?'M6 1L11 9H1Z':d<0?'M6 9L11 1H1Z':'M1.500 3h9M1.500 7h9'}" fill="currentColor" stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" stroke-linecap="round"/></svg>`}</em>`;
+const tendTxt = ({d,con}) => d===null ? '' : d===0 ? `Igual que ${con}` : `${d>0?'Subió':'Bajó'} frente a${con.startsWith('el ')?'l '+con.slice(3):' '+con}`;
 
 /* ---------- Círculo del mes: liso, de 0 a 100 %, lleno hasta la nota y con la meta en dorado ---------- */
 function anillo(n) {
